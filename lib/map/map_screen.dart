@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../data/game_data.dart';
+import '../game/clock.dart';
+import '../game/game_state.dart';
+import '../home/found_dialog.dart';
+import '../home/hud.dart';
 import 'world_map.dart';
 
 const _ink = Color(0xFF2D3142);
@@ -13,11 +17,25 @@ class MapScreen extends StatefulWidget {
 }
 
 class _MapScreenState extends State<MapScreen> {
-  final Future<(GameData, List<CountryShape>)> _load = _loadAll();
+  late final Future<(GameData, List<CountryShape>)> _load = _loadAll();
   CountryShape? _selected;
+  final _game = GameState();
 
-  static Future<(GameData, List<CountryShape>)> _loadAll() async =>
-      (await GameData.load(), await CountryShape.load());
+  @override
+  void dispose() {
+    _clock.dispose();
+    _game.dispose();
+    super.dispose();
+  }
+
+  late final _clock = Clock(_game);
+
+  Future<(GameData, List<CountryShape>)> _loadAll() async {
+    final data = await GameData.load();
+    final shapes = await CountryShape.load();
+    await _clock.start(data);
+    return (data, shapes);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -34,13 +52,22 @@ class _MapScreenState extends State<MapScreen> {
             return const Center(child: CircularProgressIndicator());
           }
           final (data, shapes) = loaded;
-          return Stack(children: [
+          return ListenableBuilder(
+            listenable: _game,
+            builder: (context, _) => Stack(children: [
             WorldMap(
               shapes: shapes,
               selectedId: _selected?.id,
               onTap: (s) => setState(() => _selected = s),
             ),
-            if (_selected != null)
+            Align(
+                alignment: Alignment.topCenter, child: TopBar(game: _game)),
+            if (_selected == null)
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: BottomBar(game: _game, data: data),
+              )
+            else
               Align(
                 alignment: Alignment.bottomCenter,
                 child: _CountryCard(
@@ -49,9 +76,11 @@ class _MapScreenState extends State<MapScreen> {
                       .where((c) => c.iso3 == _selected!.id)
                       .firstOrNull,
                   onClose: () => setState(() => _selected = null),
+                  game: _game,
                 ),
               ),
-          ]);
+          ]),
+          );
         },
       ),
     );
@@ -63,10 +92,12 @@ class _CountryCard extends StatelessWidget {
     required this.shape,
     required this.country,
     required this.onClose,
+    required this.game,
   });
   final CountryShape shape;
   final Country? country;
   final VoidCallback onClose;
+  final GameState game;
 
   static String _short(Fact f) {
     final v = f.value;
@@ -109,6 +140,15 @@ class _CountryCard extends StatelessWidget {
               style: const TextStyle(color: _ink),
             ),
           ),
+          if (c != null && !game.founded)
+            FilledButton(
+              onPressed: () => showFoundDialog(context, game, c),
+              child: const Text('Found company here'),
+            ),
+          if (c != null && game.headquarters?.iso3 == c.iso3)
+            Text('Headquarters of ${game.companyName}',
+                style: const TextStyle(
+                    color: _ink, fontWeight: FontWeight.bold)),
         ],
       ),
     );
