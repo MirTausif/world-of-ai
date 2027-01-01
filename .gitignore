@@ -1,4 +1,9 @@
-.gradle/
+.dart_tool/
+.packages
 build/
-app/build/
-local.properties
+.pub-cache/
+.pub/
+android/.gradle/
+android/local.properties
+*.iml
+.idea/
