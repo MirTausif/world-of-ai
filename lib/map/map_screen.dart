@@ -3,7 +3,9 @@ import 'package:flutter/material.dart';
 import '../data/game_data.dart';
 import '../game/clock.dart';
 import '../game/game_state.dart';
+import '../home/expansion_panel.dart';
 import '../home/found_dialog.dart';
+import '../home/panels.dart';
 import '../home/hud.dart';
 import 'world_map.dart';
 
@@ -144,6 +146,12 @@ class _CountryCard extends StatelessWidget {
             FilledButton(
               onPressed: () => showFoundDialog(context, game, c),
               child: const Text('Found company here'),
+            ),
+          if (c != null && game.founded)
+            FilledButton(
+              onPressed: () =>
+                  showPanel(context, c.name, expansionPanel(game, c)),
+              child: const Text('Expand here'),
             ),
           if (c != null && game.headquarters?.iso3 == c.iso3)
             Text('Headquarters of ${game.companyName}',

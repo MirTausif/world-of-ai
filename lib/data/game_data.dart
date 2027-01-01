@@ -90,7 +90,9 @@ class WorldEvent {
 /// All historical data. Pure data access, no UI and no game rules.
 class GameData {
   GameData(this.countries, this.companies, this.models, this.events,
-      this.economy);
+      this.economy,
+      [this.infra = const {}]);
+  final Map<String, dynamic> infra;
   final Economy economy;
   final List<Country> countries;
   final List<Company> companies;
@@ -114,6 +116,7 @@ class GameData {
       await read('events', WorldEvent.fromJson),
       Economy.fromJson(jsonDecode(
           await b.loadString('assets/data/economy.json'))),
+      jsonDecode(await b.loadString('assets/data/infra.json')),
     );
   }
 

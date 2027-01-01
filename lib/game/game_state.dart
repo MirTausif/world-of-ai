@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 
 import '../data/game_data.dart';
 import 'economy.dart';
+import 'expansion.dart';
 import 'rivals.dart';
 
 /// A kind of model the player can train. All numbers are game design values.
@@ -31,6 +32,10 @@ class GameState extends ChangeNotifier {
   static final start = DateTime(2022, 1, 1);
 
   Economy economy = const Economy();
+  final expansion = Expansion();
+  List<Country> countries = const [];
+  int get totalGpus => gpus + expansion.owned;
+  void refresh() => notifyListeners();
   DateTime today = start;
   String? companyName;
   Country? headquarters;
@@ -76,7 +81,7 @@ class GameState extends ChangeNotifier {
 
   /// Users the current GPUs and engineers can serve.
   int get capacity =>
-      math.min(gpus * usersPerGpu, engineers * usersPerEngineer);
+      math.min(totalGpus * usersPerGpu, engineers * usersPerEngineer);
 
   /// Hiring costs one month of salary.
   void hire(bool researcher, int n) => _change(() {
@@ -97,7 +102,7 @@ class GameState extends ChangeNotifier {
 
   void rent(int n) => _change(() {
         gpus = math.max(0, gpus + n);
-        users = math.min(users, gpus * usersPerGpu.toDouble());
+        users = math.min(users, totalGpus * usersPerGpu.toDouble());
       });
   void setPrice(int i) => _change(() => price = i);
   void train(int i) => _change(() {
@@ -109,17 +114,19 @@ class GameState extends ChangeNotifier {
   bool ready(Plan p) =>
       researchers >= p.researchers &&
       engineers >= p.engineers &&
-      gpus >= p.gpus;
+      totalGpus >= p.gpus;
 
   double get monthlyIncome => users * prices[price];
   double get monthlyCost =>
       researchers * salary(true) +
       engineers * salary(false) +
-      gpus * gpu.usd * 24 * 30;
+      gpus * gpu.usd * 24 * 30 +
+      expansion.monthly(this, countries);
 
   void tick(GameData data) {
     if (!founded || bankrupt) return;
     today = DateTime(today.year, today.month, today.day + 1);
+    expansion.tick();
     final t = training;
     if (t != null && ready(plans[t]) && ++trainedDays >= plans[t].days) {
       final p = plans[t];
@@ -138,6 +145,7 @@ class GameState extends ChangeNotifier {
           2 *
           _demand[price] *
           market *
+          expansion.marketBonus(countries) *
           economy.demand(today);
       users += (target - users) * 0.05;
       // Users who cannot be served leave at once.
@@ -168,6 +176,7 @@ class GameState extends ChangeNotifier {
         'version': version,
         'released': released?.toIso8601String(),
         'users': users,
+        'ex': expansion.toJson(),
       };
 
   void load(Map<String, dynamic> j, List<Country> countries) {
@@ -186,6 +195,7 @@ class GameState extends ChangeNotifier {
     version = j['version'] ?? 0;
     released = DateTime.tryParse(j['released'] ?? '');
     users = (j['users'] as num?)?.toDouble() ?? 0;
+    expansion.load(j['ex']);
     speed = 0;
   }
 

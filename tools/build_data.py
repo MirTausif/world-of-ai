@@ -3,6 +3,8 @@ Usage: python3 tools/build_data.py <folder containing claude-data/> """
 import json, re, sys
 from pathlib import Path
 
+if "--force" not in sys.argv:
+    sys.exit("STOP: raw data is older than assets/data. Running this loses history.")
 RAW = Path(sys.argv[1]) / "claude-data"
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data"
 OFFICIAL = {"openai.com", "anthropic.com", "blog.google", "deepmind.google",
