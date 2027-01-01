@@ -17,15 +17,16 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: subosito/flutter-action@v2
         with:
-          gradle-version: "8.7"
-      - run: gradle assembleDebug --no-daemon
-        env:
-          BUILD_NUMBER: ${{ github.run_number }}
+          channel: stable
+          cache: true
+      - run: chmod +x android/gradlew
+      - run: flutter pub get
+      - run: flutter build apk --debug --build-number ${{ github.run_number }} --build-name 0.1.${{ github.run_number }}
       - name: Publish APK
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk WorldOfAi-${{ github.run_number }}.apk
+          cp build/app/outputs/flutter-apk/app-debug.apk WorldOfAi-${{ github.run_number }}.apk
           gh release create "build-${{ github.run_number }}" WorldOfAi-${{ github.run_number }}.apk \
             --title "Test build ${{ github.run_number }}" --target "${{ github.sha }}" --prerelease
         env:
