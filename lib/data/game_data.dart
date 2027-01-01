@@ -21,7 +21,11 @@ class Country {
         population = Fact.fromJson(j['population']),
         gdpPerCapita = Fact.fromJson(j['gdpPerCapita']),
         internetPercent = Fact.fromJson(j['internetPercent']),
-        scores = Map<String, num>.from(j['scores']);
+        // "unknown" scores are left out, so callers use their own fallback.
+        scores = {
+          for (final e in (j['scores'] as Map<String, dynamic>).entries)
+            if (e.value is num) e.key: e.value as num
+        };
   final String iso3, name, tier;
   final Fact population, gdpPerCapita, internetPercent;
   final Map<String, num> scores;

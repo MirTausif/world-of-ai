@@ -25,7 +25,7 @@ Widget worldPanel(GameState g, GameData d) => ListenableBuilder(
                 style: TextStyle(color: Colors.red)),
           const Text('Active events here', style: head),
           for (final e in activeEvents(d.events, g.today))
-            if (e.countries.contains(name)) Text('• ${e.title}'),
+            if (hit(e).contains(name)) Text('• ${e.title}'),
           const Text('AI and data laws in force', style: head),
           for (final l in d.laws)
             if (l['country'] == hq.name && past(l['effective_date']))

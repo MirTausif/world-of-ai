@@ -12,7 +12,47 @@ const _alias = {
   'Türkiye': 'Turkey', 'Turkiye': 'Turkey', 'Czechia': 'Czech Republic',
 };
 // Countries that usually impose chip controls are not slowed by them.
-const _imposers = {'United States', 'Netherlands', 'Japan', 'United Kingdom'};
+const _eu = {
+  'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Cyprus', 'Czech Republic',
+  'Denmark', 'Estonia', 'Finland', 'France', 'Germany', 'Greece', 'Hungary',
+  'Ireland', 'Italy', 'Latvia', 'Lithuania', 'Luxembourg', 'Malta',
+  'Netherlands', 'Poland', 'Portugal', 'Romania', 'Slovakia', 'Slovenia',
+  'Spain', 'Sweden',
+};
+const _imposers = {
+  ..._eu, 'United States', 'Japan', 'United Kingdom', 'Canada', 'Australia',
+  'New Zealand', 'South Korea', 'Switzerland', 'Norway', 'Ukraine',
+};
+
+/// Countries an event touches. EU-wide events reach every member.
+Set<String> hit(WorldEvent e) => {
+      ...e.countries,
+      if (e.countries.contains('European Union')) ..._eu,
+    };
+
+/// Links with [hq] in the past year: 1 treaty, -1 sanctions or export limits
+/// across the two sides, 0 both named in a war (data does not say which side).
+Map<String, int> relations(List<WorldEvent> events, DateTime day, String hq) {
+  final out = <String, int>{};
+  for (final e in events) {
+    final age = day.difference(e.date).inDays;
+    if (e.date.isAfter(day) || age >= 365) continue;
+    final all = hit(e);
+    if (!all.contains(hq)) continue;
+    for (final c in all) {
+      if (c == hq) continue;
+      if ((e.category == 'sanctions' || e.category == 'export_control') &&
+          _imposers.contains(c) != _imposers.contains(hq)) {
+        out[c] = -1;
+      } else if (e.category == 'war' && out[c] != -1) {
+        out[c] = 0;
+      } else if (e.category == 'treaty') {
+        out.putIfAbsent(c, () => 1);
+      }
+    }
+  }
+  return out;
+}
 
 String eventName(String country) => _alias[country] ?? country;
 
@@ -28,7 +68,7 @@ Map<String, double> pressure(List<WorldEvent> events, DateTime day,
   for (final e in activeEvents(events, day)) {
     final w = _weight[e.category];
     if (w == null || (only != null && !only.contains(e.category))) continue;
-    for (final c in e.countries) {
+    for (final c in hit(e)) {
       final v = (out[c] ?? 0) + w * (_factor[e.severity] ?? 0.3);
       out[c] = v > 100 ? 100 : v;
     }
@@ -39,6 +79,6 @@ Map<String, double> pressure(List<WorldEvent> events, DateTime day,
 Set<String> restricted(List<WorldEvent> events, DateTime day) => {
       for (final e in activeEvents(events, day))
         if (e.category == 'export_control' || e.category == 'sanctions')
-          for (final c in e.countries)
+          for (final c in hit(e))
             if (!_imposers.contains(c)) c
     };
