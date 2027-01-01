@@ -47,7 +47,9 @@ Widget companyPanel(GameState g) {
 }
 
 Widget serversPanel(GameState g) => _live(g, () => [
-      message('Cloud GPU A100: ${usd(gpuHour * 24)} a day each.'),
+      message('Cloud GPU ${g.gpu.name}: ${usd(g.gpu.usd * 24)} a day each.\n'
+          'Can serve ${g.capacity} users '
+          '(1,000 per GPU, 2,000 per engineer).'),
       _counter('GPUs', g.gpus, g.rent),
       _counter('GPUs, 8 at a time', g.gpus, g.rent, 8),
       _counter('GPUs, 64 at a time', g.gpus, g.rent, 64),
@@ -58,7 +60,7 @@ Widget labPanel(GameState g) => _live(g, () {
       return [
         if (g.model != null) ...[
           message('${g.model}: quality ${g.quality}, '
-              '${g.users.round()} users'),
+              '${g.users.round()} of ${g.capacity} users served'),
           Wrap(spacing: 8, children: [
             for (var i = 0; i < prices.length; i++)
               ChoiceChip(

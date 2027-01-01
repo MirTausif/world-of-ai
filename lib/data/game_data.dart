@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../game/economy.dart';
+
 /// A collected value. [value] is null when unknown, never guessed.
 class Fact {
   const Fact(this.value, this.isEstimate);
@@ -25,6 +27,19 @@ class Country {
   final Map<String, num> scores;
 }
 
+/// Company figures as known on [date]. A missing figure stays unknown.
+class Snapshot {
+  Snapshot.fromJson(Map<String, dynamic> j)
+      : date = DateTime.parse(j['date']),
+        valuationUsd = _fact(j['valuationUsd']),
+        revenueUsd = _fact(j['revenueUsd']),
+        employees = _fact(j['employees']);
+  final DateTime date;
+  final Fact valuationUsd, revenueUsd, employees;
+  static Fact _fact(Map<String, dynamic>? j) =>
+      j == null ? const Fact(null, false) : Fact.fromJson(j);
+}
+
 class Company {
   Company.fromJson(Map<String, dynamic> j)
       : name = j['name'] as String,
@@ -33,7 +48,12 @@ class Company {
         valuationUsd = Fact.fromJson(j['valuationUsd']),
         revenueUsd = Fact.fromJson(j['revenueUsd']),
         fundingUsd = Fact.fromJson(j['fundingUsd']),
-        products = List<String>.from(j['products']);
+        products = List<String>.from(j['products']),
+        history = [
+          for (final h in j['history'] as List? ?? const [])
+            Snapshot.fromJson(h as Map<String, dynamic>)
+        ];
+  final List<Snapshot> history;
   final String name;
   final DateTime asOf;
   final Fact employees, valuationUsd, revenueUsd, fundingUsd;
@@ -69,7 +89,9 @@ class WorldEvent {
 
 /// All historical data. Pure data access, no UI and no game rules.
 class GameData {
-  GameData(this.countries, this.companies, this.models, this.events);
+  GameData(this.countries, this.companies, this.models, this.events,
+      this.economy);
+  final Economy economy;
   final List<Country> countries;
   final List<Company> companies;
   final List<ModelRelease> models;
@@ -90,6 +112,8 @@ class GameData {
       await read('companies', Company.fromJson),
       await read('models', ModelRelease.fromJson),
       await read('events', WorldEvent.fromJson),
+      Economy.fromJson(jsonDecode(
+          await b.loadString('assets/data/economy.json'))),
     );
   }
 

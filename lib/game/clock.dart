@@ -19,6 +19,7 @@ class Clock with WidgetsBindingObserver {
 
   Future<void> start(GameData data) async {
     _prefs = await SharedPreferences.getInstance();
+    game.economy = data.economy;
     final text = _prefs!.getString(_key);
     if (text != null) game.load(jsonDecode(text), data.countries);
     game.addListener(_save);

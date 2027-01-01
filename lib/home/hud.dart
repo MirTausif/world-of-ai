@@ -4,6 +4,7 @@ import '../data/game_data.dart';
 import '../game/game_state.dart';
 import 'company_panels.dart';
 import 'panels.dart';
+import 'rivals_panel.dart';
 import 'ui.dart';
 
 const _months = [

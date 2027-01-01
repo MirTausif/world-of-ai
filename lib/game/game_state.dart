@@ -3,6 +3,8 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 
 import '../data/game_data.dart';
+import 'economy.dart';
+import 'rivals.dart';
 
 /// A kind of model the player can train. All numbers are game design values.
 class Plan {
@@ -20,14 +22,15 @@ const plans = [
 const prices = [5, 20, 40]; // USD per user per month
 const _demand = [1.8, 1.0, 0.45];
 
-/// A100 40GB on Google Cloud, 2022 (collected estimate), USD per hour.
-const gpuHour = 3.67;
+/// Game design values: what one GPU and one engineer can serve.
+const usersPerGpu = 1000, usersPerEngineer = 2000;
 
 /// The player's company, the clock and the economy. No UI here.
 class GameState extends ChangeNotifier {
   static const startMoney = 500000.0;
   static final start = DateTime(2022, 1, 1);
 
+  Economy economy = const Economy();
   DateTime today = start;
   String? companyName;
   Country? headquarters;
@@ -62,13 +65,25 @@ class GameState extends ChangeNotifier {
   void setSpeed(int s) => _change(() => speed = founded && !bankrupt ? s : 0);
 
   /// Monthly salary, based on how expensive the headquarters country is.
+  /// Collected 2022 figures where known, otherwise a game estimate.
   double salary(bool researcher) =>
-      (30000 + (headquarters?.scores['cost_level'] ?? 50) * 1200) /
-      12 *
-      (researcher ? 1.4 : 1);
+      (economy.salary(headquarters?.iso3, researcher) ??
+          (30000 + (headquarters?.scores['cost_level'] ?? 50) * 1200) *
+              (researcher ? 1.4 : 1)) /
+      12;
+
+  GpuRent get gpu => economy.gpu(today.year);
+
+  /// Users the current GPUs and engineers can serve.
+  int get capacity =>
+      math.min(gpus * usersPerGpu, engineers * usersPerEngineer);
 
   /// Hiring costs one month of salary.
   void hire(bool researcher, int n) => _change(() {
+        if (!researcher && n < 0) {
+          users = math.min(users,
+              math.max(0, engineers + n) * usersPerEngineer.toDouble());
+        }
         if (n > 0) {
           if (money < salary(researcher)) return;
           money -= salary(researcher);
@@ -80,7 +95,10 @@ class GameState extends ChangeNotifier {
         }
       });
 
-  void rent(int n) => _change(() => gpus = math.max(0, gpus + n));
+  void rent(int n) => _change(() {
+        gpus = math.max(0, gpus + n);
+        users = math.min(users, gpus * usersPerGpu.toDouble());
+      });
   void setPrice(int i) => _change(() => price = i);
   void train(int i) => _change(() {
         training = i;
@@ -97,8 +115,7 @@ class GameState extends ChangeNotifier {
   double get monthlyCost =>
       researchers * salary(true) +
       engineers * salary(false) +
-      gpus * gpuHour * 24 * 30 +
-      users * 2.6; // serving cost per user
+      gpus * gpu.usd * 24 * 30;
 
   void tick(GameData data) {
     if (!founded || bankrupt) return;
@@ -114,11 +131,17 @@ class GameState extends ChangeNotifier {
       speed = 0;
     }
     if (released != null) {
-      // A model loses one quality point a month as rivals improve.
-      final q = math.max(0, quality - today.difference(released!).inDays ~/ 30);
+      final q = math.max(0, quality - rivalPressure(data.models, released!, today));
       final market = 0.5 + (headquarters!.scores['market_size'] ?? 50) / 100;
-      final target = q * q * 2 * _demand[price] * market;
+      final target = q *
+          q *
+          2 *
+          _demand[price] *
+          market *
+          economy.demand(today);
       users += (target - users) * 0.05;
+      // Users who cannot be served leave at once.
+      users = math.min(users, capacity.toDouble());
     }
     money += (monthlyIncome - monthlyCost) / 30;
     if (bankrupt || data.eventsOn(today).any((e) => e.severity == 'major')) {

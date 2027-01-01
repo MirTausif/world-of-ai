@@ -36,24 +36,6 @@ Widget message(String text) => Padding(
       child: Text(text, style: const TextStyle(color: ink)),
     );
 
-Widget rivalsPanel(GameState game, GameData data) {
-  final list = game.rivals(data);
-  return ListView.builder(
-    shrinkWrap: true,
-    itemCount: list.length,
-    itemBuilder: (context, i) {
-      final c = list[i];
-      return ListTile(
-        dense: true,
-        leading: CircleAvatar(backgroundColor: pink, child: Text(c.name[0])),
-        title: Text(c.name),
-        subtitle: Text('Value \$${shortFact(c.valuationUsd)}   '
-            'Staff ${shortFact(c.employees)}'),
-      );
-    },
-  );
-}
-
 Widget newsPanel(GameState game, GameData data) {
   final list = game.news(data);
   if (list.isEmpty) return message('No news yet.');
