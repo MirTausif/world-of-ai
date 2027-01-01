@@ -1,0 +1,102 @@
+import 'dart:convert';
+
+import 'package:flutter/material.dart' show DateUtils;
+import 'package:flutter/services.dart';
+
+/// A collected value. [value] is null when unknown, never guessed.
+class Fact {
+  const Fact(this.value, this.isEstimate);
+  factory Fact.fromJson(Map<String, dynamic> j) =>
+      Fact(j['v'] as num?, j['est'] as bool);
+  final num? value;
+  final bool isEstimate;
+}
+
+class Country {
+  Country.fromJson(Map<String, dynamic> j)
+      : iso3 = j['iso3'] as String,
+        name = j['name'] as String,
+        tier = j['tier'] as String,
+        population = Fact.fromJson(j['population']),
+        gdpPerCapita = Fact.fromJson(j['gdpPerCapita']),
+        internetPercent = Fact.fromJson(j['internetPercent']),
+        scores = Map<String, num>.from(j['scores']);
+  final String iso3, name, tier;
+  final Fact population, gdpPerCapita, internetPercent;
+  final Map<String, num> scores;
+}
+
+class Company {
+  Company.fromJson(Map<String, dynamic> j)
+      : name = j['name'] as String,
+        asOf = DateTime.parse(j['asOf']),
+        employees = Fact.fromJson(j['employees']),
+        valuationUsd = Fact.fromJson(j['valuationUsd']),
+        revenueUsd = Fact.fromJson(j['revenueUsd']),
+        fundingUsd = Fact.fromJson(j['fundingUsd']),
+        products = List<String>.from(j['products']);
+  final String name;
+  final DateTime asOf;
+  final Fact employees, valuationUsd, revenueUsd, fundingUsd;
+  final List<String> products;
+}
+
+class ModelRelease {
+  ModelRelease.fromJson(Map<String, dynamic> j)
+      : name = j['name'] as String,
+        company = j['company'] as String,
+        date = DateTime.parse(j['date']),
+        type = j['type'] as String,
+        access = j['access'] as String,
+        officialSource = j['officialSource'] as bool;
+  final String name, company, type, access;
+  final DateTime date;
+  final bool officialSource;
+}
+
+class WorldEvent {
+  WorldEvent.fromJson(Map<String, dynamic> j)
+      : id = j['id'] as String,
+        title = j['title'] as String,
+        category = j['category'] as String,
+        countries = List<String>.from(j['countries']),
+        date = DateTime.parse(j['date']),
+        severity = j['severity'] as String,
+        description = j['description'] as String;
+  final String id, title, category, severity, description;
+  final List<String> countries;
+  final DateTime date;
+}
+
+/// All historical data. Pure data access, no UI and no game rules.
+class GameData {
+  GameData(this.countries, this.companies, this.models, this.events);
+  final List<Country> countries;
+  final List<Company> companies;
+  final List<ModelRelease> models;
+  final List<WorldEvent> events;
+
+  static Future<GameData> load([AssetBundle? bundle]) async {
+    final b = bundle ?? rootBundle;
+    Future<List<T>> read<T>(
+        String file, T Function(Map<String, dynamic>) make) async {
+      final text = await b.loadString('assets/data/$file.json');
+      return (jsonDecode(text) as List)
+          .map((e) => make(e as Map<String, dynamic>))
+          .toList();
+    }
+
+    return GameData(
+      await read('countries', Country.fromJson),
+      await read('companies', Company.fromJson),
+      await read('models', ModelRelease.fromJson),
+      await read('events', WorldEvent.fromJson),
+    );
+  }
+
+  /// The game must never show history before its date arrives.
+  Iterable<WorldEvent> eventsOn(DateTime day) =>
+      events.where((e) => DateUtils.sameDay(e.date, day));
+  Iterable<ModelRelease> releasesOn(DateTime day) =>
+      models.where((m) => DateUtils.sameDay(m.date, day));
+}
