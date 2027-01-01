@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/game_data.dart';
 import '../game/game_state.dart';
 import '../game/rivals.dart';
+import 'company_logo.dart';
 import 'ui.dart';
 
 Widget _row(String label, ({Fact now, Fact? before}) f, [String unit = '']) {
@@ -39,8 +40,7 @@ Widget rivalsPanel(GameState game, GameData data) => ListenableBuilder(
             final m = latestModel(data.models, c.name, day);
             return ListTile(
               dense: true,
-              leading:
-                  CircleAvatar(backgroundColor: pink, child: Text(c.name[0])),
+              leading: companyLogo(c.name),
               title: Text(c.name),
               subtitle: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,

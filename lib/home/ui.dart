@@ -8,7 +8,7 @@ const pink = Color(0xFFFF6B9D);
 
 BoxDecoration card([Color color = Colors.white]) => BoxDecoration(
       color: color,
-      border: Border.all(color: ink, width: 3),
+      border: Border.all(color: ink, width: 2),
       borderRadius: BorderRadius.circular(18),
     );
 

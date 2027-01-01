@@ -89,6 +89,20 @@ class WorldEvent {
   final String id, title, category, severity, description;
   final List<String> countries;
   final DateTime date;
+
+  /// From event-fields.json. [ongoing] means still running at end-2026.
+  DateTime? end;
+  bool ongoing = false;
+  List<String> sideA = const [], sideB = const [];
+  String status = 'unknown';
+
+  void addFields(Map<String, dynamic> j) {
+    ongoing = j['end_date'] == 'ongoing';
+    end = DateTime.tryParse('${j['end_date']}');
+    sideA = List<String>.from(j['side_a'] ?? const []);
+    sideB = List<String>.from(j['side_b'] ?? const []);
+    status = '${j['verification_status'] ?? 'unknown'}';
+  }
 }
 
 /// All historical data. Pure data access, no UI and no game rules.
@@ -123,6 +137,15 @@ class GameData {
           await b.loadString('assets/data/economy.json'))),
       jsonDecode(await b.loadString('assets/data/infra.json')),
     );
+    final fields = {
+      for (final f in jsonDecode(
+          await b.loadString('assets/data/event-fields.json')) as List)
+        f['event_id']: f as Map<String, dynamic>
+    };
+    for (final e in data.events) {
+      final f = fields[e.id];
+      if (f != null) e.addFields(f);
+    }
     data.laws = jsonDecode(await b.loadString('assets/data/ai-laws.json'));
     data.cases = jsonDecode(await b.loadString('assets/data/lawsuits.json'));
     return data;

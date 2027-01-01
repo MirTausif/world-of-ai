@@ -6,6 +6,7 @@ import '../data/game_data.dart';
 import 'economy.dart';
 import 'expansion.dart';
 import 'finance.dart';
+import 'future.dart';
 import 'geo.dart';
 import 'rivals.dart';
 import 'risk.dart';
@@ -41,6 +42,7 @@ class GameState extends ChangeNotifier {
   final expansion = Expansion();
   final finance = Finance();
   final risk = Risk();
+  final future = FutureWorld();
   double geoDemand = 1, geoGpu = 1;
   List<Country> countries = const [];
   int get totalGpus => gpus + expansion.owned;
@@ -61,7 +63,7 @@ class GameState extends ChangeNotifier {
 
   bool get founded => companyName != null;
   bool get bankrupt =>
-      risk.shutdown || (money < 0 && finance.debtDays >= debtLimit);
+      future.ending != null || risk.shutdown || (money < 0 && finance.debtDays >= debtLimit);
 
   void _change(VoidCallback f) {
     f();
@@ -170,6 +172,9 @@ class GameState extends ChangeNotifier {
     final here = eventName(headquarters!.name);
     geoDemand = 1 - 0.3 * (pressure(data.events, today)[here] ?? 0) / 100;
     geoGpu = restricted(data.events, today).contains(here) ? 1.25 : 1;
+    if (today.isAfter(historyEnd)) future.tick(this);
+    geoDemand *= future.demand;
+    geoGpu *= future.gpu;
     finance.update(this, data);
     money += (totalIncome - monthlyCost) / 30;
     finance.debtDays = money < 0 ? finance.debtDays + 1 : 0;
@@ -201,6 +206,7 @@ class GameState extends ChangeNotifier {
         'ex': expansion.toJson(),
         'fin': finance.toJson(),
         'risk': risk.toJson(),
+        'fw': future.toJson(),
       };
 
   void load(Map<String, dynamic> j, List<Country> countries) {
@@ -222,6 +228,7 @@ class GameState extends ChangeNotifier {
     expansion.load(j['ex']);
     finance.load(j['fin']);
     risk.load(this, j['risk']);
+    future.load(j['fw']);
     speed = 0;
   }
 
@@ -237,5 +244,7 @@ class GameState extends ChangeNotifier {
         for (final m in data.models)
           if (!m.date.isAfter(today))
             (date: m.date, title: '${m.company} released ${m.name}', detail: ''),
+        for (final n in future.news)
+          (date: n.date, title: n.title, detail: ''),
       ]..sort((a, b) => b.date.compareTo(a.date));
 }

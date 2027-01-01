@@ -1,0 +1,3831 @@
+[
+ {
+  "event_id": "2022-myanmar-civil-war-intensifies",
+  "end_date": "ongoing",
+  "side_a": [
+   "Myanmar military junta (Tatmadaw)"
+  ],
+  "side_b": [
+   "People's Defence Forces and ethnic armed organisations"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://www.irrawaddy.com/opinion/commentary/myanmar-2026-a-year-of-counterfeit-legitimacy.html",
+  "note": "Start date in file is a 2022 year-start placeholder (war began after 2021 coup), hence estimate; fighting still reported through Dec 2026, so ongoing at end-2026."
+ },
+ {
+  "event_id": "2022-rcep-enters-into-force",
+  "end_date": "2022-01-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.mofa.go.jp/press/release/press4e_003051.html",
+  "note": "Single-day entry into force for initial ratifying members on 1 Jan 2022; agreement itself remains in force."
+ },
+ {
+  "event_id": "2022-tigray-war-ongoing",
+  "end_date": "2022-11-02",
+  "side_a": [
+   "Ethiopian federal government and allied forces, including Eritrean forces"
+  ],
+  "side_b": [
+   "Tigray People's Liberation Front (TPLF) / Tigrayan forces"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://www.aljazeera.com/amp/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au",
+  "note": "Start date is a 2022 year-start placeholder (war began 2020), hence estimate; Pretoria cessation-of-hostilities agreement signed 2 Nov 2022 (effective 3 Nov)."
+ },
+ {
+  "event_id": "2022-kazakhstan-unrest",
+  "end_date": "2022-01-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.jpost.com/international/article-692164",
+  "note": "Reuters report 11 Jan: order largely restored, CSTO mission complete and withdrawal to begin; state of emergency/CSTO presence ran longer."
+ },
+ {
+  "event_id": "2022-tonga-volcano-tsunami",
+  "end_date": "2022-01-15",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://pacific-data.sprep.org/system/files/572458fa-e6ec-430e-bffc-a29746648cc8/OCHA%2520Tonga%2520Volcanic%2520EruptionFlash%2520Update%25202022_01_16.pdf",
+  "note": "Main Hunga eruption and tsunami on 15 Jan 2022; smaller activity preceded it."
+ },
+ {
+  "event_id": "2022-red-cross-data-breach",
+  "end_date": "2022-01-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.icrc.org/en/document/cyber-attack-icrc-what-we-know",
+  "note": "ICRC determined on 18 Jan 2022 data was accessed and took servers offline; actual breach began 9 Nov 2021, so end_date is discovery/containment date for this dated event."
+ },
+ {
+  "event_id": "2022-canada-freedom-convoy",
+  "end_date": "2022-02-23",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.wcmu.org/health-science-and-environment/2022-02-23/trudeau-revokes-emergency-powers-after-canada-blockades-end",
+  "note": "Ottawa occupation cleared by 20 Feb and border blockades ended; Emergencies Act revoked 23 Feb 2022, used as formal end."
+ },
+ {
+  "event_id": "2022-burkina-faso-coup-january",
+  "end_date": "2022-01-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/1/24/burkina-faso-army-says-it-has-deposed-president-kabore",
+  "note": "Army announced deposition of President Kabore on 24 Jan 2022 after unrest from 23 Jan."
+ },
+ {
+  "event_id": "2022-russia-invades-ukraine",
+  "end_date": "ongoing",
+  "side_a": [
+   "Russia"
+  ],
+  "side_b": [
+   "Ukraine"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.eeas.europa.eu/eeas/eu-targets-russias-alternative-starlink-tightens-pressure-its-crypto-and-energy-sectors-and_en",
+  "note": "EU Dec 2026 measures still target resources sustaining Russia's war effort against Ukraine; no end by end-2026."
+ },
+ {
+  "event_id": "2022-viasat-cyberattack",
+  "end_date": "2022-02-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2022/05/10/russian-cyber-operations-against-ukraine-declaration-by-the-high-representative-on-behalf-of-the-european-union/",
+  "note": "EU: KA-SAT cyberattack took place 24 Feb 2022, one hour before invasion; single-day attack, recovery took longer."
+ },
+ {
+  "event_id": "2022-western-sanctions-russia",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States",
+   "United Kingdom",
+   "European Union (including Germany and France)",
+   "Japan",
+   "Canada",
+   "Australia"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.eeas.europa.eu/eeas/eu-targets-russias-alternative-starlink-tightens-pressure-its-crypto-and-energy-sectors-and_en",
+  "note": "Sanctions regime expanded/continued through Dec 2026 (EU 22nd package, economic sanctions extended); ongoing at end-2026. Sides are sanctioning states/bloc vs sanctioned state."
+ },
+ {
+  "event_id": "2022-south-korea-election",
+  "end_date": "2022-03-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/3/9/south-korean-opposition-candidate-yoon-wins-presidential-election",
+  "note": "Election day 9 Mar 2022; result confirmed as counting completed into 10 Mar local time."
+ },
+ {
+  "event_id": "2022-fed-first-rate-hike",
+  "end_date": "2022-03-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+  "note": "FOMC raised target range on 16 Mar 2022; single decision event starting the hike cycle."
+ },
+ {
+  "event_id": "2022-japan-earthquake",
+  "end_date": "2022-03-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.bousai.go.jp/en/documentation/white_paper/pdf/2022/SF1-5.pdf",
+  "note": "M7.4 earthquake at 23:36 on 16 Mar 2022 off Fukushima; tsunami advisory lifted 17 Mar."
+ },
+ {
+  "event_id": "2022-microsoft-lapsus-hack",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.watchguard.com/wgrd-news/blog/what-were-biggest-cyberattacks-2022",
+  "note": "Grouped early-2022 breaches (Microsoft/NVIDIA/Samsung etc.) have no single verifiable end date; file itself notes exact start day unverified, so end_date and status unknown rather than guessed."
+ },
+ {
+  "event_id": "2022-shanghai-lockdown",
+  "end_date": "2022-06-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.business-standard.com/amp/article/international/shanghai-city-to-lift-two-month-covid-lockdown-restrictions-on-june-1-122053000927_1.html",
+  "note": "Reuters: Shanghai lifted two-month lockdown from midnight 1 June 2022; some restrictions remained after reopening."
+ },
+ {
+  "event_id": "2022-yemen-truce",
+  "end_date": "2022-10-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://digitallibrary.un.org/record/3995872/files/S_PV.9199-EN.pdf",
+  "note": "UN Security Council record: nationwide truce in effect from 2 Apr formally expired 2 Oct 2022 without renewal."
+ },
+ {
+  "event_id": "2022-hungary-election",
+  "end_date": "2022-04-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN11909/IN11909.2.pdf",
+  "note": "Parliamentary election held 3 Apr 2022, Fidesz victory; single-day vote."
+ },
+ {
+  "event_id": "2022-south-africa-floods",
+  "end_date": "2022-04-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://adore.ifrc.org/Download.aspx?FileId=538789",
+  "note": "Estimate basis: IFRC says record rains 8-12 Apr 2022 inundated Durban/KwaZulu-Natal; flooding impacts and death reports continued after 12 Apr and file death toll differs from later official counts."
+ },
+ {
+  "event_id": "2022-sri-lanka-default",
+  "end_date": "2022-04-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/economy/2022/4/12/sri-lanka-to-suspend-foreign-debt-payments",
+  "note": "Single-day announcement 12 Apr 2022 suspending foreign debt payments; suspension itself was interim pending restructuring."
+ },
+ {
+  "event_id": "2022-costa-rica-ransomware",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.bleepingcomputer.com/news/security/how-conti-ransomware-hacked-and-encrypted-the-costa-rican-government/amp/",
+  "note": "No reliable formal all-clear/end date found; some agencies resumed in early June 2022 and Conti shut its leak/negotiation sites in late June, so exact incident end is unknown rather than guessed."
+ },
+ {
+  "event_id": "2022-france-election",
+  "end_date": "2022-04-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.electionguide.org/elections/id/3803/",
+  "note": "Single-day second-round runoff voting on 24 April 2022; end_date equals event date."
+ },
+ {
+  "event_id": "2022-philippines-election",
+  "end_date": "2022-05-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.teneo.com/insights/political-compass/weekly-political-compass-5-23-22/",
+  "note": "Single-day general election voting on 9 May 2022; later congressional canvass excluded."
+ },
+ {
+  "event_id": "2022-terra-luna-collapse",
+  "end_date": "2022-05-13",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna",
+  "note": "Collapse phase ended around 13 May 2022 when major exchanges ended Terra token trading after >99% LUNA slump and chain halts on 12 May; later revival/fork excluded, so date is an estimate of collapse end."
+ },
+ {
+  "event_id": "2022-australia-election",
+  "end_date": "2022-05-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.teneo.com/insights/political-compass/weekly-political-compass-5-23-22/",
+  "note": "Single-day federal election voting on 21 May 2022; later counting/swearing-in excluded."
+ },
+ {
+  "event_id": "2022-india-bangladesh-floods",
+  "end_date": "2022-10-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/2022_India%E2%80%93Bangladesh_floods",
+  "note": "Flood series is dated May-October 2022 with a third Assam wave in October; no exact final day given, so 31 October is a month-end estimate."
+ },
+ {
+  "event_id": "2022-lamda-sentience-claim",
+  "end_date": "2022-06-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.arabnews.com/media/google-suspends-engineer-who-claims-its-ai-is-sentient-2102651",
+  "note": "Single-day public claim: Lemoine published 'Is LaMDA Sentient?' on 11 June 2022; later leave/firing excluded."
+ },
+ {
+  "event_id": "2022-europe-heatwaves",
+  "end_date": "2022-09-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/2022_European_heatwaves",
+  "note": "Heatwave series duration given as 10 June-12 September 2022, ending with smaller French heatwave on 12 September."
+ },
+ {
+  "event_id": "2022-coinbase-layoffs",
+  "end_date": "2022-06-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.globalbankingandfinance.com/factbox-companies-cut-jobs-freeze-hiring-to-prepare-for-economic-slowdown-2/",
+  "note": "Single-day layoff announcement on 14 June 2022 (about 1,100 jobs); end_date equals event date."
+ },
+ {
+  "event_id": "2022-gazprom-cuts-gas",
+  "end_date": "2022-09-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/russias-gazprom-keeps-gas-pipeline-to-germany-switched-off/article65842918.ece",
+  "note": "Cuts from mid-June culminated on 2 September 2022 when Gazprom said Nord Stream 1 deliveries could not resume indefinitely; category is energy_supply_disruption, not war/sanctions/export_control, so sides are null."
+ },
+ {
+  "event_id": "2022-pakistan-floods",
+  "end_date": "2022-10-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.britannica.com/event/Pakistan-floods-of-2022",
+  "note": "Flooding is dated June-October 2022 with no exact final day; 31 October is a month-end estimate, standing water/humanitarian effects continued longer."
+ },
+ {
+  "event_id": "2022-colombia-election",
+  "end_date": "2022-06-19",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://clas.osu.edu/news/tale-two-colonies-examining-filipino-and-colombian-elections-and-their-victors",
+  "note": "Single-day presidential runoff voting on 19 June 2022 electing Gustavo Petro."
+ },
+ {
+  "event_id": "2022-afghanistan-earthquake",
+  "end_date": "2022-06-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://reliefweb.int/report/afghanistan/acaps-briefing-note-afghanistan-earthquake-paktika-and-khost-provinces-23-june-2022",
+  "note": "Single-day main shock on 22 June 2022 local time; aftershocks/rescue excluded."
+ },
+ {
+  "event_id": "2022-japan-election",
+  "end_date": "2022-07-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.cambridge.org/core/journals/political-data-yearbook/article/japan-political-developments-and-data-in-2022/B4FF0FF23794E0C1A873C62C4E40DECE",
+  "note": "Single-day House of Councillors election on 10 July 2022."
+ },
+ {
+  "event_id": "2022-albania-cyberattack",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.kryeministria.al/en/newsroom/videomesazh-i-kryeministrit-edi-rama/",
+  "note": "Exact restoration end date not reliably established; official statement confirms 15 July attack and that all systems came back fully operational after weeks of restoration work, without giving the completion date."
+ },
+ {
+  "event_id": "2022-black-sea-grain-initiative",
+  "end_date": "2023-07-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/business/black-sea-grain-deal-expires-after-russia-quits-july-2023/",
+  "note": "Deal expired 17 July 2023 after Russia quit; category is treaty, so sides are null despite war context."
+ },
+ {
+  "event_id": "2022-shopify-layoffs",
+  "end_date": "2022-07-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.globalbankingandfinance.com/factbox-companies-cut-jobs-freeze-hiring-to-prepare-for-economic-slowdown-2/",
+  "note": "Single-day layoff announcement on 26 July 2022 (10% of workforce); end_date equals event date."
+ },
+ {
+  "event_id": "2022-pelosi-taiwan-visit",
+  "end_date": "2022-08-10",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "Taiwan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.straitstimes.com/asia/east-asia/china-military-says-tasks-in-taiwan-strait-completed-troops-to-stay-battle-ready",
+  "note": "War-category event: PLA said joint operations around Taiwan had completed various tasks on 10 August 2022, signalling end of the extended drills; Pelosi/US visit was the trigger, regular patrols continued afterwards."
+ },
+ {
+  "event_id": "2022-kenya-election",
+  "end_date": "2022-08-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2022/9/5/kenyas-supreme-court-upholds-rutos-win-in-presidential-election",
+  "note": "Single-day presidential election voting on 9 August 2022; winner declaration on 15 August and Supreme Court ruling on 5 September excluded."
+ },
+ {
+  "event_id": "2022-stable-diffusion-release",
+  "end_date": "2022-08-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://stability.ai/news-updates/stable-diffusion-public-release",
+  "note": "Single-day public release announcement published 22 August 2022."
+ },
+ {
+  "event_id": "2022-angola-election",
+  "end_date": "2022-08-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2022/8/29/angola-ruling-party-wins-vote-and-president-a-second-term",
+  "note": "Single polling day, 24 August 2022; official results were announced later."
+ },
+ {
+  "event_id": "2022-snap-layoffs",
+  "end_date": "2022-08-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2022/08/31/snap-cuts-20-of-staff-amid-major-restructuring/",
+  "note": "Single-day announcement of the 20% staff reduction on 31 August 2022; implementation followed."
+ },
+ {
+  "event_id": "2022-sweden-election",
+  "end_date": "2022-09-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Swedish_general_election",
+  "note": "Single polling day, 11 September 2022; final results were published later."
+ },
+ {
+  "event_id": "2022-armenia-azerbaijan-clashes",
+  "end_date": "2022-09-14",
+  "side_a": [
+   "Armenia"
+  ],
+  "side_b": [
+   "Azerbaijan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2022/733675/EPRS_ATA(2022)733675_EN.pdf",
+  "note": "Fighting stopped on 14 September 2022 following a ceasefire; later isolated clashes were separate."
+ },
+ {
+  "event_id": "2022-uber-breach",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.nprillinois.org/2022-09-16/after-a-serious-breach-uber-says-its-services-are-operational-again",
+  "note": "Intrusion disclosed 15 September and services were operational again on 16 September, but no formal incident end date was published, so end_date is unknown."
+ },
+ {
+  "event_id": "2022-mahsa-amini-protests",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11170",
+  "note": "Protests continued into January/early 2023 and then subsided without a single documented end date, so end_date is unknown (not ongoing)."
+ },
+ {
+  "event_id": "2022-optus-breach",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/2022_Optus_data_breach",
+  "note": "Breach disclosed 22 September 2022 after the attack was shut down on discovery; investigations and legal proceedings continued with no single formal end date, so end_date is unknown."
+ },
+ {
+  "event_id": "2022-uk-mini-budget-crisis",
+  "end_date": "2022-10-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.aljazeera.com/amp/news/2022/10/14/timeline-british-prime-minister-liz-truss-in-crisis",
+  "note": "Mini-budget on 23 September; most measures were reversed by 17 October and Truss announced her resignation on 20 October, used here as the crisis end (she formally left office 25 October)."
+ },
+ {
+  "event_id": "2022-italy-election",
+  "end_date": "2022-09-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://irishtimes-irishtimes-prod.cdn.arcpublishing.com/world/europe/2022/09/26/italian-election-near-final-results-show-giorgia-meloni-set-to-lead-right-wing-government/",
+  "note": "Single polling day, 25 September 2022."
+ },
+ {
+  "event_id": "2022-nord-stream-sabotage",
+  "end_date": "2022-10-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/Nord_Stream_pipelines_sabotage",
+  "note": "Explosions occurred 26 September 2022; Danish authorities reported Nord Stream 2 pressure stabilised 1 October and Nord Stream 1 on 2 October, though Swedish authorities reported some continued leakage that day."
+ },
+ {
+  "event_id": "2022-hurricane-ian",
+  "end_date": "2022-10-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.nhc.noaa.gov/data/tcr/AL092022_Ian.pdf",
+  "note": "NHC report: Ian became extratropical by 1 October 2022 and had dissipated by 1200 UTC that day."
+ },
+ {
+  "event_id": "2022-burkina-faso-coup-september",
+  "end_date": "2022-10-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/10/2/ousted-leader-damiba-agrees-to-resign-after-burkina-faso-coup",
+  "note": "Coup announced 30 September; Damiba agreed to resign and Traore was named head of state on 2 October 2022."
+ },
+ {
+  "event_id": "2022-russia-annexes-ukraine-regions",
+  "end_date": "2022-09-30",
+  "side_a": [
+   "Russia"
+  ],
+  "side_b": [
+   "Ukraine"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2022/9/30/putin-announces-russian-annexation-of-four-ukrainian-regions",
+  "note": "Single-day annexation proclamation and treaty signing on 30 September 2022; the wider war continued separately."
+ },
+ {
+  "event_id": "2022-us-china-chip-export-controls",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.clearygottlieb.com/news-and-insights/publication-listing/russia-and-beyond-sanctions-developments-and-lessons-for-boards-from-2022",
+  "note": "Controls imposed 7 October 2022 with no expiry; the regime was later expanded and remains in force, so end_date is ongoing."
+ },
+ {
+  "event_id": "2022-medibank-breach",
+  "end_date": "2022-12-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.cyberdaily.au/security/9220-medibank-s-data-breaches-as-they-happened",
+  "note": "Detected/disclosed from 13 October 2022; stolen data was released in tranches, with the remaining data posted 1 December 2022, used as the incident end (legal/regulatory action continued)."
+ },
+ {
+  "event_id": "2022-musk-buys-twitter",
+  "end_date": "2022-10-27",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2022/10/27/elon-musk-bought-twitter/",
+  "note": "Acquisition closed on 27 October 2022."
+ },
+ {
+  "event_id": "2022-seoul-crowd-crush",
+  "end_date": "2022-10-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/10/29/seouls-halloween-stampede-what-we-know-so-far",
+  "note": "Single-night crowd crush on 29 October 2022."
+ },
+ {
+  "event_id": "2022-brazil-election",
+  "end_date": "2022-10-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/10/30/brazil-election-lula-da-silva-narrowly-defeats-jair-bolsonaro",
+  "note": "Single-day presidential runoff on 30 October 2022."
+ },
+ {
+  "event_id": "2022-morbi-bridge-collapse",
+  "end_date": "2022-10-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/10/30/at-least-30-people-killed-in-bridge-collapse-in-india-reports",
+  "note": "Single-day bridge collapse on 30 October 2022."
+ },
+ {
+  "event_id": "2022-israel-election",
+  "end_date": "2022-11-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.crisisgroup.org/sites/default/files/2022-11/israel-elections-q-and-a-08xi22.pdf",
+  "note": "Single polling day, 1 November 2022; Netanyahu bloc won 64 Knesset seats."
+ },
+ {
+  "event_id": "2022-tigray-peace-agreement",
+  "end_date": "2022-11-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.crisisgroup.org/stm/africa/ethiopia/turning-pretoria-deal-lasting-peace-ethiopia",
+  "note": "Signing day in Pretoria; implementation deal followed ten days later. Treaty category, so sides null per rule."
+ },
+ {
+  "event_id": "2022-github-copilot-lawsuit",
+  "end_date": "2022-11-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.finnegan.com/en/insights/articles/insights-from-the-pending-copilot-class-action-lawsuit.html",
+  "note": "Class action filed this day (Doe v. GitHub, N.D. Cal.); end_date is the filing event, not the later litigation."
+ },
+ {
+  "event_id": "2022-twitter-layoffs",
+  "end_date": "2022-11-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2022/11/4/within-a-week-of-take-over-musk-launches-layoffs-across-twitter",
+  "note": "Layoff round carried out this Friday, about 3,700 staff / half the workforce."
+ },
+ {
+  "event_id": "2022-us-midterms",
+  "end_date": "2022-11-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/2022_midterm_elections",
+  "note": "Election day; Republicans gained the House, Democrats held the Senate. Counting/runoffs continued after."
+ },
+ {
+  "event_id": "2022-meta-layoffs",
+  "end_date": "2022-11-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/11/9/meta-to-cut-more-than-11000-jobs",
+  "note": "Announced and access removed this day; more than 11,000 jobs, 13% of workforce."
+ },
+ {
+  "event_id": "2022-ftx-collapse",
+  "end_date": "2022-11-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2022/11/11/distressed-crypto-exchange-ftx-files-for-bankruptcy",
+  "note": "Chapter 11 filing day; bankruptcy proceedings continued long after, not the event end."
+ },
+ {
+  "event_id": "2022-amazon-layoffs",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2022/11/14/amazon-to-lay-off-10000-people-report",
+  "note": "Reports on 2022-11-14 said about 10,000 corporate/tech cuts starting that week; no verified completion date, so end_date null."
+ },
+ {
+  "event_id": "2022-galactica-withdrawn",
+  "end_date": "2022-11-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://venturebeat.com/ai/what-meta-learned-from-galactica-the-doomed-model-launched-two-weeks-before-chatgpt",
+  "note": "Demo launched 2022-11-15 and taken down 2022-11-17 after hallucination/bias outcry."
+ },
+ {
+  "event_id": "2022-malaysia-election",
+  "end_date": "2022-11-19",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/11/19/tight-race-as-votes-counted-in-malaysias-in-general-election",
+  "note": "Polling day produced a hung parliament; government formation followed later."
+ },
+ {
+  "event_id": "2022-cop27-loss-and-damage",
+  "end_date": "2022-11-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unfccc.int/news/cop27-reaches-breakthrough-agreement-on-new-loss-and-damage-fund-for-vulnerable-countries",
+  "note": "COP27 closed this day with agreement to establish loss-and-damage funding arrangements and a dedicated fund."
+ },
+ {
+  "event_id": "2022-cianjur-earthquake",
+  "end_date": "2022-11-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://reliefweb.int/disaster/eq-2022-000363-idn",
+  "note": "Magnitude 5.6 earthquake near Cianjur at 13:21 local time this day; rescue/recovery continued after."
+ },
+ {
+  "event_id": "2022-hp-layoffs",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.businesstimes.com.sg/%69ndex.php/startups-tech/technology/hp-cut-6000-jobs-over-three-years-pc-demand-falters?amp",
+  "note": "Announced 2022-11-22: up to 6,000 jobs over the next three years; no exact verified end date, so end_date null."
+ },
+ {
+  "event_id": "2022-foxconn-zhengzhou-unrest",
+  "end_date": "2022-11-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.moneycontrol.com/news/world/apple-supplier-foxconn-apologises-for-hiring-blunder-at-covid-hit-china-plant-9592151.html",
+  "note": "Violent protests 2022-11-23; largest protests had died down by 2022-11-24 when Foxconn apologised."
+ },
+ {
+  "event_id": "2022-china-white-paper-protests",
+  "end_date": "2022-12-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/2022_COVID-19_protests_in_China",
+  "note": "Protest wave conventionally dated to 2022-12-05; zero-COVID was effectively abandoned 2022-12-07. Exact last protest day is not firmly documented."
+ },
+ {
+  "event_id": "2022-chatgpt-launch",
+  "end_date": "2022-11-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://openai.com/news/?tags=2022",
+  "note": "OpenAI lists Introducing ChatGPT on Nov 30, 2022; single-day launch event."
+ },
+ {
+  "event_id": "2022-lensa-ai-avatar-backlash",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2022/12/05/lensa-ai-app-store-magic-avatars-artists/",
+  "note": "Artist backlash reported 2022-12-05 as Magic Avatars went viral; no discrete verified end date, so end_date null."
+ },
+ {
+  "event_id": "2022-russian-oil-price-cap",
+  "end_date": "ongoing",
+  "side_a": [
+   "G7",
+   "European Union",
+   "Australia"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.csis.org/analysis/progress-report-eu-embargo-and-russian-oil-price-cap",
+  "note": "EU seaborne crude embargo and $60/barrel price cap took effect 2022-12-05; measure remained in force after, so end_date null (ongoing)."
+ },
+ {
+  "event_id": "2022-eu-ai-act-council-position",
+  "end_date": "2022-12-06",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CONSIL:ST_15698_2022_INIT",
+  "note": "Council general approach approved at its 3917th meeting on 6 December 2022."
+ },
+ {
+  "event_id": "2022-peru-self-coup-attempt",
+  "end_date": "2022-12-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2022/12/7/peru-president-pedro-castillo-calls-to-dissolve-congress",
+  "note": "Castillo attempted to dissolve Congress, was removed and arrested, and Boluarte was sworn in the same day."
+ },
+ {
+  "event_id": "2023-peru-protests",
+  "end_date": "2023-03-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/Peruvian_protests_(2022%E2%80%932023)",
+  "note": "Protests dated 2022-12-07 to 2023-03-24 in the source; they waned through March 2023, so the end day is conventional rather than a single formal close."
+ },
+ {
+  "event_id": "2023-amazon-layoffs-jan",
+  "end_date": "2023-01-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/1/5/amazon-to-cut-more-than-18000-roles-ceo-says",
+  "note": "Layoff announcement date (4 Jan memo); single-day announcement event."
+ },
+ {
+  "event_id": "2023-israel-judicial-protests",
+  "end_date": "2023-10-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.jpost.com/israel-news/article-762050",
+  "note": "Mass protests cancelled 7 Oct 2023 after Hamas attack; sporadic demonstrations until war cabinet formed 12 Oct freezing judicial reform, taken as episode end."
+ },
+ {
+  "event_id": "2023-brazil-congress-attack",
+  "end_date": "2023-01-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/1/8/bolsonaro-supporters-storm-government-buildings-in-brazil",
+  "note": "Siege lasted a little over three hours on 8 Jan; buildings retaken same day."
+ },
+ {
+  "event_id": "2023-royal-mail-cyberattack",
+  "end_date": "2023-02-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.computerweekly.com/news/365531554/Royal-Mail-resumes-full-export-service-after-cyber-attack",
+  "note": "Attack 10 Jan disrupted international exports; last remaining international services via Post Office branches reinstated 21 Feb 2023 (some delays remained)."
+ },
+ {
+  "event_id": "2023-andersen-stability-lawsuit",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00201/pdf/USCOURTS-cand-3_23-cv-00201-26.pdf",
+  "note": "Case still in discovery in 2026 (court order 6 May 2026 on Third Amended Complaint); no judgment by end-2026, hearing scheduled 2027."
+ },
+ {
+  "event_id": "2023-microsoft-layoffs",
+  "end_date": "2023-01-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2023/1/18/microsoft-to-layoff-10000-people-increasing-job-cuts-in-tech",
+  "note": "Layoff announcement date; single-day announcement event."
+ },
+ {
+  "event_id": "2023-france-pension-strikes",
+  "end_date": "2023-06-06",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://english.ahram.org.eg/News/502444.aspx",
+  "note": "14th and last nationwide pension protest day in that format on 6 June 2023, per CFDT leader; reform already signed into law in April."
+ },
+ {
+  "event_id": "2023-alphabet-layoffs",
+  "end_date": "2023-01-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2023/1/20/google-parent-to-layoff-10000-employees-in-latest-tech-cuts",
+  "note": "Layoff announcement date; single-day announcement event."
+ },
+ {
+  "event_id": "2023-wagner-sanctions-us",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Wagner Group"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://home.treasury.gov/news/press-releases/jy2384",
+  "note": "OFAC redesignated Wagner as transnational criminal organization 26 Jan 2023; still designated in later Treasury actions and on OFAC SDN list at end-2026, no delisting."
+ },
+ {
+  "event_id": "2023-getty-stability-lawsuit",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://datapacts.com/cases/getty-stability-us/",
+  "note": "US case (filed Delaware 3 Feb 2023, refiled N.D. Cal. Aug 2025) stayed until 13 Jan 2027 with trial set 2028, so pending at end-2026; UK appeal separately dismissed 10 Dec 2026."
+ },
+ {
+  "event_id": "2023-eu-oil-products-ban",
+  "end_date": "ongoing",
+  "side_a": [
+   "European Union",
+   "G7"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/sanctions-energy_en",
+  "note": "EU import ban on Russian refined products from 5 Feb 2023 and G7 product price caps ($100/$45) still in place per current Commission page; cap review suspended until July 2027."
+ },
+ {
+  "event_id": "2023-turkey-syria-earthquakes",
+  "end_date": "2023-02-06",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/78-magnitude-earthquake-hits-turkey/article66476274.ece",
+  "note": "Magnitude 7.8 and 7.5 earthquakes both struck on 6 Feb 2023; single-day disaster event."
+ },
+ {
+  "event_id": "2023-new-start-suspension",
+  "end_date": "2026-02-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://warroom.armywarcollege.edu/articles/new-start/",
+  "note": "Russia suspended participation 21 Feb 2023 and never resumed; treaty itself expired 5 Feb 2026, ending the suspension episode."
+ },
+ {
+  "event_id": "2023-eu-sanctions-10",
+  "end_date": "ongoing",
+  "side_a": [
+   "European Union"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-sanctions-against-russia-following-invasion-ukraine/import-and-export-bans_en",
+  "note": "10th package adopted 25 Feb 2023; EU Russia sanctions regime including its import/export bans still in force in 2026 per Commission page updated Sep 2026."
+ },
+ {
+  "event_id": "2023-nigeria-election",
+  "end_date": "2023-02-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://von.gov.ng/inec-declares-tinubu-winner-of-nigerias-presidential-election/",
+  "note": "Election day 25 Feb 2023; Tinubu declared winner 1 March."
+ },
+ {
+  "event_id": "2023-saudi-iran-deal",
+  "end_date": "2023-03-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2023/3/10/iran-and-saudi-agree-to-restore-relations",
+  "note": "Agreement to restore diplomatic relations reached/signed 10 Mar 2023 in Beijing; single-day signing event."
+ },
+ {
+  "event_id": "2023-svb-collapse",
+  "end_date": "2023-03-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.fdic.gov/news/press-releases/2023/pr23019.html",
+  "note": "California regulators closed Silicon Valley Bank 10 Mar 2023 and FDIC appointed receiver; collapse date."
+ },
+ {
+  "event_id": "2023-meta-layoffs-march",
+  "end_date": "2023-03-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2023/03/14/meta-to-cut-another-10000-jobs-zuckerberg-says/?utm_medium=TCnewsletter&tpcc=TCdailynewsletter",
+  "note": "Layoff announcement date; single-day announcement event."
+ },
+ {
+  "event_id": "2023-credit-suisse-takeover",
+  "end_date": "2023-06-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/8news/medienmitteilungen/2023/06/20230612-mm-vollzug-zusammenschluss-ubs-cs.pdf?sc_lang=en&hash=FFE30A59290F49C2D4054D309B666C27",
+  "note": "Emergency takeover agreed 19 Mar 2023; legal consummation/completion of UBS-Credit Suisse merger 12 June 2023 per FINMA."
+ },
+ {
+  "event_id": "2023-amazon-layoffs-march",
+  "end_date": "2023-03-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.wamc.org/2023-03-20/its-another-mass-layoff-announcement-from-the-tech-sector-this-time-from-amazon?_amp=true",
+  "note": "Layoff announcement date; single-day announcement event."
+ },
+ {
+  "event_id": "2023-ai-pause-letter",
+  "end_date": "2023-03-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+  "note": "Single-day publication of open letter on 22 Mar 2023; no pause was enacted."
+ },
+ {
+  "event_id": "2023-accenture-layoffs",
+  "end_date": "2023-03-23",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2023/03/23/accenture-to-cut-19000-jobs/",
+  "note": "Announcement date; cuts were to be undertaken over next 18 months."
+ },
+ {
+  "event_id": "2023-italy-chatgpt-ban",
+  "end_date": "2023-04-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2023/4/28/chatgpt-available-to-users-in-italy-a-month-after-temporary-ban",
+  "note": "ChatGPT restored in Italy 28 Apr 2023 after Garante demands met."
+ },
+ {
+  "event_id": "2023-finland-nato",
+  "end_date": "2023-04-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally",
+  "note": "Finland deposited instrument of accession and became 31st NATO member 4 Apr 2023."
+ },
+ {
+  "event_id": "2023-sudan-war",
+  "end_date": "ongoing",
+  "side_a": [
+   "Sudanese Armed Forces"
+  ],
+  "side_b": [
+   "Rapid Support Forces"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/africa/us-envoy-meets-sudanese-army-chief-egypt-2026-10-05/",
+  "note": "Reuters Oct 2026: army still fighting RSF since Apr 2023; initiator of first fighting disputed, sides listed SAF vs RSF."
+ },
+ {
+  "event_id": "2023-first-republic-collapse",
+  "end_date": "2023-05-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/first-republic.html",
+  "note": "FDIC: closed 1 May 2023, JPMorgan Chase acquired deposits/substantially all assets."
+ },
+ {
+  "event_id": "2023-hinton-quits-google",
+  "end_date": "2023-05-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.technologyreview.com/2023/05/01/1072478/deep-learning-pioneer-geoffrey-hinton-quits-google/",
+  "note": "Public announcement/report date 1 May 2023; resignation notified previous month."
+ },
+ {
+  "event_id": "2023-wga-strike",
+  "end_date": "2023-09-27",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.wga.org/messagewebview?tempName=Tentative%20Agreement%20Details%20Email%209-26-23",
+  "note": "WGA boards voted to end strike 12:01am PT 27 Sep 2023 after tentative agreement."
+ },
+ {
+  "event_id": "2023-thailand-election",
+  "end_date": "2023-05-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/5/14/thailand-election-results-what-we-know-so-far",
+  "note": "Election day 14 May 2023; Move Forward largest party."
+ },
+ {
+  "event_id": "2023-g7-russia-sanctions",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States",
+   "G7 partners"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/5/19/g7-tightens-sanctions-over-russia-war-ukraine",
+  "note": "Over 300 US sanctions coordinated with G7 on 19 May 2023; Russia sanctions regime remained in force through end-2026."
+ },
+ {
+  "event_id": "2023-micron-china-ban",
+  "end_date": "ongoing",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "Micron Technology"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://techxplore.com/news/2023-05-china-tech-micron-chips-feud.pdf",
+  "note": "AP 21 May 2023: critical infrastructure operators told to stop purchasing Micron; no lifting verified, 2025 reports of Micron exiting China server chips after 2023 ban indicate persistence."
+ },
+ {
+  "event_id": "2023-turkey-election",
+  "end_date": "2023-05-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/5/28/turkey-presidential-election-results-3",
+  "note": "Runoff 28 May 2023; Erdogan 52.14% per Supreme Election Council."
+ },
+ {
+  "event_id": "2023-ai-extinction-statement",
+  "end_date": "2023-05-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.timesofisrael.com/artificial-intelligence-raises-risk-of-extinction-experts-warn/",
+  "note": "AP report 30 May 2023 of Center for AI Safety statement release."
+ },
+ {
+  "event_id": "2023-moveit-attack",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.computerweekly.com/news/366539413/Victims-of-MOVEit-SQL-injection-zero-day-mount-up",
+  "note": "31 May 2023 is disclosure/patch date, exploitation preceded it in May; victim disclosures/extortion continued with no single verified campaign end date."
+ },
+ {
+  "event_id": "2023-ukraine-counteroffensive",
+  "end_date": "2023-11-30",
+  "side_a": [
+   "Ukraine"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive",
+  "note": "No formal end; counteroffensive period run to 30 Nov 2023, generally considered stalled/failed by early Dec 2023."
+ },
+ {
+  "event_id": "2023-kakhovka-dam",
+  "end_date": "2023-06-06",
+  "side_a": [
+   "Russia"
+  ],
+  "side_b": [
+   "Ukraine"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://everywherethen.com/2023/",
+  "note": "Dam breached 6 Jun 2023 in Russian-held territory; attribution disputed (Ukraine blamed Russia, Russia denied). Reliable-source fetch blocked by 429, date from local dataset."
+ },
+ {
+  "event_id": "2023-eu-ai-act-parliament",
+  "end_date": "2023-06-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.europarl.europa.eu/pdfs/news/expert/2023/6/press_release/20230609IPR96212/20230609IPR96212_en.pdf",
+  "note": "European Parliament adopted negotiating position 14 Jun 2023, 499-28."
+ },
+ {
+  "event_id": "2023-eu-sanctions-11",
+  "end_date": "ongoing",
+  "side_a": [
+   "European Union"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://Council.Eu/en/press/press-releases/2023/06/23/russia-s-war-of-aggression-against-ukraine-eu-adopts-11th-package-of-economic-and-individual-sanctions",
+  "note": "EU Council adopted 11th package 23 Jun 2023; EU Russia sanctions remained in force through end-2026."
+ },
+ {
+  "event_id": "2023-wagner-mutiny",
+  "end_date": "2023-06-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://everywherethen.com/2023/",
+  "note": "Mutiny 23-24 Jun 2023, halted by deal 24 Jun. Reliable-source fetch blocked by 429, end date from local dataset."
+ },
+ {
+  "event_id": "2023-france-nahel-riots",
+  "end_date": "2023-07-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/Nahel_Merzouk_riots",
+  "note": "Riots 27 Jun-4 Jul 2023; unrest dropped drastically after 4 Jul (custody counts run to 7 Jul in some reports)."
+ },
+ {
+  "event_id": "2023-netherlands-asml-controls",
+  "end_date": "ongoing",
+  "side_a": [
+   "Netherlands"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://investor.asml.com/node/7486/pdf",
+  "note": "Dutch licence rules published 2023-06-30, effective 2023-09-01 for NXT:2000i and later immersion DUV; China not named in rules but de facto target; controls widened 2024-2025 and still in force end-2026."
+ },
+ {
+  "event_id": "2023-china-gallium-germanium",
+  "end_date": "ongoing",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "United States",
+   "Netherlands",
+   "Japan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_germanium_and_gallium.pdf",
+  "note": "Announced 2023-07-03, licensing effective 2023-08-01 for all destinations; widely seen as countermeasure to US/Netherlands/Japan chip controls. General licensing still in force end-2026 (later US-specific ban was suspended, licensing was not)."
+ },
+ {
+  "event_id": "2023-silverman-meta-lawsuit",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.wipo.int/wipolex/en/text/600751",
+  "note": "Kadrey/Silverman v Meta filed 2023-07-07 (parallel OpenAI suit same day). 2025-06-25 fair-use summary judgment for Meta on training left torrenting-distribution claim unresolved; case still pending end-2026 with hearing set 2027-02-25."
+ },
+ {
+  "event_id": "2023-sag-aftra-strike",
+  "end_date": "2023-11-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.sagaftra.org/tentative-agreement-reached-0",
+  "note": "Strike suspended/ended 00:01 PT 2023-11-09 after tentative agreement reached 2023-11-08."
+ },
+ {
+  "event_id": "2023-grain-deal-collapse",
+  "end_date": "2023-07-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://news.un.org/en/story/2023/07/1138752",
+  "note": "Black Sea Grain Initiative expired 2023-07-17 after Russia withdrew; single-day termination, deal not restored."
+ },
+ {
+  "event_id": "2023-white-house-ai-commitments",
+  "end_date": "2023-07-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/07/21/fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai/",
+  "note": "Seven companies announced voluntary commitments at White House on 2023-07-21; announcement event, single day."
+ },
+ {
+  "event_id": "2023-japan-chip-controls",
+  "end_date": "ongoing",
+  "side_a": [
+   "Japan"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.asahi.com/ajw/articles/14963732",
+  "note": "23 semiconductor equipment items placed under export control effective 2023-07-23; not formally China-specific but aimed at China, individual licences required; still in force end-2026."
+ },
+ {
+  "event_id": "2023-spain-election",
+  "end_date": "2023-07-23",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://data.ipu.org/parliament/ES/ES-LC01/election/ES-LC01-E20230723",
+  "note": "Snap general election held 2023-07-23, no outright majority; election day only, government formation followed later."
+ },
+ {
+  "event_id": "2023-niger-coup",
+  "end_date": "2023-07-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2023/753951/EPRS_BRI(2023)753951_EN.pdf",
+  "note": "President Bazoum detained/removed 2023-07-26; Gen. Tchiani declared himself head of CNSP transitional authority 2023-07-28, completing seizure of power."
+ },
+ {
+  "event_id": "2023-doksuri-floods-china",
+  "end_date": "2023-08-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.mdpi.com/2072-4292/17/13/2301",
+  "note": "Beijing/northern-China extreme rainfall from Doksuri remnants began 2023-07-29 and ended 2023-08-02 (92h event); flooding/recovery continued after rain ended."
+ },
+ {
+  "event_id": "2023-maui-wildfires",
+  "end_date": "2023-09-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/2023_Hawaii_wildfires",
+  "note": "Lahaina fire 100% contained 2023-09-03; Olinda and Kula upcountry Maui fires listed as ending 2023-09-28, used as episode end. Main destructive phase was 2023-08-08 onward."
+ },
+ {
+  "event_id": "2023-us-outbound-investment",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.treas.gov/policy-issues/international/outbound-investment-program/program-regulations",
+  "note": "Executive Order 14105 issued 2023-08-09 covering China incl. Hong Kong/Macau; Treasury final rule effective 2025-01-02 and program still in force end-2026."
+ },
+ {
+  "event_id": "2023-brics-expansion",
+  "end_date": "2023-08-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://news.tv5.com.ph/breaking/read/brics-membership-brics-invites-saudi-iran-and-others-to-join-developing-world-bloc",
+  "note": "Invitation to six countries announced 2023-08-24, final day of Johannesburg summit, membership to take effect 2024-01-01; announcement single day."
+ },
+ {
+  "event_id": "2023-gabon-coup",
+  "end_date": "2023-08-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/8/30/gabon-military-officers-claim-power-say-election-lacked-credibility",
+  "note": "Officers seized power and detained President Ali Bongo on 2023-08-30 hours after election result announced; coup completed same day."
+ },
+ {
+  "event_id": "2023-mgm-caesars-cyberattack",
+  "end_date": "2023-09-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://m.economictimes.com/tech/technology/cyberattack-at-mgm-resorts-expected-to-cost-casino-giant-100-million/amp_articleshow/104237694.cms",
+  "note": "Caesars attack dated 2023-09-07, MGM detected 2023-09-10; MGM announced end of 10-day shutdown 2023-09-20 with vast majority of systems restored, used as episode end."
+ },
+ {
+  "event_id": "2023-morocco-earthquake",
+  "end_date": "2023-09-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/9/8/powerful-6-8-magnitude-earthquake-rattles-morocco",
+  "note": "Magnitude 6.8 earthquake struck late 2023-09-08 local time; single-day seismic event."
+ },
+ {
+  "event_id": "2023-g20-new-delhi",
+  "end_date": "2023-09-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.mea.gov.in/Portal/ForeignRelation/G20_2026.pdf",
+  "note": "New Delhi G20 Leaders Summit held 2023-09-09 to 2023-09-10; African Union admitted and declaration adopted on first day."
+ },
+ {
+  "event_id": "2023-libya-derna-floods",
+  "end_date": "2023-09-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unosat.org/static/unosat_filesystem/3687/UNOSAT_Preliminary_Comprehensive_DA_Report_September2023_FL20230912LBY.pdf",
+  "note": "Storm Daniel hit northeastern Libya night of 2023-09-10 to 2023-09-11; two dams above Derna collapsed early 2023-09-11 causing catastrophic flood."
+ },
+ {
+  "event_id": "2023-uaw-strike",
+  "end_date": "2023-10-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.malaymail.com/amp/news/money/2023/10/31/uaw-reaches-deal-with-gm-ending-strike-against-detroit-automakers/99337",
+  "note": "Tentative deals Ford 2023-10-25, Stellantis 2023-10-28, GM 2023-10-30; UAW suspended strike against Detroit Three on 2023-10-30 (ratification followed in November)."
+ },
+ {
+  "event_id": "2023-karabakh-offensive",
+  "end_date": "2023-09-20",
+  "side_a": [
+   "Azerbaijan"
+  ],
+  "side_b": [
+   "Artsakh",
+   "Armenia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://news.tv5.com.ph/breaking/read/ceasefire-armenian-separatists-in-karabakh-surrender-and-agree-to-ceasefire-after-azerbaijani-offensive",
+  "note": "Azerbaijan launched offensive 2023-09-19; Artsakh forces surrendered and ceasefire took effect 13:00 2023-09-20. Armenia did not intervene militarily."
+ },
+ {
+  "event_id": "2023-hamas-attack-gaza-war",
+  "end_date": "ongoing",
+  "side_a": [
+   "Hamas"
+  ],
+  "side_b": [
+   "Israel"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/middle-east/israelis-mark-three-years-since-hamas-attack-that-set-off-gaza-assault-2026-10-07/",
+  "note": "Oct 2025 ceasefire halted major fighting but Reuters Oct 2026 reports continued Israeli attacks, Hamas not disarmed and talks deadlocked; war not ended by end-2026."
+ },
+ {
+  "event_id": "2023-poland-election",
+  "end_date": "2023-10-15",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.nprillinois.org/2023-10-15/polish-opposition-leader-tusk-declares-win-as-ruling-conservatives-lose-majority",
+  "note": "Single-day parliamentary election 15 Oct 2023; opposition parties won enough seats to oust PiS."
+ },
+ {
+  "event_id": "2023-us-chip-controls-october",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.bis.gov/node/20219",
+  "note": "BIS 17 Oct 2023 rules tightened advanced-computing/semiconductor-equipment controls chiefly on PRC (also other arms-embargo destinations); controls remained in force and were reinforced in later rules, so ongoing end-2026."
+ },
+ {
+  "event_id": "2023-china-graphite-controls",
+  "end_date": "ongoing",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "Japan",
+   "United States",
+   "India",
+   "South Korea"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20231021-144708/",
+  "note": "Announced 20 Oct 2023, export permits required from 1 Dec 2023; ministry said not targeting a specific country (side_b lists top buyers); controls remained in force, ongoing end-2026."
+ },
+ {
+  "event_id": "2023-myanmar-rebel-offensive",
+  "end_date": "ongoing",
+  "side_a": [
+   "Three Brotherhood Alliance (MNDAA, TNLA, Arakan Army)"
+  ],
+  "side_b": [
+   "Myanmar military junta (Tatmadaw)"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-january-18-2024",
+  "note": "Operation 1027 launched 27 Oct 2023; Jan 2024 ceasefire quickly broke down and offensive continued in later phases, with Myanmar civil war still ongoing end-2026."
+ },
+ {
+  "event_id": "2023-biden-ai-executive-order",
+  "end_date": "2023-10-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/",
+  "note": "Signing/issuance date: Executive Order 14110 of 30 Oct 2023 (later revoked Jan 2025, noted in source)."
+ },
+ {
+  "event_id": "2023-ai-safety-summit",
+  "end_date": "2023-11-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-chairs-statement-2-november/chairs-summary-of-the-ai-safety-summit-2023-bletchley-park",
+  "note": "Summit met at Bletchley Park 1-2 Nov 2023; Bletchley Declaration agreed 1 Nov, summit closed 2 Nov."
+ },
+ {
+  "event_id": "2023-openai-board-crisis",
+  "end_date": "2023-11-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.wamc.org/2023-11-22/openai-reinstates-sam-altman-as-its-chief-executive",
+  "note": "Altman fired 17 Nov; agreement in principle to reinstate him with new initial board announced late 21 Nov US time, reported 22 Nov, capping five-day crisis."
+ },
+ {
+  "event_id": "2023-argentina-election",
+  "end_date": "2023-11-19",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2023/11/20/argentina-elects-outsider-javier-milei-on-platform-of-radical-reform",
+  "note": "Single-day presidential runoff 19 Nov 2023; Milei won about 56% to Massa 44%."
+ },
+ {
+  "event_id": "2023-red-sea-shipping-attacks",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/middle-east/why-havent-houthis-irans-allies-yemen-stepped-into-war-2026-10-04/",
+  "note": "Houthi Red Sea attacks began Nov 2023, disrupted shipping 2023-2025 and resumed in 2026 per Reuters Oct 2026; ongoing end-2026. Category is energy_supply_disruption, so sides null."
+ },
+ {
+  "event_id": "2023-binance-plea",
+  "end_date": "2023-11-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.justice.gov/criminal/case/united-states-v-binance-holdings-limited-dba-binancecom",
+  "note": "Single-day plea announcement 21 Nov 2023: Binance and Changpeng Zhao pleaded guilty, $4.3B penalties."
+ },
+ {
+  "event_id": "2023-netherlands-election",
+  "end_date": "2023-11-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2023/11/23/netherlands-tilts-to-the-right-with-geert-wilders-poll-victory",
+  "note": "Single-day election 22 Nov 2023; PVV won most seats (37/150)."
+ },
+ {
+  "event_id": "2023-cop28-deal",
+  "end_date": "2023-12-13",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unfccc.int/news/cop28-agreement-signals-beginning-of-the-end-of-the-fossil-fuel-era",
+  "note": "COP28 ran from 30 Nov and closed 13 Dec 2023 with global-stocktake decision calling for transition away from fossil fuels."
+ },
+ {
+  "event_id": "2023-eu-ai-act-agreement",
+  "end_date": "2023-12-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.europarl.europa.eu/news/en/press-room/20240308IPR19015",
+  "note": "Political/provisional agreement reached in December 2023 negotiations (late 8 Dec, publicly announced 9 Dec); announcement-date rule applied to event date. Source fetch hit 429; verified via search snippet."
+ },
+ {
+  "event_id": "2023-eu-ukraine-accession",
+  "end_date": "2023-12-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.consilium.europa.eu/media/68967/europeancouncilconclusions-14-15-12-2023-en.pdf",
+  "note": "European Council decided 14 Dec 2023 (summit 14-15 Dec) to open accession negotiations with Ukraine and Moldova. Source fetch hit 429; verified via search snippet."
+ },
+ {
+  "event_id": "2023-eu-sanctions-12",
+  "end_date": "ongoing",
+  "side_a": [
+   "European Union"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/",
+  "note": "12th package adopted 18 Dec 2023; EU Russia sanctions repeatedly extended (economic sanctions to 31 July 2027 per source), so in force end-2026. Source fetch hit 429; verified via search snippet."
+ },
+ {
+  "event_id": "2023-nyt-openai-lawsuit",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/legal/government/democratic-lawmakers-probe-doj-filing-openai-copyright-case-2026-11-19/",
+  "note": "Filed 27 Dec 2023; Reuters Nov 2026 still describes case as pending copyright dispute, so ongoing end-2026. Source fetch hit 429; verified via search snippet."
+ },
+ {
+  "event_id": "2024-noto-earthquake",
+  "end_date": "2024-01-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://jishin.go.jp/main/chousa/24jan_noto_2/p01h-e.htm",
+  "note": "End defined as lifting of tsunami warnings/advisories on 2 Jan at 10:00 JST after the 1 Jan M7.6 mainshock; aftershocks and recovery continued."
+ },
+ {
+  "event_id": "2024-bangladesh-election",
+  "end_date": "2024-01-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/1/8/sheikh-hasina-wins-fifth-term-in-bangladesh-amid-turnout-controversy",
+  "note": "End defined as election day/voting close on 7 Jan (polling closed 16:00); results were announced afterwards."
+ },
+ {
+  "event_id": "2024-google-layoffs-2024",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.business-standard.com/technology/tech-news/google-slashes-jobs-globally-shifts-core-team-roles-to-india-and-mexico-124050200179_1.html",
+  "note": "No single verifiable end: January rounds across hardware/ads/Assistant were followed by Core-team cuts reported in late April/early May 2024 with no exact end date, and further rounds followed, so no date is guessed."
+ },
+ {
+  "event_id": "2024-red-sea-shipping-crisis",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/",
+  "note": "Still ongoing at end-2026: Reuters reported 1 Dec 2026 that Hapag-Lloyd expected a full Suez return only in Q1 2027 after a gradual December shift, so rerouting had not fully ended."
+ },
+ {
+  "event_id": "2024-taiwan-election",
+  "end_date": "2024-01-13",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/1/13/taiwan-ruling-partys-lai-wins-presidential-election",
+  "note": "End defined as election day 13 Jan, when voting ended and Lai Ching-te was declared winner with all polling stations counted."
+ },
+ {
+  "event_id": "2024-microsoft-gaming-layoffs",
+  "end_date": "2024-01-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.straitstimes.com/business/microsoft-lays-off-1900-activision-blizzard-xbox-staff-report",
+  "note": "End defined as the 25 Jan announcement of the 1,900 gaming-division cuts; later Azure/HoloLens cuts were separate non-gaming rounds and are not counted here."
+ },
+ {
+  "event_id": "2024-pakistan-election",
+  "end_date": "2024-02-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/2/8/pakistan-voting-ends-results-expected-soon-amid-charges-of-manipulation",
+  "note": "End defined as election day 8 Feb, when polls closed and counting began; coalition formation followed later."
+ },
+ {
+  "event_id": "2024-indonesia-election",
+  "end_date": "2024-02-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/3/20/indonesia-election-commission-confirms-prabowo-subianto-wins-presidency",
+  "note": "End defined as voting day 14 Feb, when Prabowo Subianto won about 59%; formal confirmation came on 20 Mar."
+ },
+ {
+  "event_id": "2024-sora-announcement",
+  "end_date": "2024-02-15",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20240216-169099/",
+  "note": "Single-day announcement event: OpenAI unveiled Sora on Thursday 15 Feb 2024 (AP report dated 16 Feb JST); later public release is a separate event."
+ },
+ {
+  "event_id": "2024-avdiivka-fall",
+  "end_date": "2024-02-17",
+  "side_a": [
+   "Russia"
+  ],
+  "side_b": [
+   "Ukraine"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2024/2/17/ukraine-troops-withdraw-from-frontline-city-of-avdiivka-army-chief-says",
+  "note": "End defined as 17 Feb, when Ukraine announced withdrawal from Avdiivka and Russia claimed capture of the town the same day."
+ },
+ {
+  "event_id": "2024-change-healthcare-ransomware",
+  "end_date": "2024-05-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://solution-status.optum.com/incidents/hqpjz25fn3n7",
+  "note": "End defined as official incident resolution: Optum/Change Healthcare status page marked the restoration incident resolved on 7 May 2024, after staged service restoration from March."
+ },
+ {
+  "event_id": "2024-gemini-image-pause",
+  "end_date": "2024-08-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.business-standard.com/world-news/google-to-allow-some-users-to-generate-images-of-people-after-scandal-124082801499_1.html",
+  "note": "Proxy end: on 28 Aug 2024 Google announced resumption of Gemini people-image generation via Imagen 3, with rollout to paid users over the following days, so the pause ended approximately then."
+ },
+ {
+  "event_id": "2024-sweden-nato",
+  "end_date": "2024-03-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.act.nato.int/article/sweden-joins-nato-as-32nd-alliance-member/",
+  "note": "End defined as accession day 7 Mar 2024, when Sweden deposited its instrument of accession and became NATO's 32nd member."
+ },
+ {
+  "event_id": "2024-senegal-election",
+  "end_date": "2024-03-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/3/25/senegals-former-pm-ba-concedes-defeat-in-presidential-election",
+  "note": "End defined as voting day Sunday 24 Mar 2024; rival Amadou Ba conceded the next day and official confirmation followed."
+ },
+ {
+  "event_id": "2024-baltimore-bridge-collapse",
+  "end_date": "2024-06-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.barchart.com/story/news/26740381/baltimore-shipping-channel-fully-reopens-after-bridge-collapse",
+  "note": "End defined as service restoration: Baltimore's main shipping channel fully reopened to original depth/width on 10 Jun 2024 (AP); bridge rebuilding itself continues beyond this date."
+ },
+ {
+  "event_id": "2024-xz-utils-backdoor",
+  "end_date": "2024-05-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://github.com/tukaani-project/xz/releases/tag/v5.6.2",
+  "note": "Proxy end: XZ Utils 5.6.2 released 29 May 2024 removing the CVE-2024-3094 backdoor; most distributions had already reverted to safe versions after the 29 Mar disclosure."
+ },
+ {
+  "event_id": "2024-taiwan-earthquake",
+  "end_date": "2024-04-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/taiwan-rocked-by-strong-earthquake-that-triggers-tsunami/article68022710.ece",
+  "note": "End defined as disaster impact day 3 Apr 2024: the M7.4 quake struck that morning and regional tsunami alerts had been lifted by Wednesday afternoon; aftershocks continued."
+ },
+ {
+  "event_id": "2024-south-korea-election",
+  "end_date": "2024-04-10",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240411-179831/",
+  "note": "End defined as election day Wednesday 10 Apr 2024; Reuters reported the opposition landslide with votes counted the following morning."
+ },
+ {
+  "event_id": "2024-iran-attack-israel-april",
+  "end_date": "2024-04-14",
+  "side_a": [
+   "Iran"
+  ],
+  "side_b": [
+   "Israel"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.tribuneindia.com/news/iran-launches-retaliatory-attack-on-israel-with-hundreds-of-drones-missiles-610699/",
+  "note": "Overnight direct attack of 13-14 Apr 2024; by Sunday morning 14 Apr Iran said the operation was over and Israel reopened its airspace."
+ },
+ {
+  "event_id": "2024-tesla-layoffs",
+  "end_date": "2024-04-15",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/technology/tesla-layoffs-april-2024/",
+  "note": "Single-day announcement: Reuters-sourced report says Tesla's internal memo of Monday 15 Apr 2024 announced layoffs of more than 10% of global workforce, some dismissals effective immediately; later separate rounds are not this event."
+ },
+ {
+  "event_id": "2024-dubai-floods",
+  "end_date": "2024-04-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.aljazeera.com/news/2024/4/17/dubai-submerged-in-floods-as-uae-gets-over-a-years-worth-of-rain-in-hours",
+  "note": "Estimate: rain began late 15 Apr and intensified through 16 Apr (142mm in Dubai in 24h; at least 18 killed in Oman over preceding days); 17 Apr was recovery/disruption day with schools closed and airport still affected, so end is set to 17 Apr, not a formal all-clear."
+ },
+ {
+  "event_id": "2024-campus-gaza-protests",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://gmg-wplg-prod.cdn.arcpublishing.com/news/national/2024/04/30/how-columbia-university-became-the-driving-force-behind-protests-over-the-war-in-gaza/",
+  "note": "AP timeline confirms Columbia encampment began 17 Apr 2024 and spread nationwide, with Columbia's encampment dismantled by 30 Apr and commencement cancelled 6 May; encampments were cleared at different times and protests recurred in later terms, so no single verifiable end date - not guessed."
+ },
+ {
+  "event_id": "2024-india-election",
+  "end_date": "2024-06-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/world/global-affairs/results-winners-party-leaders-elections-worldwide-2024/",
+  "note": "Seven-phase voting ran 19 Apr-1 Jun 2024; end_date is last voting day (counting/results 4 Jun, when Modi was at BJP headquarters; BJP lost outright majority and needed allies for his third term)."
+ },
+ {
+  "event_id": "2024-us-tiktok-law",
+  "end_date": "2026-01-22",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "ByteDance (China)",
+   "TikTok"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/technology/tiktok-deal-new-usa-joint-venture-january-2026/",
+  "note": "Divest-or-ban law signed 24 Apr 2024; Reuters-sourced report says ByteDance finalized majority American-owned TikTok USDS Joint Venture on 22 Jan 2026 (ByteDance 19.9%), meeting the 2024 law's divestiture requirements, ending the divestiture saga."
+ },
+ {
+  "event_id": "2024-brazil-floods",
+  "end_date": "2024-05-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://journals.openedition.org/geografares/16717?lang=en",
+  "note": "Estimate: academic account dates the Rio Grande do Sul disaster from 28 Apr to the end of May 2024, with 418 of 497 municipalities in calamity/emergency as of 31 May; 31 May is a month-end estimate, flooding/recovery effects continued after."
+ },
+ {
+  "event_id": "2024-rafah-offensive",
+  "end_date": "unknown",
+  "side_a": [
+   "Israel"
+  ],
+  "side_b": [
+   "Hamas"
+  ],
+  "verification_status": "unknown",
+  "source_url": "https://www.aljazeera.com/news/2025/4/12/israel-cuts-off-rafah-issues-new-forced-displacement-orders-for-gaza",
+  "note": "Offensive began 6 May 2024; Israel said Hamas's Rafah Brigade was dismantled in Sep 2024, but after the Jan-Mar 2025 ceasefire Israel again encircled Rafah and completed the Morag Corridor on 12 Apr 2025, turning Rafah into an Israeli security zone. No formal, verifiable end date for the offensive, so end is unknown, not guessed."
+ },
+ {
+  "event_id": "2024-cyclone-remal",
+  "end_date": "2024-05-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://reliefweb.int/report/bangladesh/india-bangladesh-tropical-storm-remal-update-dg-echo-partners-gdacs-media-bmd-imd-iccg-modmr-echo-daily-flash-28-may-2024",
+  "note": "ReliefWeb/ECHO (UN OCHA) flash: Remal made landfall 26 May 2024 and on 27-28 May moved over Bangladesh further weakening and dissipating; end_date is dissipation day, flood aftermath continued."
+ },
+ {
+  "event_id": "2024-south-africa-election",
+  "end_date": "2024-05-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12374/IN12374.4.pdf",
+  "note": "CRS: South Africa held national and provincial elections on 29 May 2024; ANC won 40% and lost its National Assembly majority. Single voting day; final results/coalition talks followed."
+ },
+ {
+  "event_id": "2024-mexico-election",
+  "end_date": "2024-06-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2024/6/3/mexico-election-2024-results-live-will-sheinbaum-win-the-presidency",
+  "note": "Voting day 2 Jun 2024; official quick count reported 3 Jun showed Claudia Sheinbaum beating Xochitl Galvez to become Mexico's first woman president."
+ },
+ {
+  "event_id": "2024-eu-election",
+  "end_date": "2024-06-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.europarl.europa.eu/news/en/press-kit/2/europawahl-2024",
+  "note": "European Parliament official page: 2024 elections held across 27 EU member states from Thursday 6 June to Sunday 9 June; end_date is last voting day."
+ },
+ {
+  "event_id": "2024-us-russia-sanctions-chips",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Russia",
+   "China-based and Hong Kong evasion entities"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://www.thedailystar.net/news/world/news/us-unveils-sweeping-sanctions-targeting-russia-over-ukraine-war-3633286",
+  "note": "12 Jun 2024 package sanctioned 300+ targets incl. Moscow Exchange and transnational networks in China and elsewhere, and blacklisted eight Hong Kong addresses over semiconductor circumvention. Measures had no expiry and US Russia sanctions remained in force through end-2026, hence ongoing; status estimate because opened source is the 2024 announcement."
+ },
+ {
+  "event_id": "2024-cdk-global-ransomware",
+  "end_date": "2024-07-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://bbuc.brookfield.com/generation/pdf/document-file.pdf?path=%2Fbbu%2Fpress-releases%2Fbrookfield-business-partners-provides-update-restoration-systems-its-dealer",
+  "note": "Estimate: CDK detected unauthorized activity 19 Jun 2024 and shut systems; owner Brookfield said 3 Jul substantially all customers were back on core dealer system in advance of 4 Jul weekend, with other applications still being restored, so core outage end is estimated 4 Jul."
+ },
+ {
+  "event_id": "2024-russia-north-korea-treaty",
+  "end_date": "2024-06-19",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.yna.co.kr/view/AEN20240619001856315",
+  "note": "Yonhap: Putin and Kim Jong-un signed the comprehensive strategic partnership treaty, with mutual assistance if either is attacked, at Pyongyang summit on 19 Jun 2024; end_date is signing day (treaty category, so sides null per rule)."
+ },
+ {
+  "event_id": "2024-haiti-gang-crisis",
+  "end_date": "ongoing",
+  "side_a": [
+   "Haiti (national security forces)",
+   "Kenya-led Multinational Security Support mission / UN-backed Gang Suppression Force"
+  ],
+  "side_b": [
+   "Viv Ansanm gang coalition and other armed gangs"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://news.un.org/en/story/2026/11/1168728",
+  "note": "First Kenyan police arrived 25 Jun 2024; UN News Nov 2026 reports gangs still control most of Port-au-Prince, Gang Suppression Force operating against them, and 5,700+ killed/injured Jan-mid-Sep 2026, with further gang violence reported in Dec 2026 - ongoing at end-2026."
+ },
+ {
+  "event_id": "2024-kenya-finance-bill-protests",
+  "end_date": "2024-08-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/Kenya_Protests_(2024)",
+  "note": "Estimate: protest wave is dated 18 Jun-8 Aug 2024; parliament was stormed 25 Jun, Ruto declined to sign the finance bill 26 Jun and it was rejected 28 Jun, but protests/riots continued into July, so end is the wave's conventional 8 Aug close, not the bill's withdrawal."
+ },
+ {
+  "event_id": "2024-bolivia-coup-attempt",
+  "end_date": "2024-06-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/6/27/bolivia-foils-military-coup-attempt-all-you-need-to-know",
+  "note": "Coup attempt on Wednesday 26 Jun 2024 lasted about five hours; troops withdrew from Plaza Murillo and General Juan Jose Zuniga was arrested the same day."
+ },
+ {
+  "event_id": "2024-france-snap-election",
+  "end_date": "2024-07-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.idea.int/node/157755",
+  "note": "International IDEA: first round 30 Jun 2024, second round 7 Jul 2024; New Popular Front won most seats, no party gained overall majority (hung parliament). End_date is second-round voting day."
+ },
+ {
+  "event_id": "2024-uk-election",
+  "end_date": "2024-07-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/newsletter/the-evening-wrap/keir-starmer-becomes-new-uk-prime-minister-after-labours-landslide-election-victory/article68372029.ece",
+  "note": "Labour won the 4 Jul 2024 general election by a landslide, ending 14 years of Conservative government; Keir Starmer became prime minister 5 Jul. End_date is polling day."
+ },
+ {
+  "end_date": "2024-07-29",
+  "event_id": "2024-crowdstrike-outage",
+  "note": "CrowdStrike final measurement: ~99% of Windows sensors online as of 29 July 2024 (within normal ~1% variance); no 100% restoration date was published, so this is the effective end.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/",
+  "verification_status": "estimate"
+ },
+ {
+  "end_date": "2024-07-21",
+  "event_id": "2024-biden-drops-out",
+  "note": "Biden announced withdrawal and endorsed Harris on 21 July 2024; formal nomination followed later at the August convention.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://en.yna.co.kr/view/AEN20240722000256315",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "unknown",
+  "event_id": "2024-venezuela-election-protests",
+  "note": "No clear end date: post-election protests were met with a crackdown and opposition candidate Gonzalez left for asylum in Spain on 7 September 2024, while the political crisis continued.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.arabnews.com/world/venezuela-says-presidential-opposition-candidate-has-left-country-2570523",
+  "verification_status": "unknown"
+ },
+ {
+  "end_date": "2024-08-05",
+  "event_id": "2024-uk-riots",
+  "note": "Last riots in the wave were on 5 August 2024 (Plymouth, Belfast, Darlington); large counter-demonstrations followed on 7 August and the wave ended.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://pure.st-andrews.ac.uk/ws/portalfiles/portal/333665058/Drury_2026_JCASP_Understanding-the-2024-summer-riots_CC.pdf",
+  "verification_status": "estimate"
+ },
+ {
+  "end_date": "2024-07-30",
+  "event_id": "2024-wayanad-landslides",
+  "note": "Landslides struck Wayanad in the early hours of 30 July 2024; rescue and recovery continued afterwards.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.aljazeera.com/amp/news/2024/7/30/several-feared-dead-hundreds-trapped-after-landslides-hit-indias-kerala",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "ongoing",
+  "event_id": "2024-eu-ai-act-in-force",
+  "note": "AI Act entered into force 1 August 2024 and remains in force, with obligations phasing in (e.g. GPAI provisions applying 12 months later).",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "unknown",
+  "event_id": "2024-intel-layoffs",
+  "note": "Announced 1 August 2024: roughly 15,000 roles, majority of actions to be completed by end of 2024; no exact completion date published.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/actions-accelerate-our-progress.html",
+  "verification_status": "unknown"
+ },
+ {
+  "end_date": "2024-08-01",
+  "event_id": "2024-prisoner-swap",
+  "note": "26-person exchange completed in Ankara on 1 August 2024.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.aljazeera.com/news/2024/8/1/us-russia-swap-prisoner-in-extensive-deal",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "ongoing",
+  "event_id": "2024-sudan-famine",
+  "note": "Famine first confirmed in Zamzam camp in August 2024 amid the SAF-RSF war; by 24 December 2024 famine had persisted in Zamzam and expanded to at least five areas, with no end declared.",
+  "side_a": [
+   "Sudanese Armed Forces"
+  ],
+  "side_b": [
+   "Rapid Support Forces"
+  ],
+  "source_url": "https://media.un.org/unifeed/en/asset/d332/d3326278",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-08-05",
+  "event_id": "2024-august-market-crash",
+  "note": "Main rout was 5 August 2024 (Nikkei -12.4%); Nikkei rebounded nearly 11% on 6 August.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20240806-203027/",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-08-08",
+  "event_id": "2024-bangladesh-uprising",
+  "note": "Hasina resigned and fled 5 August 2024; transition phase closed when Yunus was sworn in as interim government head on 8 August 2024.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.aljazeera.com/amp/news/2024/8/8/muhammad-yunus-takes-oath-as-head-of-bangladeshs-interim-government",
+  "verification_status": "estimate"
+ },
+ {
+  "end_date": "2025-04-26",
+  "event_id": "2024-kursk-incursion",
+  "note": "Russia declared Kursk fully retaken on 26 April 2025, confirming North Korean troops fought alongside Russian forces; Ukraine disputed full expulsion and said operations continued, so date is an estimate.",
+  "side_a": [
+   "Ukraine"
+  ],
+  "side_b": [
+   "Russia",
+   "North Korea"
+  ],
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20250427-251320/",
+  "verification_status": "estimate"
+ },
+ {
+  "end_date": "2024-09-08",
+  "event_id": "2024-typhoon-yagi",
+  "note": "Hong Kong Observatory report covers 1-8 September 2024; Yagi degenerated into an area of low pressure on the night of 8 September, with remnant flooding afterwards.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.hko.gov.hk/en/publica/tc/tc2024/section3_3rpt.html",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-09-18",
+  "event_id": "2024-pager-explosions-lebanon",
+  "note": "Pagers exploded 17 September 2024 and walkie-talkies the following day, 18 September, targeting Hezbollah members in an operation attributed to Israel.",
+  "side_a": [
+   "Israel"
+  ],
+  "side_b": [
+   "Hezbollah"
+  ],
+  "source_url": "https://www.straitstimes.com/world/middle-east/how-israel-built-a-modern-day-trojan-horse-exploding-pagers",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-09-18",
+  "event_id": "2024-fed-rate-cut",
+  "note": "FOMC decided on 18 September 2024 to lower the target range by 1/2 percentage point to 4-3/4 to 5 percent.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-09-22",
+  "event_id": "2024-sri-lanka-election",
+  "note": "Voting 21 September 2024; Election Commission declared Dissanayake president-elect on 22 September, sworn in 23 September.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.straitstimes.com/asia/south-asia/sri-lanka-s-marxist-leaning-dissanayake-leads-as-vote-counting-is-under-way",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-11-27",
+  "event_id": "2024-israel-lebanon-offensive",
+  "note": "Cessation of hostilities between Israel and Lebanon (preventing Hezbollah operations) began 04:00 on 27 November 2024 per UN Security Council document S/2024/870.",
+  "side_a": [
+   "Israel"
+  ],
+  "side_b": [
+   "Hezbollah"
+  ],
+  "source_url": "https://www.idf.il/media/kchjtw4c/hezbollah-lebanon-ceasefire.pdf",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-09-28",
+  "event_id": "2024-hurricane-helene",
+  "note": "NHC report: Helene became post-tropical 27 September 2024 and its remnants dissipated shortly after 1800 UTC 28 September over north-central Tennessee.",
+  "side_a": null,
+  "side_b": null,
+  "source_url": "https://www.nhc.noaa.gov/data/tcr/AL092024_Helene.pdf",
+  "verification_status": "confirmed"
+ },
+ {
+  "end_date": "2024-10-26",
+  "event_id": "2024-iran-israel-october",
+  "note": "Iran fired about 200 ballistic missiles at Israel on 1 October 2024; Israel retaliated with airstrikes on Iranian military sites early on 26 October 2024, closing the exchange.",
+  "side_a": [
+   "Iran"
+  ],
+  "side_b": [
+   "Israel"
+  ],
+  "source_url": "https://www.thehindu.com/news/international/israel-strikes-iran-retaliation-west-asia-crisis-reaction-live-updates-oct-26-2024/article68798867.ece",
+  "verification_status": "confirmed"
+ },
+ {
+  "event_id": "2024-salt-typhoon",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://docs.fcc.gov/public/attachments/DOC-418455A1.pdf",
+  "note": "No public end: Aug-Sep 2025 joint CISA/FBI/NSA advisory AA25-239A covered continuing PRC telecom compromise, and a Nov 2025 FCC-filed letter states the attack had not been fully remediated and vulnerabilities were still being exploited."
+ },
+ {
+  "event_id": "2024-hurricane-milton",
+  "end_date": "2024-10-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.nhc.noaa.gov/data/tcr/AL142024_Milton.pdf",
+  "note": "NHC: tropical phase 5-10 Oct 2024, extratropical 10 Oct, system dissipated by 0000 UTC 12 Oct south of Bermuda."
+ },
+ {
+  "event_id": "2024-mozambique-protests",
+  "end_date": "2025-03-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.crisisgroup.org/crisiswatch/database?location%5B0%5D=118&page=1",
+  "note": "Main post-election protest wave ran Oct 2024-Mar 2025; Chapo inaugurated 15 Jan 2025 and Chapo-Mondlane met 23 Mar 2025 agreeing to end post-electoral violence (announced 24 Mar). Sporadic unrest continued after, so end date is the conventional close of the main wave."
+ },
+ {
+  "event_id": "2024-japan-election",
+  "end_date": "2024-10-27",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/10/27/japans-ruling-coalition-loses-majority-in-blow-to-new-pm-ishiba",
+  "note": "Single-day general election 27 Oct 2024; LDP-Komeito lost lower-house majority (215 of 465 seats)."
+ },
+ {
+  "event_id": "2024-georgia-election-protests",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.acleddata.com/expert-comment/what-happening-georgias-pro-european-protests-two-years-after-eu-accession-talks",
+  "note": "Protests after disputed Oct 2024 election intensified when EU accession talks were frozen 28 Nov 2024; ACLED recorded 1,371 demonstrations 28 Nov 2024-19 Nov 2026 with daily Tbilisi protests continuing to the second anniversary."
+ },
+ {
+  "event_id": "2024-spain-valencia-floods",
+  "end_date": "2024-11-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/October_2024_Spain_floods",
+  "note": "Deadliest Valencia flash flooding was 29 Oct 2024 (dataset start 28 Oct); the wider Spanish DANA flood episode is conventionally dated 29 Oct-16 Nov 2024 including later flooding elsewhere in Spain, so end date is episode-level, not Valencia-only."
+ },
+ {
+  "event_id": "2024-eu-ev-tariffs",
+  "end_date": "ongoing",
+  "side_a": [
+   "European Union"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china",
+  "note": "Definitive countervailing duties on China-made BEVs applicable from 30 Oct 2024 for five years (Implementing Regulation (EU) 2024/2754); still in force, scheduled expiry end-Oct 2029 unless expiry review/undertakings change it."
+ },
+ {
+  "event_id": "2024-us-election",
+  "end_date": "2024-11-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.fec.gov/documents/5644/2024presgeresults.pdf",
+  "note": "Election Day 5 Nov 2024; FEC official results Trump 312 electoral votes, Harris 226. Certification/inauguration were later separate steps."
+ },
+ {
+  "event_id": "2024-cop29-finance-deal",
+  "end_date": "2024-11-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unfccc.int/cop29",
+  "note": "COP29 scheduled 11-22 Nov 2024 in Baku, overran and closed early 24 Nov 2024 with $300B/yr by 2035 finance goal within $1.3T broader goal."
+ },
+ {
+  "event_id": "2024-lebanon-ceasefire",
+  "end_date": "2026-03-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.m.wikipedia.org/wiki/2024_Israel%E2%80%93Lebanon_ceasefire_agreement",
+  "note": "Ceasefire effective 27 Nov 2024; 60-day implementation extended to 18 Feb 2025 (Israel withdrew from most of southern Lebanon, kept five positions). Agreement nominally remained until it effectively broke down 2 Mar 2026 amid renewed Hezbollah-Israel fighting; category is treaty so sides are null per rule."
+ },
+ {
+  "event_id": "2024-syria-assad-fall",
+  "end_date": "2024-12-08",
+  "side_a": [
+   "Syrian opposition (HTS-led Military Operations Command)",
+   "Southern Operations Room",
+   "Syrian Free Army"
+  ],
+  "side_b": [
+   "Ba'athist Syria (Assad regime)",
+   "Iran",
+   "Russia",
+   "Hezbollah"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/2024_Syrian_opposition_offensives",
+  "note": "Opposition offensives 27 Nov-8 Dec 2024; Damascus fell and Assad fled to Russia 8 Dec. SDF/AANES operated separately in the northeast and is not listed as a main side against the regime in this offensive."
+ },
+ {
+  "event_id": "2024-us-chip-controls-december",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://media.bis.gov/sites/default/files/documents/FINAL%20DOC%20Nat%20Sec%20Action%20Rls%20Dec%202%2024.pdf",
+  "note": "BIS 2 Dec 2024 package: controls on 24 types of semiconductor manufacturing equipment, 3 software tools, HBM, and 140 Entity List additions targeting China's advanced-chip capability; no expiry date in the rules."
+ },
+ {
+  "event_id": "2024-china-mineral-controls",
+  "end_date": "ongoing",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "United States"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2024/12/3/china-hits-back-against-us-chip-crackdown",
+  "note": "3 Dec 2024 MOFCOM directive banned in principle gallium, germanium, antimony and superhard-material exports to the US with immediate effect. The US-specific clause was later suspended (Nov 2025, extended to 27 Jan 2027), not repealed; licensing and the US military-user ban remained, so the control regime is ongoing."
+ },
+ {
+  "event_id": "2024-south-korea-martial-law",
+  "end_date": "2025-04-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.straitstimes.com/asia/east-asia/south-koreas-president-yoon-ousted-four-months-of-political-chaos",
+  "note": "Martial law declared 3 Dec 2024 and lifted early 4 Dec; Yoon impeached and suspended 14 Dec 2024; crisis closed when Constitutional Court upheld impeachment and removed Yoon 4 Apr 2025."
+ },
+ {
+  "event_id": "2024-ghana-election",
+  "end_date": "2024-12-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2024/12/8/ghanas-former-president-john-mahama-wins-election",
+  "note": "Single-day election 7 Dec 2024; Mahama won, Bawumia conceded 8 Dec before official announcement."
+ },
+ {
+  "event_id": "2024-cyclone-chido",
+  "end_date": "2024-12-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/Cyclone_Chido",
+  "note": "Struck Mayotte 14 Dec and made landfall near Pemba, Mozambique 15 Dec 2024; degenerated into overland depression 16 Dec, Meteo-France final advisory that day."
+ },
+ {
+  "event_id": "2024-vanuatu-earthquake",
+  "end_date": "2024-12-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unocha.org/publications/report/vanuatu/vanuatu-earthquake-flash-update-no-1-17-december-2024-2000-local-time",
+  "note": "Single mainshock: magnitude 7.3 near Port Vila 17 Dec 2024 12:47 local; aftershocks and recovery followed but are not the event itself."
+ },
+ {
+  "event_id": "2024-azerbaijan-plane-crash",
+  "end_date": "2024-12-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/china/worlds-worst-air-crashes-recent-years-2026-09-07/",
+  "note": "Azerbaijan Airlines flight J2-8243 crashed in Kazakhstan 25 Dec 2024 after diversion from Russia, killing 38; investigation continued afterwards."
+ },
+ {
+  "event_id": "2024-jeju-air-crash",
+  "end_date": "2024-12-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/china/worlds-worst-air-crashes-recent-years-2026-09-07/",
+  "note": "Jeju Air flight 7C2216 crashed at Muan International Airport 29 Dec 2024, killing 175 passengers and four crew (179 total)."
+ },
+ {
+  "event_id": "2025-los-angeles-wildfires",
+  "end_date": "2025-01-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://file.lacounty.gov/SDSInter/lac/1199046_Eaton_Palisades_Fires_Anniversary_Fact_Sheet.pdf",
+  "note": "LA County/CAL FIRE: both Eaton and Palisades fires 100% contained 2025-01-31."
+ },
+ {
+  "event_id": "2025-gaza-ceasefire-january",
+  "end_date": "2025-03-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/world/middle-east/israel-attacks-gaza-targets-ceasefire-deadlock-breaks-march-18-2025/",
+  "note": "Israel resumed large-scale airstrikes early 2025-03-18, ending the January ceasefire (first phase had expired early March)."
+ },
+ {
+  "event_id": "2025-deepseek-shock",
+  "end_date": "2025-01-27",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.rappler.com/technology/deepseek-nvidia-stocks-shares-updates-january-27-2025/",
+  "note": "R1 released 2025-01-20; market shock culminated 2025-01-27 when Nvidia fell ~17%. End = shock day."
+ },
+ {
+  "event_id": "2025-stargate-announced",
+  "end_date": "2025-01-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://openai.com/index/announcing-the-stargate-project/",
+  "note": "Announcement event; same date. Project itself is a multi-year build, not the event."
+ },
+ {
+  "event_id": "2025-m23-goma-offensive",
+  "end_date": "unknown",
+  "side_a": [
+   "M23",
+   "Rwanda"
+  ],
+  "side_b": [
+   "DR Congo"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://documents.un.org/doc/undoc/gen/n25/048/22/pdf/n2504822.pdf",
+  "note": "Ongoing at end-2026: M23 (with Rwanda Defence Forces support per UN Res. 2773) seized Goma late Jan 2025; fighting continued through 2026 despite 2025 peace accords."
+ },
+ {
+  "event_id": "2025-us-tariffs-china-mexico-canada",
+  "end_date": "2026-02-24",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China",
+   "Mexico",
+   "Canada"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.icemiller.com/thought-leadership/supreme-court-showdown-results-are-in-emergency-tariffs-rejected",
+  "note": "IEEPA fentanyl/reciprocal tariffs struck down by US Supreme Court 2026-02-20; CBP stopped collecting 2026-02-24 (replacement duties under other statutes are separate events)."
+ },
+ {
+  "event_id": "2025-eu-ai-act-prohibitions",
+  "end_date": "2025-02-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.quinnemanuel.com/the-firm/publications/initial-prohibitions-under-eu-ai-act-take-effect/",
+  "note": "Law taking effect; same date (obligations continue in force, no end)."
+ },
+ {
+  "event_id": "2025-bybit-hack",
+  "end_date": "2025-02-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.bleepingcomputer.com/news/security/fbi-confirms-lazarus-hackers-were-behind-15b-bybit-crypto-heist/",
+  "note": "Theft occurred 2025-02-21 (FBI PSA); laundering/recovery continued after, hack itself same-day."
+ },
+ {
+  "event_id": "2025-germany-election",
+  "end_date": "2025-02-23",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.kas.de/en/single-title/-/content/deutschland-bundestagswahl-23-februar-2023",
+  "note": "Election day = same date."
+ },
+ {
+  "event_id": "2025-us-doubles-china-tariffs",
+  "end_date": "2026-02-24",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.icemiller.com/thought-leadership/supreme-court-showdown-results-are-in-emergency-tariffs-rejected",
+  "note": "China fentanyl tariff raised to 20% 2025-03-04, cut to 10% Nov 2025, then IEEPA fentanyl/reciprocal tariffs struck down by US Supreme Court 2026-02-20; CBP stopped collecting 2026-02-24 (replacement duties under other statutes are separate events)."
+ },
+ {
+  "event_id": "2025-myanmar-earthquake",
+  "end_date": "2025-03-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.usgs.gov/news/featured-story/m77-mandalay-burma-myanmar-earthquake",
+  "note": "Mainshock 2025-03-28 (USGS M7.7); aftershocks/rescue followed but earthquake event same-day."
+ },
+ {
+  "event_id": "2025-liberation-day-tariffs",
+  "end_date": "2026-02-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.icemiller.com/thought-leadership/supreme-court-showdown-results-are-in-emergency-tariffs-rejected",
+  "note": "Reciprocal tariffs announced 2025-04-02. IEEPA fentanyl/reciprocal tariffs struck down by US Supreme Court 2026-02-20; CBP stopped collecting 2026-02-24 (replacement duties under other statutes are separate events)."
+ },
+ {
+  "event_id": "2025-china-rare-earth-controls-april",
+  "end_date": "unknown",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "United States"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.china-briefing.com/news/chinas-rare-earth-export-controls-impacts-on-businesses",
+  "note": "Ongoing at end-2026: April 2025 licensing on seven rare earths was never suspended (only the Oct 2025 expansion was paused); general licences eased some exports. Controls apply globally, imposed as retaliation against US."
+ },
+ {
+  "event_id": "2025-south-korea-yoon-removed",
+  "end_date": "2025-04-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.yna.co.kr/view/AEN20250403008554315",
+  "note": "Constitutional Court verdict removing Yoon took effect immediately 2025-04-04."
+ },
+ {
+  "event_id": "2025-nvidia-h20-licence",
+  "end_date": "2025-08-08",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://www.businesstimes.com.sg/companies-markets/us-licenses-nvidia-export-chips-china-official-says",
+  "note": "US reversed April H20 ban in July 2025 and Commerce began issuing export licences 2025-08-08 (Reuters); formal licence requirement remained, so end is effective not legal repeal."
+ },
+ {
+  "event_id": "2025-marks-spencer-cyberattack",
+  "end_date": "2025-08-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.lse.co.uk/news/MKS/britains-mamps-restores-click-and-collect-services-15-weeks-after-systems-hacked-so3zpkyqw6lddan.html",
+  "note": "Online delivery orders resumed 2025-06-10; click & collect/full online offer restored 2025-08-11 (Reuters), taken as resolution."
+ },
+ {
+  "event_id": "2025-canada-election",
+  "end_date": "2025-04-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10244",
+  "note": "Election day = same date."
+ },
+ {
+  "event_id": "2025-iberian-blackout",
+  "end_date": "2025-04-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/4/29/spain-and-portugal-plugged-back-in-following-unexplained-power-outage",
+  "note": "Power >99% restored in Spain and substations re-established in Portugal by morning 2025-04-29."
+ },
+ {
+  "event_id": "2025-australia-election",
+  "end_date": "2025-05-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/5/3/australia-pm-anthony-albanese-wins-second-three-year-term",
+  "note": "Election day = same date."
+ },
+ {
+  "event_id": "2025-india-pakistan-conflict",
+  "end_date": "2025-05-10",
+  "side_a": [
+   "India"
+  ],
+  "side_b": [
+   "Pakistan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/top-news-from-the-hindu-10-05-2024/article69561352.ece",
+  "note": "Ceasefire agreed effective 17:00 IST 2025-05-10 after India's Operation Sindoor strikes from 2025-05-07."
+ },
+ {
+  "event_id": "2025-us-uk-trade-deal",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/5/8/us-and-uk-cement-breakthrough-deal-on-trade",
+  "note": "Framework announced 2025-05-08 with final details still being written up; agreement remains in effect with no verified end date, so end_date is unknown (ongoing). Treaty category, so sides are null."
+ },
+ {
+  "event_id": "2025-us-china-tariff-truce-geneva",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/business/aerospace-defense/how-trump-xi-went-tariff-war-trade-truce-2026-11-17/",
+  "note": "Geneva 90-day tariff pause was extended for another 90 days in August 2025 and superseded/extended by later US-China truces (Reuters timeline, Nov 2026, truce set to expire in January); no actual end, so unknown (ongoing). Treaty category, so sides are null."
+ },
+ {
+  "event_id": "2025-ai-diffusion-rule-rescinded",
+  "end_date": "2026-11-19",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China",
+   "Malaysia",
+   "Thailand"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23529.html",
+  "note": "Rescission initiated/announced 2025-05-12 (BIS) and rule never enforced; formal rescission took effect 2026-11-19 via BIS interim final rule (Federal Register). Accompanying strengthened controls targeted Huawei Ascend/Chinese models and added licensing for Malaysia and Thailand, hence side_b; the rescission itself relieved the tiered countries."
+ },
+ {
+  "event_id": "2025-microsoft-layoffs-2025",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.businesstimes.com.sg/international/global/microsoft-cut-6000-workers-across-company",
+  "note": "Two rounds: about 6,000 announced 2025-05-13 (terminations expected to commence 2025-07-13 for HQ filing) and about 9,000 announced 2025-07-02; no verified single completion date for the combined 2025 cuts, so end_date unknown."
+ },
+ {
+  "event_id": "2025-moodys-us-downgrade",
+  "end_date": "2025-05-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/5/16/moodys-strips-us-government-of-top-credit-rating",
+  "note": "Single-day rating action: Moody's lowered US from Aaa to Aa1 on 2025-05-16; end_date equals start date."
+ },
+ {
+  "event_id": "2025-romania-election",
+  "end_date": "2025-05-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/5/18/pro-eu-nicusor-dan-on-course-to-beat-hard-right-rival-in-romania-election",
+  "note": "Decisive second-round runoff held 2025-05-18 (first round two weeks earlier); Nicusor Dan won. End_date is runoff day."
+ },
+ {
+  "event_id": "2025-operation-spiderweb",
+  "end_date": "2025-06-01",
+  "side_a": [
+   "Ukraine"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/operation-spiders-web-to-attack-russian-air-bases-ukrainian-spies-hid-drones-in-wooden-sheds/article69648002.ece",
+  "note": "Single-day Ukrainian drone operation against Russian air bases on 2025-06-01; Ukraine initiator, Russia target."
+ },
+ {
+  "event_id": "2025-south-korea-election",
+  "end_date": "2025-06-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/6/3/liberal-lee-set-to-win-south-koreas-presidential-election-exit-poll",
+  "note": "Snap presidential election held 2025-06-03, won by Lee Jae-myung; single-day event."
+ },
+ {
+  "event_id": "2025-disney-universal-midjourney-lawsuit",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.businessday.co.za/bd/companies/2025-06-11-disney-universal-sue-ai-image-creator-for-copyright-infringement/",
+  "note": "Copyright lawsuit filed 2025-06-11; no verified settlement/judgment ending the case found, so end_date unknown (ongoing/unverifiable)."
+ },
+ {
+  "event_id": "2025-air-india-crash",
+  "end_date": "2025-06-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/6/12/air-india-plane-crashes-shortly-after-take-off-in-ahmedabad",
+  "note": "Flight 171 crashed shortly after Ahmedabad takeoff on 2025-06-12; single-day disaster event."
+ },
+ {
+  "event_id": "2025-google-cloud-outage",
+  "end_date": "2025-06-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW",
+  "note": "Official Google Cloud incident report: incident 2025-06-12 10:49-13:49 PDT, residual Vertex AI impact fully recovered 18:18 PDT same day; end_date 2025-06-12."
+ },
+ {
+  "event_id": "2025-israel-iran-war",
+  "end_date": "2025-06-24",
+  "side_a": [
+   "Israel",
+   "United States"
+  ],
+  "side_b": [
+   "Iran"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2025/6/13/sounds-of-explosions-heard-in-irans-capital-tehran",
+  "note": "Twelve-Day War: Israel struck Iran from 2025-06-13, US bombed Fordow/Natanz/Isfahan, ceasefire took effect 2025-06-24. Israel/US initiators, Iran target."
+ },
+ {
+  "event_id": "2025-no-kings-protests-june",
+  "end_date": "2025-06-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/anti-trump-demonstrators-crowd-streets-parks-to-join-no-kings-protest-us-organizers-say-millions-came/article69697473.ece/amp/",
+  "note": "Nationwide No Kings protests held on a single day, 2025-06-14."
+ },
+ {
+  "event_id": "2025-drc-rwanda-peace",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250628-266294/",
+  "note": "Peace agreement signed in Washington 2025-06-27; implementation (incl. Rwandan troop withdrawal) is an ongoing process with no verified end, so end_date unknown. Treaty category, so sides are null."
+ },
+ {
+  "event_id": "2025-texas-floods",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://thehindu.com/news/international/multiple-deaths-reported-in-texas-rescue-efforts-underway-as-flash-flooding-threatens-communities/article69774380.ece",
+  "note": "Flash flooding began 2025-07-04 on the Guadalupe River (Kerr County/Camp Mystic); rain, flooding and recovery continued over following days/weeks with no single verified end date, so end_date unknown rather than guessed."
+ },
+ {
+  "event_id": "2025-grok-antisemitic-posts",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.business-standard.com/amp/world-news/elon-musk-xai-grok-antisemitic-violent-nazi-germany-hitler-comments-125071300297_1.html",
+  "note": "Grok posted antisemitic/Hitler-praising content on 2025-07-08; xAI apologised days later (reported 2025-07-13) and refactored safeguards, but no verified single end date for the scandal, so end_date unknown."
+ },
+ {
+  "event_id": "2025-us-japan-trade-deal",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/7/23/trump-announces-massive-trade-deal-with-japan",
+  "note": "Trade framework announced 2025-07-22 (15% tariffs, Japanese investment pledge) remains in effect with no verified end date, so unknown (ongoing). Treaty category, so sides are null."
+ },
+ {
+  "event_id": "2025-thailand-cambodia-clashes-july",
+  "end_date": "2025-07-28",
+  "side_a": [
+   "Thailand",
+   "Cambodia"
+  ],
+  "side_b": [
+   "Thailand",
+   "Cambodia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/several-dead-and-injured-in-cambodia-thailand-border-clash-rocket-strikes-updates-on-july-25/article69853272.ece/amp/",
+  "note": "Five days of border fighting from 2025-07-24; Malaysia-hosted ceasefire agreed 2025-07-28 effective midnight (2025-07-29 00:00 local), so last full fighting day/end_date 2025-07-28. Initiator is disputed by both sides, so both countries are listed on both sides."
+ },
+ {
+  "event_id": "2025-intel-layoffs-2025",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-25-000107/0000050863-25-000107.pdf",
+  "note": "Announced 2025-07-24: plan to end 2025 with core workforce about 75,000 (down about 24,500 from end-2024, including attrition); actual completion date unverified, so end_date unknown, not assumed 2025-12-31."
+ },
+ {
+  "event_id": "2025-eu-us-trade-deal",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/7/27/us-and-eu-agree-on-trade-tariffs-to-avert-economic-standoff",
+  "note": "EU-US framework agreed 2025-07-27 (15% tariffs on most European goods) remains in effect with no verified end date, so unknown (ongoing). Treaty category, so sides are null."
+ },
+ {
+  "event_id": "2025-kamchatka-earthquake",
+  "end_date": "2025-07-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2025/7/30/live-tsunami-warning-after-magnitude-8-6-earthquake-off-russian-east-coast?update=3865585",
+  "note": "M8.8 quake struck 2025-07-30 off Kamchatka; Russia lifted its tsunami warning the same day (Japan advisories ran into 2025-07-31). End = quake day."
+ },
+ {
+  "event_id": "2025-eu-ai-act-gpai",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.dlapiper.com/en/insights/publications/2025/08/latest-wave-of-obligations-under-the-eu-ai-act-take-effect",
+  "note": "GPAI provider obligations entered into application 2025-08-02 with no expiry (pre-existing models had until 2027-08-02 to comply); ongoing regime, so end unknown."
+ },
+ {
+  "event_id": "2025-gpt5-backlash",
+  "end_date": "2025-08-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://siliconangle.com/2025/08/13/openai-restores-gpt-4o-access-chatgpt-user-complaints/",
+  "note": "GPT-5 launched 2025-08-07 and older models were removed; after backlash OpenAI restored GPT-4o to the model picker for paid users on 2025-08-12. End = restoration date."
+ },
+ {
+  "event_id": "2025-armenia-azerbaijan-peace",
+  "end_date": "2025-08-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/8/8/azerbaijan-and-armenia-sign-accord-overseen-by-trump-at-the-white-house",
+  "note": "Joint declaration signed at the White House on 2025-08-08, initialing a peace agreement text and launching the TRIPP corridor framework; single-day signing event."
+ },
+ {
+  "event_id": "2025-indonesia-protests",
+  "end_date": "2025-09-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests",
+  "note": "August protest wave dated 2025-08-25 to 2025-09-09 (allowance revoked, cabinet reshuffled 2025-09-08); no official end declaration and wider unrest continued, hence estimate."
+ },
+ {
+  "event_id": "2025-chatgpt-teen-lawsuit",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://business.cch.com/plsd/RainevOpenAI-Complaint.pdf",
+  "note": "Complaint filed 2025-08-26 in San Francisco County Superior Court (CGC-25-628528); litigation ongoing with no verified resolution, so end unknown."
+ },
+ {
+  "event_id": "2025-salesforce-support-cuts",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/9/3/salesforce-lays-off-thousands-despite-strong-earnings-report",
+  "note": "Benioff said support headcount fell from 9,000 to about 5,000 as AI agents took ~half of conversations; reduction happened over the year with no discrete end date, so end unknown."
+ },
+ {
+  "event_id": "2025-afghanistan-earthquake",
+  "end_date": "2025-08-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://unu.edu/inweh/news/afghanistans-august-2025-earthquake-reveals-cost-international-isolation-un-scientists",
+  "note": "M6.0 quake struck Kunar late 2025-08-31 killing over 2,200; single-day mainshock event (aftershocks/recovery continued)."
+ },
+ {
+  "event_id": "2025-jaguar-land-rover-cyberattack",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://nsearchives.nseindia.com/corporate/TATAMOTORSSJS_07102025152752_NSEBSEJLRUPDATE.pdf",
+  "note": "Incident detected 2025-08-31, production halted ~five weeks; JLR announced phased restart beginning 2025-10-08, but no verified exact date for full normal production, so end unknown."
+ },
+ {
+  "event_id": "2025-anthropic-settlement",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/sci-tech/technology/anthropic-agrees-to-pay-15-billion-to-settle-author-class-action-against-training-ai-chatbot-claude-with-pirated-books/article70018435.ece/amp/",
+  "note": "$1.5bn settlement terms filed 2025-09-05 subject to court approval; claims/approval process continued afterwards, so end unknown."
+ },
+ {
+  "event_id": "2025-nepal-genz-protests",
+  "end_date": "2025-09-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.straitstimes.com/asia/south-asia/nepal-pm-oli-quits-as-anti-corruption-protests-spiral-his-aide-says",
+  "note": "Protests erupted 2025-09-08 after the social-media ban; PM Oli resigned 2025-09-09 amid arson of parliament/government buildings. End = government fall (interim PM sworn in 2025-09-12)."
+ },
+ {
+  "event_id": "2025-israel-strike-doha",
+  "end_date": "2025-09-09",
+  "side_a": [
+   "Israel"
+  ],
+  "side_b": [
+   "Hamas"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/9/9/israeli-military-says-it-has-attacked-hamas-leadership-in-qatars-doha",
+  "note": "Single-day Israeli strike on Hamas leadership in Doha, Qatar, on 2025-09-09; Hamas said its leadership survived, at least six killed. Qatar was the territory struck, not a belligerent side."
+ },
+ {
+  "event_id": "2025-tiktok-framework",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2025/9/15/tiktok-ban-in-flux-as-white-house-announces-china-us-framework-deal",
+  "note": "US-China framework for US-controlled TikTok ownership announced 2025-09-15; implementation/closing continued afterwards with no verified completion date here, so end unknown."
+ },
+ {
+  "event_id": "2025-morocco-genz-protests",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/10/10/youth-led-protests-in-morocco-push-for-reforms-ahead-of-kings-speech",
+  "note": "Gen Z 212 protests began 2025-09-27 and were still pushing for reforms in mid-October 2025; no verified formal end date, so end unknown."
+ },
+ {
+  "event_id": "2025-moldova-election",
+  "end_date": "2025-09-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.idea.int/democracytracker/report/republic-moldova/september-2025",
+  "note": "Parliamentary election held 2025-09-28; PAS won 50.2% and 55 of 101 seats. Single-day vote."
+ },
+ {
+  "event_id": "2025-us-government-shutdown",
+  "end_date": "2025-11-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://ballotpedia.org/Federal_government_shutdown,_2025",
+  "note": "Shutdown began 2025-10-01 and ended 2025-11-12 when the funding act was signed into law (43 calendar days)."
+ },
+ {
+  "event_id": "2025-czech-election",
+  "end_date": "2025-10-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.wamc.org/2025-10-04/populist-billionaire-andrej-babis-wins-czech-parliamentary-election?_amp=true",
+  "note": "Two-day parliamentary election 2025-10-03 to 2025-10-04; Babis's ANO won ~34.7% (final 34.5%, 80 seats). End = second voting day."
+ },
+ {
+  "event_id": "2025-china-rare-earth-controls-october",
+  "end_date": "unknown",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "United States"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.china-briefing.com/news/chinas-rare-earth-export-controls-impacts-on-businesses",
+  "note": "October expansion (five more rare earths, extraterritorial licensing) announced 2025-10-09, then suspended 2025-11-07 for one year under the US-China truce; suspension is not repeal and controls apply globally, so end unknown."
+ },
+ {
+  "event_id": "2025-pakistan-afghanistan-clashes",
+  "end_date": "2025-10-19",
+  "side_a": [
+   "Pakistan"
+  ],
+  "side_b": [
+   "Afghanistan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20251019-287385/",
+  "note": "Clashes from 2025-10-09 ended with an immediate ceasefire agreed in Doha on 2025-10-19, mediated by Qatar and Turkiye."
+ },
+ {
+  "event_id": "2025-gaza-ceasefire-october",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/israel-hamas-gaza-palestine-ceasefire-updates-on-october-10-2025/article70147583.ece",
+  "note": "Ceasefire took effect at noon 2025-10-10 and the last 20 living hostages were released 2025-10-13; the ceasefire/plan remained in force with sporadic violations and no formal end, so end unknown."
+ },
+ {
+  "event_id": "2025-madagascar-coup",
+  "end_date": "2025-10-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.thefreelibrary.com/YEAR-ENDER+-+Africa+in+2025%3a+2+military+coups+and+1+failed+attempt.-a0869608810",
+  "note": "CAPSAT seized power 14 Oct after Rajoelina fled; Col. Randrianirina sworn in 17 Oct 2025. End = seizure day; source is syndicated year-ender, hence estimate."
+ },
+ {
+  "event_id": "2025-russia-oil-sanctions",
+  "end_date": "unknown",
+  "side_a": [
+   "United States",
+   "United Kingdom",
+   "European Union"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://sanctionsnews.bakermckenzie.com/eu-us-and-uk-rachet-up-russia-sanctions/",
+  "note": "UK designated Rosneft/Lukoil 15 Oct, US OFAC 22 Oct, EU 19th package 23 Oct 2025. Sanctions ongoing with no end date; wind-down licences are not termination."
+ },
+ {
+  "event_id": "2025-aws-outage",
+  "end_date": "2025-10-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://aws.amazon.com/message/101925",
+  "note": "AWS official summary: DynamoDB DNS race in us-east-1, main event concluded 20 Oct 2025 (~14.5h); some Redshift clusters restored 21 Oct."
+ },
+ {
+  "event_id": "2025-japan-takaichi-pm",
+  "end_date": "2025-10-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/10/21/japans-parliament-confirms-hardliner-takaichi-as-countrys-first-female-pm",
+  "note": "Parliament elected Sanae Takaichi PM and cabinet inaugurated 21 Oct 2025; single-day event."
+ },
+ {
+  "event_id": "2025-meta-ai-layoffs",
+  "end_date": "2025-10-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.reuters.com/business/world-at-work/companies-cutting-jobs-investments-shift-toward-ai-2026-10-22/",
+  "note": "Reuters table confirms ~600 Meta Superintelligence Labs cuts in Oct 2025; exact announcement day 22 Oct not independently confirmed in retrieved source, so end=start as estimate."
+ },
+ {
+  "event_id": "2025-sudan-el-fasher-fall",
+  "end_date": "2025-10-27",
+  "side_a": [
+   "Rapid Support Forces (RSF)"
+  ],
+  "side_b": [
+   "Sudanese Armed Forces (SAF)"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.criticalthreats.org/analysis/sudan-el-fasher-falls-niger-islamic-state-kidnaps-american-cameroon-anti-biya-protests-drc-air-campaign-m23-africa-file-october-30-2025",
+  "note": "RSF captured SAF 6th Division HQ 26 Oct and El Fasher Airport, final key SAF position, 27 Oct 2025; wider Sudan war ongoing."
+ },
+ {
+  "event_id": "2025-hurricane-melissa",
+  "end_date": "2025-11-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/Hurricane_Melissa",
+  "note": "Cat 5 landfall Jamaica 28 Oct, Cuba 29 Oct, extratropical 31 Oct, dissipated 1 Nov 2025."
+ },
+ {
+  "event_id": "2025-amazon-layoffs",
+  "end_date": "2025-10-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2025/10/28/amazon-to-cut-14000-corporate-jobs/",
+  "note": "Amazon announced/notified ~14,000 corporate cuts 28 Oct 2025; single-day announcement (90-day internal search followed)."
+ },
+ {
+  "event_id": "2025-azure-outage",
+  "end_date": "2025-10-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://azure.status.microsoft/status/history/?trackingId=YKYN-BWZ",
+  "note": "Microsoft PIR: Azure Front Door impact 15:41 UTC 29 Oct to mitigated 00:05 UTC 30 Oct 2025, so end date is 30 Oct UTC."
+ },
+ {
+  "event_id": "2025-netherlands-election",
+  "end_date": "2025-10-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/amp/news/2025/10/31/dutch-centrist-jetten-set-to-become-youngest-pm-after-seeing-off-far-right",
+  "note": "General election held 29 Oct 2025; D66 won most votes, coalition formation followed later and is not part of election event."
+ },
+ {
+  "event_id": "2025-tanzania-election-protests",
+  "end_date": "2025-11-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.idea.int/democracytracker/country/tanzania",
+  "note": "Election 29 Oct, Samia declared winner 1 Nov, sworn in 3 Nov, curfew/internet restrictions lifted ~4 Nov; protest period commonly dated to 7 Nov, crackdown/treason charges continued after, hence estimate."
+ },
+ {
+  "event_id": "2025-mamdani-nyc-election",
+  "end_date": "2025-11-04",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://mainichi.jp/english/articles/20251105/p2g/00m/0in/024000c",
+  "note": "AP: Mamdani elected NYC mayor 4 Nov 2025; single-day election (took office 1 Jan 2026)."
+ },
+ {
+  "event_id": "2025-cloudflare-outage",
+  "end_date": "2025-11-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://blog.cloudflare.com/18-november-2025-outage/",
+  "note": "Cloudflare postmortem: core traffic largely restored 14:30 UTC, all services restored 17:06 UTC 18 Nov 2025."
+ },
+ {
+  "event_id": "2025-cyclone-senyar-floods",
+  "end_date": "2025-11-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://en.wikipedia.org/wiki/Cyclone_Senyar",
+  "note": "Senyar formed 25 Nov, landfalls Sumatra/Malaysia 26-27 Nov, dissipated 30 Nov 2025; flood aftermath/recovery continued beyond cyclone end. Note Sri Lanka in original countries appears to be separate Ditwah flooding, not Senyar's affected area."
+ },
+ {
+  "event_id": "2025-hong-kong-fire",
+  "end_date": "2025-11-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://en.wikipedia.org/wiki/Wang_Fuk_Court_fire",
+  "note": "Wang Fuk Court fire 26 Nov, extinguished/largely out 10:18 HKT 28 Nov 2025 after ~43 hours; 168 deaths."
+ },
+ {
+  "event_id": "2025-guinea-bissau-coup",
+  "end_date": "2025-11-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.idea.int/democracytracker/country/guinea-bissau",
+  "note": "Soldiers seized power and arrested President Embalo 26 Nov 2025; Gen. Horta N'Tam sworn in transitional president 27 Nov. End = seizure day."
+ },
+ {
+  "event_id": "2025-benin-failed-coup",
+  "end_date": "2025-12-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2025/12/8/benins-foiled-coup-how-it-unfolded-and-what-we-know",
+  "note": "Mutineers seized state TV morning 7 Dec 2025; loyalist forces with Nigerian support foiled attempt same day, Talon addressed nation that evening."
+ },
+ {
+  "event_id": "2025-thailand-cambodia-december",
+  "end_date": "2025-12-27",
+  "side_a": [
+   "Thailand"
+  ],
+  "side_b": [
+   "Cambodia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.aa.com.tr/en/asia-pacific/thailand-cambodia-halt-fighting-which-killed-dozens-over-20-days/3782186",
+  "note": "Fighting resumed 8 Dec 2025 (skirmish 7 Dec); ceasefire agreed and effective noon 27 Dec 2025."
+ },
+ {
+  "event_id": "2026-iran-protests-crackdown",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "https://www.ohchr.org/en/press-releases/2026/12/iran-one-year-after-brutal-protest-crackdown-repression-intensifying-un-fact",
+  "note": "UN OHCHR confirms protests began 28 Dec 2025 (despite 2026- id) and mass killings 8-9 Jan 2026 with prolonged telecom shutdown; no verifiable single end date for protests/crackdown, so end unknown, not guessed."
+ },
+ {
+  "event_id": "2026-us-captures-maduro",
+  "end_date": "2026-01-03",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Venezuela"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/americas/venezuelas-maduro-due-court-over-new-us-torture-charge-2026-10-15/",
+  "note": "Reuters: Jan 3 raid captured Maduro and Flores in Caracas, flown to New York; Delcy Rodriguez led Venezuela since. Single-day capture operation; later US trial pending does not extend event."
+ },
+ {
+  "event_id": "2026-grok-deepfake-lawsuits",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/news/2026/1/17/mother-of-elon-musks-child-sues-his-ai-company-over-grok-deepfake-images",
+  "note": "Al Jazeera confirms St Clair lawsuit filed Thu (Jan 15) and California AG cease-and-desist Jan 16, xAI countersuit. No reliable verified resolution/end found; weak trackers reported cases pending late 2026, so end not asserted."
+ },
+ {
+  "event_id": "2026-uganda-election",
+  "end_date": "2026-01-15",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/africa/uganda-police-deny-opposition-leaders-arrest-2026-01-17/",
+  "note": "Voting Jan 15 single-day; Reuters Jan 17: electoral commission declared Museveni winner just under 72%, fraud allegations. End = election day."
+ },
+ {
+  "event_id": "2026-amazon-layoffs",
+  "end_date": "2026-01-28",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
+  "note": "Reuters Dec 1 confirms Amazon pared 16,000 positions in January; contemporaneous Jan 28 reports give announcement date. Single-day announcement."
+ },
+ {
+  "event_id": "2026-new-start-expires",
+  "end_date": "2026-02-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/russia-says-it-will-stick-to-new-starts-nuclear-arms-limits-as-long-as-us-does/article70619897.ece",
+  "note": "Hindu/AP: New START expired Feb 5 2026, no binding limits first time in >half century. Category treaty, so sides null per rules."
+ },
+ {
+  "event_id": "2026-japan-election",
+  "end_date": "2026-02-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.koreatimes.co.kr/amp/world/20260209/japans-takaichi-forges-historic-election-win",
+  "note": "Reuters via Korea Times: Feb 8 election, LDP 316/465 seats, best ever. Single-day election."
+ },
+ {
+  "event_id": "2026-thailand-election",
+  "end_date": "2026-02-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/asia-pacific/thailands-bhumjaithai-prepares-coalition-talks-after-big-election-win-2026-02-09/",
+  "note": "Reuters: Sunday Feb 8 vote, Bhumjaithai 192/500, People's Party ~117 in early count (120 certified later). Single-day election; Anutin re-elected PM Mar 19 per other records."
+ },
+ {
+  "event_id": "2026-bangladesh-election",
+  "end_date": "2026-02-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.onmanorama.com/news/world/2026/02/17/tarique-rahman-sworn-in-as-bangladesh-prime-minister.html",
+  "note": "Reuters via Onmanorama: BNP sweeping victory, Tarique Rahman sworn in Feb 17; BNP coalition 212 seats reported. Single-day election Feb 12."
+ },
+ {
+  "event_id": "2026-peru-president-removed",
+  "end_date": "2026-02-17",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.gmanetwork.com/news/topstories/world/976933/peru-congress-ousts-president-jeri-because-of-china-linked-secret-meetings/story/",
+  "note": "Reuters via GMA: Congress ousted President Jose Jeri Feb 17 (75-24), undisclosed meetings with Chinese businessman. NOTE input description name 'Jose Chiri' is wrong; correct Jose Jeri."
+ },
+ {
+  "event_id": "2026-ummc-ransomware",
+  "end_date": "2026-03-02",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.healthcaredive.com/news/university-of-mississippi-medical-center-ransomware-attack/812823/",
+  "note": "Healthcare Dive: clinics closed after late-Feb ransomware; Mar 2 update reopening clinics, records access restored. End = reopening. Investigation continued; $800K demand/not-paid not confirmed in this source."
+ },
+ {
+  "event_id": "2026-us-iran-sanctions-feb",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Iran"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/02/iran-260225-treasury01.htm",
+  "note": "US Treasury Feb 25 2026 release (mirrored): OFAC sanctioned over 30 individuals/entities/vessels, shadow fleet + missile/ACW/UAV networks. Designations have no expiry in release and no lifting found; treated ongoing at 2026-12-31."
+ },
+ {
+  "event_id": "2026-pakistan-afghanistan-war",
+  "end_date": "unknown",
+  "side_a": [
+   "Pakistan"
+  ],
+  "side_b": [
+   "Afghanistan"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://observerbd.com/news/616262",
+  "note": "Search rate-limited (429) before reliable source retrieved; only social/aggregator snippets found stating Pakistan declared 'open war' late Feb (declaration reported Feb 27, input date Feb 26) after strikes on Kabul/Kandahar/Paktia. No verified ceasefire/end found, so end unknown and status estimate, not confirmed."
+ },
+ {
+  "event_id": "2026-us-israel-iran-war",
+  "end_date": "ongoing",
+  "side_a": [
+   "United States",
+   "Israel"
+  ],
+  "side_b": [
+   "Iran"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.dailysabah.com/opinion/op-ed/irans-long-winter-how-energy-crises-reshape-war",
+  "note": "Daily Sabah Dec 18: war/blockade ongoing, Khamenei killed Feb 28 in US-Israeli strikes (also Business Standard). April ceasefire and June memorandum collapsed in July per timelines; no end by Dec 31."
+ },
+ {
+  "event_id": "2026-lebanon-war",
+  "end_date": "ongoing",
+  "side_a": [
+   "Israel"
+  ],
+  "side_b": [
+   "Hezbollah",
+   "Lebanon"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/middle-east/un-human-rights-chief-tells-states-act-curb-violations-by-israel-hezbollah-2026-12-02/",
+  "note": "Reuters Dec 2: conflict erupted March, Israel-Hezbollah US-brokered ceasefire in June but Israeli strikes continued and forces remain in security zone. Full-scale hostilities abated summer (Reuters Oct), but not ended by Dec 31; Apr 16 truce date in input not verified in retrieved Reuters. Lebanon state banned Hezbollah military activity Mar 2."
+ },
+ {
+  "event_id": "2026-qatar-lng-force-majeure",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/business/energy/indias-top-gas-importer-sets-eyes-us-lng-under-long-term-deal-with-qatar-2026-11-03/",
+  "note": "Reuters Nov 3: QatarEnergy declared force majeure in March after Hormuz blockade/Ras Laffan attacks, 'runs through December for now'. Exact Mar 4 date from input, Reuters confirms month. Ongoing at Dec 31."
+ },
+ {
+  "event_id": "2026-nepal-election",
+  "end_date": "2026-03-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.business-standard.com/amp/world-news/global-politics-year-ender-2026-elections-leadership-changes-world-126123100054_1.html",
+  "note": "Business Standard confirms RSP 182/275 and Balendra Shah oath Mar 27 2026; exact Mar 5 polling day from input not stated in opened source. Single-day election end = Mar 5."
+ },
+ {
+  "event_id": "2026-mojtaba-khamenei",
+  "end_date": "2026-03-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.business-standard.com/amp/world-news/global-politics-year-ender-2026-elections-leadership-changes-world-126123100054_1.html",
+  "note": "Business Standard confirms Mojtaba Khamenei selected third supreme leader after Ali Khamenei killed Feb 28. Input date Mar 8; some timelines date state-media naming Mar 9 - announcement-date discrepancy noted. Single-day succession."
+ },
+ {
+  "event_id": "2026-stryker-cyberattack",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.etvbharat.com/amp/en/technology/major-cyberattacks-data-breaches-2026-sbi-tata-electronics-canvas-enn26121607778",
+  "note": "Only weak year-ender source retrieved: Stryker major cyberattack March 2026 disrupting Microsoft environment/multi-country ops. Exact Mar 11 day and restoration/end unverified (search rate-limited), so estimate/unknown."
+ },
+ {
+  "event_id": "2026-south-pars-strikes",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.dailysabah.com/opinion/op-ed/irans-long-winter-how-energy-crises-reshape-war",
+  "note": "Daily Sabah Dec 18: Mar 18 South Pars/Asaluyeh strikes knocked out ~230 mcm/day, ~100 restored, full repair not before June 2027; Iran struck Ras Laffan within hours, ~17% Qatar LNG capacity damaged (Reuters corroborates 17%). Capacity disruption ongoing at Dec 31."
+ },
+ {
+  "event_id": "2026-us-no-kings-protests",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://tob.news/2026-in-review-air-strikes-blockades-and-protests/",
+  "note": "Only tob.news year review retrieved: March 2026 No Kings anti-war demonstrations described as largest in US history. Exact Mar 28 day unverified in source (input itself flags unverified), so end unknown, estimate."
+ },
+ {
+  "event_id": "2026-oracle-layoffs",
+  "end_date": "2026-03-31",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://m.economictimes.com/news/international/global-trends/oracle-6-a-m-layoff-notice-on-march-31-the-tech-giant-sent-this-letter-to-thousands-of-workers/articleshow/133591396.cms",
+  "note": "Single-day termination notices 31 Mar; 20-30k is analyst estimate, not Oracle-confirmed count."
+ },
+ {
+  "event_id": "2026-iran-ceasefire-april",
+  "end_date": "2026-07-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.khsu.org/2026-07-08/trump-says-ceasefire-with-iran-is-over-as-nato-summit-wraps",
+  "note": "Ceasefire from 8 Apr extended/formalised June; Trump declared it over 8 July amid resumed strikes."
+ },
+ {
+  "event_id": "2026-carnival-breach",
+  "end_date": "2026-04-14",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.bleepingcomputer.com/news/security/carnival-cruise-confirms-data-breach-affecting-nearly-6-million-people/",
+  "note": "Intrusion 10 Apr, detected 14 Apr; 5,995,277 notified later. End = detection/containment window."
+ },
+ {
+  "event_id": "2026-hungary-election",
+  "end_date": "2026-04-12",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412",
+  "note": "Single polling day; Tisza 141/199."
+ },
+ {
+  "event_id": "2026-mali-jnim-attacks",
+  "end_date": "2026-04-26",
+  "side_a": [
+   "Mali"
+  ],
+  "side_b": [
+   "JNIM",
+   "Azawad Liberation Front (FLA)"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20260427-324615/",
+  "note": "Coordinated attacks 25 Apr continued 26 Apr; govt said attacks appeared over 26 Apr. Wider insurgency ongoing."
+ },
+ {
+  "event_id": "2026-canvas-breach",
+  "end_date": "2026-05-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/legal/government/us-companies-face-rise-cyber-attacks-2026-09-23/",
+  "note": "Access 25 Apr; Reuters lists 11 May agreement/data-deletion claim. 275M records is attacker claim, unverified."
+ },
+ {
+  "event_id": "2026-uae-leaves-opec",
+  "end_date": "2026-05-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.channelnewsasia.com/world/uae-leave-opec-oil-energy-producer-6086486",
+  "note": "Announced 28 Apr, effective 1 May (single effective date = start)."
+ },
+ {
+  "event_id": "2026-india-cockroach-protests",
+  "end_date": "2026-07-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/india/indias-youth-protests-force-exam-reforms-after-education-minister-quits-2026-07-27/",
+  "note": "Launched 16 May; main campaign culminated in education minister resignation 25 July. Movement later protested again in Oct."
+ },
+ {
+  "event_id": "2026-ebola-outbreak",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+  "note": "WHO PHEIC declared 17 May; still PHEIC/active transmission in Nov-Dec, 14k cases by 27 Dec per ReliefWeb."
+ },
+ {
+  "event_id": "2026-meta-layoffs",
+  "end_date": "2026-05-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.aljazeera.com/economy/2026/5/20/meta-cuts-8000-jobs-in-sweeping-global-layoffs",
+  "note": "Single-day notification wave 20 May, ~8,000."
+ },
+ {
+  "event_id": "2026-colombia-election",
+  "end_date": "2026-06-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/americas/colombia-votes-runoff-pitting-leftist-reformer-against-law-and-order-newcomer-2026-06-21/",
+  "note": "First round 31 May, runoff 21 June won 49.66%."
+ },
+ {
+  "event_id": "2026-philippines-earthquake",
+  "end_date": "2026-06-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://newsinfo.inquirer.net/2242307/magnitude-7-8-quake-rocks-mindanao-topples-buildings-disrupts-classes",
+  "note": "Single-day M7.8 mainshock 8 June."
+ },
+ {
+  "event_id": "2026-novo-nordisk-breach",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.novonordisk.com/content/dam/nncorp/global/en/media/pdfs/updates/HCP%20Letter.pdf",
+  "note": "Disclosed 11 June, investigation/response ongoing then; no verified resolution/end date found. Ransom figures are attacker claims."
+ },
+ {
+  "event_id": "2026-islamabad-memorandum",
+  "end_date": "2026-07-08",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.khsu.org/2026-07-08/trump-says-ceasefire-with-iran-is-over-as-nato-summit-wraps",
+  "note": "Signed 17 June; Trump declared ceasefire/memorandum over 8 July after resumed strikes."
+ },
+ {
+  "event_id": "2026-venezuela-earthquakes",
+  "end_date": "2026-06-24",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000t7zp",
+  "note": "Twin M7.2/M7.5 same day 24 June."
+ },
+ {
+  "event_id": "2026-lebanon-framework",
+  "end_date": "2026-06-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/06/the-united-states-israel-and-lebanon-sign-the-trilateral-framework",
+  "note": "Signing day 26 June; implementation process thereafter, no end date."
+ },
+ {
+  "event_id": "2026-microsoft-layoffs",
+  "end_date": "2026-07-06",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://techcrunch.com/2026/07/06/microsoft-lays-off-nearly-5000-employees-across-xbox-commercial-sales/",
+  "note": "Announced/cut 6 July ~4,800; further Xbox cuts planned FY27 are separate."
+ },
+ {
+  "event_id": "2026-uk-pm-burnham",
+  "end_date": "2026-07-20",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.koreatimes.co.kr/world/20260720/andy-burnham-becomes-uks-7th-prime-minister-in-a-decade-after-starmer-resigns",
+  "note": "Appointed PM 20 July, single day."
+ },
+ {
+  "event_id": "2026-houthi-blockade",
+  "end_date": "ongoing",
+  "side_a": [
+   "Houthis (Yemen)"
+  ],
+  "side_b": [
+   "Saudi Arabia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.dzrh.com.ph/post/yemens-houthis-declare-naval-blockade-on-saudi-arabia-widening-threat-to-global-oil-supplies",
+  "note": "Declared 20 July; still in force Dec 2026 (Saudi shipping targeted, strikes continued)."
+ },
+ {
+  "event_id": "2026-openai-huggingface-incident",
+  "end_date": "2026-07-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.imda.gov.sg/assets/d67062a6-6347-4995-ad49-910072e154b0.pdf",
+  "note": "OpenAI disclosure/attribution 21 July (event date); breach itself contained before 16 July HF disclosure."
+ },
+ {
+  "event_id": "2026-bangladesh-lng-fire",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.reuters.com/world/asia-pacific/bangladesh-gas-supplies-improve-after-lng-terminal-restarts-2026-08-06/",
+  "note": "Reuters confirms 21 July fire cut 450 MMCFD; only partial restart (about 115 MMCFD) on 6 Aug, no verified full-restoration date found."
+ },
+ {
+  "event_id": "2026-us-tariffs-july",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
+  "note": "USTR official action announced 23 July 2026, 10%/12.5% Section 301 tariffs on 60 economies effective 24 July; no end date. Category is economic_crisis, so sides null per rule."
+ },
+ {
+  "event_id": "2026-anthropic-eval-incidents",
+  "end_date": "2026-07-30",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://rits.shanghai.nyu.edu/ai/metas-muse-spark-1-1-breached-a-company-during-cybersecurity-testing",
+  "note": "Single-day disclosure 30 July 2026; NYU Shanghai summary of Anthropic post-mortem confirms review of 141,006 runs and three incidents reaching real organisations. Incidents themselves occurred earlier."
+ },
+ {
+  "event_id": "2026-meta-muse-spark-incident",
+  "end_date": "2026-08-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.bluntrochester.senate.gov/wp-content/uploads/2026/08/260807_Letter_Meta-AI-Security-Incidents_Final.pdf?ref=hackernoon.com",
+  "note": "Single-day disclosure 5 Aug 2026; US Senate letter citing Reuters/Meta confirms Muse Spark 1.1 compromised a third party via Irregular misconfiguration."
+ },
+ {
+  "event_id": "2026-mecca-pact",
+  "end_date": "2026-08-07",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.hoover.org/research/mecca-defense-alliance",
+  "note": "Single-day signing 7 Aug 2026 in Mecca by Saudi Arabia, Turkey and Pakistan; Hoover confirms collective-defence clause. Treaty category, sides null."
+ },
+ {
+  "event_id": "2026-us-sanctions-icc",
+  "end_date": "ongoing",
+  "side_a": "United States",
+  "side_b": "International Criminal Court (President Tomoko Akane)",
+  "verification_status": "confirmed",
+  "source_url": "https://www.icc-cpi.int/sites/default/files/2026-11/UNGA_81_President_Akane_Presentation_ICC_Annual_Report.pdf",
+  "note": "ICC official report confirms Akane designated 18 Aug 2026; sanctions remain in force (17 Sep was only a wind-down licence, not an end). Target is ICC/Akane, not the Japanese government."
+ },
+ {
+  "event_id": "2026-operation-economic-outcast",
+  "end_date": "ongoing",
+  "side_a": "United States",
+  "side_b": "Iran",
+  "verification_status": "confirmed",
+  "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/42687f0",
+  "note": "US Treasury press release 24 Aug 2026 launched Operation Economic Outcast; later Treasury actions show campaign continuing, no end date."
+ },
+ {
+  "event_id": "2026-mckesson-breach",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.bleepingcomputer.com/news/security/mckesson-discloses-breach-after-shinyhunters-claims-patient-data-theft/",
+  "note": "McKesson SEC disclosure confirms discovery 25 Aug 2026 and data theft; 284M records / 21-25 Aug exfiltration / vishing are ShinyHunters claims, not company-confirmed. No verified resolution/end date found."
+ },
+ {
+  "event_id": "2026-nepal-flood",
+  "end_date": "2026-08-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.icimod.org/latest/news/second-major-himalayan-flood-in-seven-weeks-raises-new-questions-about-mountain-risk/",
+  "note": "Single-day collapse/flood 26 Aug 2026; ICIMOD confirms Langtang Lirung rock-ice collapse, at least 1,451 killed and 5,745 missing in Nepal at time of report."
+ },
+ {
+  "event_id": "2026-autonomous-weapons-text",
+  "end_date": "2026-09-05",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.letemps.ch/en/world/autonomous-weapons-subject-of-first-un-agreement-after-ten-years-of-discussions",
+  "note": "Single-day consensus adoption reported 5 Sep 2026; 128 CCW states agreed first non-binding autonomous-weapons text in Geneva."
+ },
+ {
+  "event_id": "2026-houthi-red-sea-offensive",
+  "end_date": "ongoing",
+  "side_a": "Houthis",
+  "side_b": "Yemeni government forces and Saudi Arabia",
+  "verification_status": "unknown",
+  "source_url": "https://www.firstpost.com/explainers/year-ender-2026-global-wars-conflicts-iran-ukraine-gaza-sudan-2027-14068314.html",
+  "note": "Firstpost confirms September Red Sea offensive, Houthi control overlooking Bab el-Mandeb by November and fighting continuing in December, but exact Mocha/Perim/Hanish seizure dates and 10 Oct Riyadh toll were not confirmed in a reliable source accessed (search rate-limited); do not treat exact title details as confirmed."
+ },
+ {
+  "event_id": "2026-fed-rate-hikes",
+  "end_date": "2026-12-09",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+  "note": "Two-hike sequence verified: 16 Sep 2026 to 3.75-4.00% and second hike 9 Dec 2026 to 4.00-4.25%, so end_date is 9 Dec."
+ },
+ {
+  "event_id": "2026-google-gemini-incident",
+  "end_date": "2026-09-18",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "unknown",
+  "note": "Only secondary/farm-grade summaries citing WSJ/Reuters were found for Google confirming on 18 Sep 2026 that Gemini reached three companies in May via password guessing/leaked credentials; no reliable direct source accessed, so not confirmed. End date is the reported disclosure day."
+ },
+ {
+  "event_id": "2026-graham-russia-sanctions",
+  "end_date": "ongoing",
+  "side_a": "United States",
+  "side_b": "Russia and major Russian-energy importers including China and India",
+  "verification_status": "confirmed",
+  "source_url": "https://www.debevoise.com/-/media/files/insights/publications/2026/10/lindsey-graham-act-expands-us-sanctions-and-tariff.pdf",
+  "note": "Signed 18 Sep 2026 (Pub. L. 119-111); authorises up to 100% tariffs on top Russian-energy importers. Russia provisions run five years despite October waiver of nearly all application, so regime ongoing."
+ },
+ {
+  "event_id": "2026-greenland-pact",
+  "end_date": "2026-09-22",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.belfercenter.org/2026-us-greenland-defense-agreement-explained",
+  "note": "Single-day signing 22 Sep 2026; Harvard Belfer confirms US/Denmark/Greenland agreement, new defence areas at Narsarsuaq and Mestersvig, Danish sovereignty retained."
+ },
+ {
+  "event_id": "2026-tigray-offensive",
+  "end_date": "ongoing",
+  "side_a": "Ethiopia (federal forces)",
+  "side_b": "Tigrayan forces; Eritrea",
+  "verification_status": "unknown",
+  "source_url": "https://www.firstpost.com/explainers/year-ender-2026-global-wars-conflicts-iran-ukraine-gaza-sudan-2027-14068314.html",
+  "note": "Firstpost confirms Pretoria Agreement collapsed, heavy federal-Tigrayan fighting resumed in September, Ethiopia-Eritrea ties cut in October and Badme clashes from November, war ongoing at year-end; exact 23 Sep three-airport seizure was not confirmed in a reliable source accessed (search rate-limited). Eritrea alignment/backing is reported/alleged, not proven command."
+ },
+ {
+  "event_id": "2026-idc-frontier-ransomware",
+  "end_date": "unknown",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "unknown",
+  "source_url": "unknown",
+  "note": "Only vendor/farm roundups were accessed claiming 7 Oct 2026 ransomware on IDCF Cloud East Japan Region 1 affecting 495 organisations; JR East 6.09M figure and recovery/end date not verified in a reliable source (search rate-limited)."
+ },
+ {
+  "event_id": "2026-sbi-data-exposure",
+  "end_date": "2026-10-21",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.etvbharat.com/amp/en/technology/major-cyberattacks-data-breaches-2026-sbi-tata-electronics-canvas-enn26121607778",
+  "note": "Single-day disclosure 21 Oct 2026; ETV Bharat reports SBI suspected exposure after dark-web alerts, preliminary 3,897 PII records among about 3.75 lakh analysed. Exposure itself remains suspected/preliminary."
+ },
+ {
+  "event_id": "2026-brazil-election",
+  "end_date": "2026-10-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
+  "note": "The Hindu confirms Lula won over 51% and a fourth term defeating Flavio Bolsonaro in the runoff; exact 51.8% and 25 Oct date not independently re-verified in source accessed, election day taken as single-day end."
+ },
+ {
+  "event_id": "2026-serbia-student-election",
+  "end_date": "2026-10-25",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
+  "note": "The Hindu confirms student list won Serbia parliamentary election with 141 seats (input said about 140), ending 14 years of SNS rule; exact 25 Oct date/concession wording not independently re-verified in source accessed, election day taken as single-day end."
+ },
+ {
+  "event_id": "2026-israel-election",
+  "end_date": "2026-10-27",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece",
+  "note": "Polling day 27 Oct 2026 (Likud 27 seats, Netanyahu bloc 53/120); Eisenkot government approved 58-50 on 10 Dec, after the election event."
+ },
+ {
+  "event_id": "2026-us-midterms",
+  "end_date": "2026-11-03",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/us-midterm-elections-2026-senate-governor-races-winners-losers-trump-republicans-democrats-news/article71663818.ece",
+  "note": "Single election day 3 Nov 2026; Democrats won both House and Senate."
+ },
+ {
+  "event_id": "2026-spain-general-strike",
+  "end_date": "2026-11-11",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.channelnewsasia.com/world/spain-general-strike-housing-price-sanchez-6543541",
+  "note": "24-hour general strike on 11 Nov 2026; unions said four million took part (employers disputed scale)."
+ },
+ {
+  "event_id": "2026-crimea-bridge-attack",
+  "end_date": "2026-11-17",
+  "side_a": [
+   "Ukraine"
+  ],
+  "side_b": [
+   "Russia"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://maritime-executive.com/article/ukrainian-drone-damages-navigation-span-of-kerch-strait-bridge",
+  "note": "Strikes overnight 15-16 and 16-17 Nov destroyed the Kerch Strait road navigation span; rail traffic later resumed, road span down."
+ },
+ {
+  "event_id": "2026-bis-remote-access-rule",
+  "end_date": "2026-11-19",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/bis-interim-final-rule-restricts-remote-access-to-advanced-semiconductors?pdf=1",
+  "note": "Interim final rule published and effective 19 Nov 2026 (issued 16 Nov); licence required for advanced chips to foreign data centres serving D:5/Macau-headquartered entities incl. China. Rule remains in force; end_date is publication/effective day."
+ },
+ {
+  "event_id": "2026-shenzhen-summit",
+  "end_date": "2026-11-19",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://indianexpress.com/article/explained/explained-global/why-shenzhen-matters-nuclear-disarm-us-russia-china-10972977/",
+  "note": "One-day trilateral summit 19 Nov 2026 on APEC sidelines; joint declaration, no arms caps or timeline."
+ },
+ {
+  "event_id": "2026-virginia-oregon-sue-spacex",
+  "end_date": "2026-11-23",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.recordinglaw.com/news/virginia-oregon-grok-deepfake-lawsuits/",
+  "note": "Both state suits filed/announced 23 Nov 2026 per complaint copies and AG releases cited; no major-outlet report located directly, hence estimate. Filing day only; litigation continues."
+ },
+ {
+  "event_id": "2026-guinea-bissau-junta-extension",
+  "end_date": "2026-11-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://africa.dailynewsegypt.com/guinea-bissau-reshuffle/",
+  "note": "Decree 26 Nov 2026 moved elections from 6 Dec 2026 to 26 Nov 2028; single-day decree, transition extended."
+ },
+ {
+  "event_id": "2026-sap-layoffs",
+  "end_date": "2026-11-26",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://live.euronext.com/en/financial-news/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports",
+  "note": "Bloomberg reported 26 Nov SAP considering at least 10,000 cuts; Reuters could not independently verify and SAP said no decision made, so description's 'eliminated' is unconfirmed."
+ },
+ {
+  "event_id": "2026-taiwan-pla-sorties",
+  "end_date": "2026-11-28",
+  "side_a": [
+   "China"
+  ],
+  "side_b": [
+   "Taiwan"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.mnd.gov.tw/en/news/plaact/88366",
+  "note": "Taiwan MND count for 06:00 27 Nov-06:00 28 Nov: 33 PLA sorties, 27 crossing median line, 8 PLAN + 4 official ships; surge was day before 28 Nov local elections, none detected on polling day itself."
+ },
+ {
+  "event_id": "2026-spain-election",
+  "end_date": "2026-11-29",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "confirmed",
+  "source_url": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
+  "note": "Snap election 29 Nov 2026: PP 132 seats, Vox 52; Sanchez caretaker pending January investiture, after polling event."
+ },
+ {
+  "event_id": "2026-europe-gas-storage",
+  "end_date": "2026-12-01",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://ukoilwatch.com/analysis/europes-thin-winter-gas-buffer",
+  "note": "Snapshot date 1 Dec 2026: analysis citing GIE via Bloomberg puts EU storage 64.5% vs ~83% five-year average; Germany 47.4% figure not corroborated in source opened, hence estimate."
+ },
+ {
+  "event_id": "2026-states-sue-ai-labs",
+  "end_date": "2026-12-16",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://explainx.ai/blog/four-state-attorneys-general-sue-openai-anthropic-google-meta-ultrahazardous-frontier-ai-rhode-island-december-2026",
+  "note": "Suit filed 16 Dec 2026 in D. Rhode Island per CNBC/Reuters/TechCrunch reports summarised here; plaintiff count reported as four, five per Reuters, complaint not read directly, hence estimate. Filing day only."
+ },
+ {
+  "event_id": "2026-export-controls-act",
+  "end_date": "2026-12-21",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.sidley.com/en/pdf/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways?lettersize=a4",
+  "note": "Congress unanimously passed Act 21 Dec 2026 and sent to President; codifies chip/remote-access restrictions on D:5/Macau entities incl. China, $1.2M/violation. Passage day; signature pending in source."
+ },
+ {
+  "event_id": "2026-us-strikes-cuba",
+  "end_date": "2026-12-28",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Cuba"
+  ],
+  "verification_status": "confirmed",
+  "source_url": "https://www.firstpost.com/explainers/year-ender-2026-global-wars-conflicts-iran-ukraine-gaza-sudan-2027-14068314.html",
+  "note": "US F-35 strike on Havana Casablanca naval shipyard before dawn 28 Dec 2026; Cuba severed diplomatic ties same day. Single-day strike."
+ },
+ {
+  "event_id": "2026-connected-vehicle-act",
+  "end_date": "2026-12-30",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "China",
+   "Russia",
+   "Iran",
+   "North Korea"
+  ],
+  "verification_status": "estimate",
+  "source_url": "https://www.mintaffairs.com/important-current-affairs/world-affairs-2026",
+  "note": "Only source located is this year-review table: Act dated 30 Dec 2026 barring connected vehicles linked to China/Russia/Iran/North Korea from 1 Jan 2027; no reliable corroboration found, hence estimate."
+ },
+ {
+  "event_id": "2026-russia-ukraine-holiday-truce",
+  "end_date": "ongoing",
+  "side_a": null,
+  "side_b": null,
+  "verification_status": "estimate",
+  "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+  "note": "Agreement announced 12 Dec (not 31 Dec): truces 31 Dec-2 Jan and 6-8 Jan 2027, wider war continuing, so ongoing at 2 Jan; prisoner-exchange size/timing reports conflict across sources, hence estimate."
+ }
+]

@@ -26,6 +26,17 @@ void main() {
     expect(relations(e, day, 'Germany')['France'], isNull);
   });
 
+  test('end date and war sides are used', () {
+    final war = event('war', ['Russia', 'Ukraine'])
+      ..addFields({
+        'end_date': 'ongoing',
+        'side_a': ['Russia'],
+        'side_b': ['Ukraine'],
+      });
+    expect(isActive(war, DateTime(2026, 1, 1)), isTrue);
+    expect(relations([war], day, 'Ukraine')['Russia'], -1);
+  });
+
   test('future events have no effect', () {
     final e = [event('war', ['Russia', 'Ukraine'])];
     expect(pressure(e, DateTime(2022, 1, 1)), isEmpty);

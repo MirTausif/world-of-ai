@@ -9,6 +9,8 @@ const stagePoints = [0, 3000, 20000, 150000, 600000];
 const stageYear = [2022, 2023, 2024, 2027, 2028]; // earliest possible
 const safetyCost = [0.0, 5000.0, 50000.0]; // USD per month
 const _safetyGoal = [20, 60, 90];
+// Careful companies earn more public trust over time.
+const _trustGoal = [40, 50, 75];
 const licenseFee = [50000.0, 500000.0, 5000000.0]; // per training plan
 const darkDeals = {
   'Sell user data': 500000.0,
@@ -56,7 +58,7 @@ class Risk {
       _notice(g, 'Breakthrough: ${stages[stage]}');
     }
     _safety += (_safetyGoal[safetyLevel] - (rsi ? 20 : 0) - _safety) * 0.02;
-    _trust += (50 - _trust) * 0.002;
+    _trust += (_trustGoal[safetyLevel] - _trust) * 0.002;
     final goal = 5 + stage * 10 + (rsi ? 20 : 0) +
         (openWeight ? stage * 5 : 0) + (100 - _safety) * stage / 8;
     _danger += (goal - _danger) * 0.01;

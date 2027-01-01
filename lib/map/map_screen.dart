@@ -1,3 +1,4 @@
+import '../home/event_flash.dart';
 import 'layers.dart';
 import 'package:flutter/material.dart';
 
@@ -70,19 +71,34 @@ class _MapScreenState extends State<MapScreen> {
                 alignment: Alignment.topCenter, child: TopBar(game: _game)),
             Align(
               alignment: Alignment.centerLeft,
-              child: SizedBox(
-                height: MediaQuery.sizeOf(context).height * 0.5,
-                child: SingleChildScrollView(child: Column(children: [
-                for (final l in mapLayers)
-                  ChoiceChip(
-                    label: Text(l, style: const TextStyle(fontSize: 11)),
-                    visualDensity: VisualDensity.compact,
-                    selected: _layer == l,
-                    onSelected: (_) => setState(() => _layer = l),
+              child: PopupMenuButton<String>(
+                initialValue: _layer,
+                onSelected: (l) => setState(() => _layer = l),
+                itemBuilder: (_) => [
+                  for (final l in mapLayers)
+                    PopupMenuItem(value: l, height: 32, child: Text(l)),
+                ],
+                child: Container(
+                  margin: const EdgeInsets.all(6),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    border: Border.all(color: _ink, width: 2),
+                    borderRadius: BorderRadius.circular(12),
                   ),
-              ])),
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    const Icon(Icons.layers, size: 16, color: _ink),
+                    const SizedBox(width: 4),
+                    Text(_layer,
+                        style: const TextStyle(fontSize: 11, color: _ink)),
+                  ]),
+                ),
               ),
             ),
+            Align(
+                alignment: const Alignment(0, -0.35),
+                child: EventFlash(game: _game, data: data)),
             if (_selected == null)
               Align(
                 alignment: Alignment.bottomCenter,
@@ -132,42 +148,56 @@ class _CountryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = country;
+    final small = FilledButton.styleFrom(
+        padding: const EdgeInsets.symmetric(horizontal: 14),
+        minimumSize: const Size(0, 30),
+        textStyle: const TextStyle(fontSize: 12));
     return Container(
-      margin: const EdgeInsets.all(12),
-      padding: const EdgeInsets.fromLTRB(16, 4, 4, 10),
+      margin: const EdgeInsets.all(6),
+      padding: const EdgeInsets.fromLTRB(12, 4, 6, 6),
+      constraints: const BoxConstraints(maxWidth: 360),
       decoration: BoxDecoration(
         color: Colors.white,
-        border: Border.all(color: _ink, width: 3),
-        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: _ink, width: 2),
+        borderRadius: BorderRadius.circular(14),
       ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(mainAxisSize: MainAxisSize.min, children: [
-            Text(c?.name ?? shape.name,
-                style: const TextStyle(
-                    fontSize: 18, fontWeight: FontWeight.bold, color: _ink)),
-            IconButton(onPressed: onClose, icon: const Icon(Icons.close)),
-          ]),
-          Padding(
-            padding: const EdgeInsets.only(right: 12),
-            child: Text(
-              c == null
-                  ? 'No business data for this territory.'
-                  : 'Tier ${c.tier}   People ${_short(c.population)}   '
-                      'GDP per person \$${_short(c.gdpPerCapita)}   '
-                      'Internet ${c.internetPercent.value?.round() ?? '?'}%',
-              style: const TextStyle(color: _ink),
+            Flexible(
+              child: Text(c?.name ?? shape.name,
+                  style: const TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.bold,
+                      color: _ink)),
             ),
+            const SizedBox(width: 8),
+            IconButton(
+                onPressed: onClose,
+                visualDensity: VisualDensity.compact,
+                padding: EdgeInsets.zero,
+                iconSize: 18,
+                icon: const Icon(Icons.close)),
+          ]),
+          Text(
+            c == null
+                ? 'No business data for this territory.'
+                : 'Tier ${c.tier} · People ${_short(c.population)} · '
+                    'GDP/person \$${_short(c.gdpPerCapita)} · '
+                    'Internet ${c.internetPercent.value?.round() ?? '?'}%',
+            style: const TextStyle(color: _ink, fontSize: 11),
           ),
           if (c != null && !game.founded)
             FilledButton(
+              style: small,
               onPressed: () => showFoundDialog(context, game, c),
               child: const Text('Found company here'),
             ),
           if (c != null && game.founded)
             FilledButton(
+              style: small,
               onPressed: () =>
                   showPanel(context, c.name, expansionPanel(game, c)),
               child: const Text('Expand here'),
