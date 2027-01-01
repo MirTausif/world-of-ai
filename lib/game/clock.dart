@@ -26,11 +26,11 @@ class Clock with WidgetsBindingObserver {
     if (text != null) game.load(jsonDecode(text), data.countries);
     game.addListener(_save);
     WidgetsBinding.instance.addObserver(this);
-    // One day is 5 s at 1x, 2.5 s at 2x, 1.25 s at 4x.
+    // One day is 2.5 s at 1x, 1.25 s at 2x, 0.625 s at 4x.
     _timer = Timer.periodic(const Duration(milliseconds: 250), (_) {
       _ms += 250 * game.speed;
-      if (_ms >= 5000) {
-        _ms -= 5000;
+      if (_ms >= 2500) {
+        _ms -= 2500;
         game.tick(data);
       }
     });
