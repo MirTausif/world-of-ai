@@ -93,6 +93,7 @@ class GameData {
       this.economy,
       [this.infra = const {}]);
   final Map<String, dynamic> infra;
+  List<dynamic> laws = const [], cases = const [];
   final Economy economy;
   final List<Country> countries;
   final List<Company> companies;
@@ -109,7 +110,7 @@ class GameData {
           .toList();
     }
 
-    return GameData(
+    final data = GameData(
       await read('countries', Country.fromJson),
       await read('companies', Company.fromJson),
       await read('models', ModelRelease.fromJson),
@@ -118,6 +119,9 @@ class GameData {
           await b.loadString('assets/data/economy.json'))),
       jsonDecode(await b.loadString('assets/data/infra.json')),
     );
+    data.laws = jsonDecode(await b.loadString('assets/data/ai-laws.json'));
+    data.cases = jsonDecode(await b.loadString('assets/data/lawsuits.json'));
+    return data;
   }
 
   /// The game must never show history before its date arrives.

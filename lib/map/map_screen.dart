@@ -1,3 +1,4 @@
+import 'layers.dart';
 import 'package:flutter/material.dart';
 
 import '../data/game_data.dart';
@@ -31,6 +32,7 @@ class _MapScreenState extends State<MapScreen> {
   }
 
   late final _clock = Clock(_game);
+  String _layer = 'Map';
 
   Future<(GameData, List<CountryShape>)> _loadAll() async {
     final data = await GameData.load();
@@ -60,10 +62,23 @@ class _MapScreenState extends State<MapScreen> {
             WorldMap(
               shapes: shapes,
               selectedId: _selected?.id,
+              colors: layerColors(_layer, data, _game.today),
               onTap: (s) => setState(() => _selected = s),
             ),
             Align(
                 alignment: Alignment.topCenter, child: TopBar(game: _game)),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                for (final l in mapLayers)
+                  ChoiceChip(
+                    label: Text(l, style: const TextStyle(fontSize: 11)),
+                    visualDensity: VisualDensity.compact,
+                    selected: _layer == l,
+                    onSelected: (_) => setState(() => _layer = l),
+                  ),
+              ]),
+            ),
             if (_selected == null)
               Align(
                 alignment: Alignment.bottomCenter,

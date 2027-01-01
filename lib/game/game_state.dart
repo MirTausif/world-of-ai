@@ -5,7 +5,10 @@ import 'package:flutter/foundation.dart';
 import '../data/game_data.dart';
 import 'economy.dart';
 import 'expansion.dart';
+import 'finance.dart';
+import 'geo.dart';
 import 'rivals.dart';
+import 'risk.dart';
 
 /// A kind of model the player can train. All numbers are game design values.
 class Plan {
@@ -23,8 +26,11 @@ const plans = [
 const prices = [5, 20, 40]; // USD per user per month
 const _demand = [1.8, 1.0, 0.45];
 
+/// Game design value: how many users one quality point squared attracts.
+const _reach = 8;
+
 /// Game design values: what one GPU and one engineer can serve.
-const usersPerGpu = 1000, usersPerEngineer = 2000;
+const usersPerGpu = 1000, usersPerEngineer = 6000;
 
 /// The player's company, the clock and the economy. No UI here.
 class GameState extends ChangeNotifier {
@@ -33,6 +39,9 @@ class GameState extends ChangeNotifier {
 
   Economy economy = const Economy();
   final expansion = Expansion();
+  final finance = Finance();
+  final risk = Risk();
+  double geoDemand = 1, geoGpu = 1;
   List<Country> countries = const [];
   int get totalGpus => gpus + expansion.owned;
   void refresh() => notifyListeners();
@@ -51,7 +60,8 @@ class GameState extends ChangeNotifier {
   int speed = 0; // 0 = paused
 
   bool get founded => companyName != null;
-  bool get bankrupt => money < 0;
+  bool get bankrupt =>
+      risk.shutdown || (money < 0 && finance.debtDays >= debtLimit);
 
   void _change(VoidCallback f) {
     f();
@@ -106,6 +116,7 @@ class GameState extends ChangeNotifier {
       });
   void setPrice(int i) => _change(() => price = i);
   void train(int i) => _change(() {
+        risk.startData(this, i);
         training = i;
         trainedDays = 0;
       });
@@ -116,12 +127,14 @@ class GameState extends ChangeNotifier {
       engineers >= p.engineers &&
       totalGpus >= p.gpus;
 
-  double get monthlyIncome => users * prices[price];
+  double get monthlyIncome => users * prices[price] * risk.incomeShare;
+  double get totalIncome => monthlyIncome + finance.subsidiaryProfit;
   double get monthlyCost =>
       researchers * salary(true) +
       engineers * salary(false) +
-      gpus * gpu.usd * 24 * 30 +
-      expansion.monthly(this, countries);
+      gpus * gpu.usd * geoGpu * 24 * 30 +
+      expansion.monthly(this, countries) +
+      safetyCost[risk.safetyLevel];
 
   void tick(GameData data) {
     if (!founded || bankrupt) return;
@@ -142,16 +155,25 @@ class GameState extends ChangeNotifier {
       final market = 0.5 + (headquarters!.scores['market_size'] ?? 50) / 100;
       final target = q *
           q *
-          2 *
+          _reach *
           _demand[price] *
           market *
           expansion.marketBonus(countries) *
-          economy.demand(today);
+          economy.demand(today) *
+          risk.demand *
+          geoDemand;
       users += (target - users) * 0.05;
       // Users who cannot be served leave at once.
       users = math.min(users, capacity.toDouble());
     }
-    money += (monthlyIncome - monthlyCost) / 30;
+    risk.tick(this);
+    final here = eventName(headquarters!.name);
+    geoDemand = 1 - 0.3 * (pressure(data.events, today)[here] ?? 0) / 100;
+    geoGpu = restricted(data.events, today).contains(here) ? 1.25 : 1;
+    finance.update(this, data);
+    money += (totalIncome - monthlyCost) / 30;
+    finance.debtDays = money < 0 ? finance.debtDays + 1 : 0;
+    if (finance.debtDays == 1) speed = 0;
     if (bankrupt || data.eventsOn(today).any((e) => e.severity == 'major')) {
       speed = 0;
     }
@@ -177,6 +199,8 @@ class GameState extends ChangeNotifier {
         'released': released?.toIso8601String(),
         'users': users,
         'ex': expansion.toJson(),
+        'fin': finance.toJson(),
+        'risk': risk.toJson(),
       };
 
   void load(Map<String, dynamic> j, List<Country> countries) {
@@ -196,6 +220,8 @@ class GameState extends ChangeNotifier {
     released = DateTime.tryParse(j['released'] ?? '');
     users = (j['users'] as num?)?.toDouble() ?? 0;
     expansion.load(j['ex']);
+    finance.load(j['fin']);
+    risk.load(this, j['risk']);
     speed = 0;
   }
 

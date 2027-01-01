@@ -28,7 +28,7 @@ Widget companyPanel(GameState g) {
   return _live(g, () => [
         message('${g.companyName}, ${g.headquarters!.name}\n'
             'Cash ${usd(g.money)}\n'
-            'Per month: in ${usd(g.monthlyIncome)}, out ${usd(g.monthlyCost)}'),
+            'Per month: in ${usd(g.totalIncome)}, out ${usd(g.monthlyCost)}'),
         _counter('Researchers (${usd(g.salary(true))} a month)',
             g.researchers, (n) => g.hire(true, n)),
         _counter('Engineers (${usd(g.salary(false))} a month)', g.engineers,

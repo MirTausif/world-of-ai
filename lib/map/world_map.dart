@@ -55,7 +55,9 @@ class WorldMap extends StatefulWidget {
     required this.shapes,
     required this.selectedId,
     required this.onTap,
+    this.colors = const {},
   });
+  final Map<String, Color> colors;
   final List<CountryShape> shapes;
   final String? selectedId;
   final ValueChanged<CountryShape?> onTap;
@@ -91,7 +93,8 @@ class _WorldMapState extends State<WorldMap> {
           },
           child: CustomPaint(
             size: Size(mapWidth * k, mapHeight * k),
-            painter: _MapPainter(widget.shapes, widget.selectedId, k, _view),
+            painter: _MapPainter(
+                widget.shapes, widget.selectedId, k, _view, widget.colors),
           ),
         ),
       );
@@ -100,12 +103,13 @@ class _WorldMapState extends State<WorldMap> {
 }
 
 class _MapPainter extends CustomPainter {
-  _MapPainter(this.shapes, this.selectedId, this.k, this.view)
+  _MapPainter(this.shapes, this.selectedId, this.k, this.view, this.colors)
       : super(repaint: view);
   final List<CountryShape> shapes;
   final String? selectedId;
   final double k;
   final TransformationController view;
+  final Map<String, Color> colors;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -121,12 +125,16 @@ class _MapPainter extends CustomPainter {
       ..strokeJoin = StrokeJoin.round
       ..strokeWidth = 0.8 / (k * view.value.getMaxScaleOnAxis());
     for (final s in shapes) {
-      canvas.drawPath(s.path, s.id == selectedId ? chosen : land);
+      canvas.drawPath(s.path, s.id == selectedId
+          ? chosen
+          : colors[s.id] == null
+              ? land
+              : (Paint()..color = colors[s.id]!));
       canvas.drawPath(s.path, border);
     }
   }
 
   @override
   bool shouldRepaint(_MapPainter old) =>
-      old.selectedId != selectedId || old.k != k || old.shapes != shapes;
+      old.selectedId != selectedId || old.k != k || old.shapes != shapes || old.colors != colors;
 }

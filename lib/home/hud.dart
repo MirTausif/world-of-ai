@@ -3,9 +3,12 @@ import 'package:flutter/material.dart';
 import '../data/game_data.dart';
 import '../game/game_state.dart';
 import 'company_panels.dart';
+import 'deals_panel.dart';
 import 'panels.dart';
 import 'rivals_panel.dart';
+import 'risk_panel.dart';
 import 'ui.dart';
+import 'world_panel.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -79,7 +82,11 @@ class BottomBar extends StatelessWidget {
     final line = !game.founded
         ? 'Welcome! Tap a country to found your company.'
         : game.bankrupt
-            ? 'Bankrupt! Game over. Open Company, then New game.'
+            ? 'Game over. Open Company, then New game.'
+            : game.risk.lawsuit
+            ? 'Lawsuit! Open Risk to answer.'
+            : game.money < 0
+            ? 'No cash! Open Deals before it is too late.'
             : news.isEmpty
             ? 'No news yet.'
             : news.first.title;
@@ -87,8 +94,10 @@ class BottomBar extends StatelessWidget {
       'Company': () => companyPanel(game),
       'AI Lab': () => labPanel(game),
       'Servers': () => serversPanel(game),
-      'Deals': () => message('Funding and deals open in step 9.'),
+      'Deals': () => dealsPanel(game, data),
       'Rivals': () => rivalsPanel(game, data),
+      'Risk': () => riskPanel(game),
+      'World': () => worldPanel(game, data),
     };
     return Padding(
       padding: const EdgeInsets.all(8),
