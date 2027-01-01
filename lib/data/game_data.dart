@@ -77,6 +77,28 @@ class ModelRelease {
   final bool officialSource;
 }
 
+/// A released model: what it is used for and its benchmark scores.
+class ModelInfo {
+  ModelInfo.fromJson(Map<String, dynamic> j)
+      : name = j['name'] as String,
+        company = j['company'] as String,
+        date = DateTime.parse(j['date']),
+        type = j['type'] as String,
+        uses = List<String>.from(j['uses']),
+        benchmarks = [
+          for (final b in j['benchmarks'] as List)
+            (
+              name: b['benchmark'] as String,
+              score: b['score'] as num,
+              by: b['measured_by'] as String,
+            )
+        ];
+  final String name, company, type;
+  final DateTime date;
+  final List<String> uses;
+  final List<({String name, num score, String by})> benchmarks;
+}
+
 class WorldEvent {
   WorldEvent.fromJson(Map<String, dynamic> j)
       : id = j['id'] as String,
@@ -112,6 +134,7 @@ class GameData {
       [this.infra = const {}]);
   final Map<String, dynamic> infra;
   List<dynamic> laws = const [], cases = const [];
+  List<ModelInfo> modelInfo = const [];
   final Economy economy;
   final List<Country> countries;
   final List<Company> companies;
@@ -146,6 +169,7 @@ class GameData {
       final f = fields[e.id];
       if (f != null) e.addFields(f);
     }
+    data.modelInfo = await read('model-info', ModelInfo.fromJson);
     data.laws = jsonDecode(await b.loadString('assets/data/ai-laws.json'));
     data.cases = jsonDecode(await b.loadString('assets/data/lawsuits.json'));
     return data;

@@ -44,7 +44,15 @@ class Risk {
 
   void _notice(GameState g, String text) {
     alert = text;
-    g.speed = 0;
+    // Notices never auto-pause; only a shutdown stops the clock.
+    if (shutdown) g.speed = 0;
+  }
+
+  /// Releasing an adult (18+) model: big demand, less public trust.
+  void adultRelease(GameState g) {
+    _trust -= 8;
+    _danger += 3;
+    _show(g);
   }
 
   void tick(GameState g) {

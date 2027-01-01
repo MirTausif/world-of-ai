@@ -24,6 +24,52 @@ const plans = [
   Plan('Medium model', 4, 3, 64, 150, 55),
   Plan('Large model', 12, 8, 512, 210, 80),
 ];
+/// What a trained model is specialised for. [demand] multiplies users.
+class Specialization {
+  const Specialization(this.name, this.demand, this.note);
+  final String name;
+  final double demand;
+  final String note;
+}
+
+const specializations = [
+  Specialization('General chat', 1.0, 'Chat, writing and questions'),
+  Specialization('Coding', 1.15, 'Writing and fixing code'),
+  Specialization('Image', 1.1, 'Making pictures and art'),
+  Specialization('Video', 1.2, 'Making videos and clips'),
+  Specialization('Audio & music', 0.9, 'Voice, speech and songs'),
+  Specialization('Adult (18+)', 1.6, 'Adult content. High demand, less trust'),
+  Specialization('Science & research', 0.85, 'Maths, science and discovery'),
+  Specialization('Business', 1.25, 'Office work and companies'),
+];
+const adultSpec = 5; // index of Adult (18+) in specializations
+
+/// One training run in the lab. Several can run side by side.
+class Training {
+  Training(this.plan, this.spec, [this.days = 0]);
+  final int plan; // index in plans
+  final int spec; // index in specializations
+  int days;
+  Map<String, dynamic> toJson() => {'plan': plan, 'spec': spec, 'days': days};
+  factory Training.fromJson(Map<String, dynamic> j) =>
+      Training(j['plan'] ?? 0, j['spec'] ?? 0, j['days'] ?? 0);
+}
+
+/// A model the player has released.
+class ReleasedModel {
+  const ReleasedModel(this.name, this.spec, this.quality, this.date);
+  final String name;
+  final int spec, quality;
+  final DateTime date;
+  Map<String, dynamic> toJson() => {
+        'name': name, 'spec': spec, 'quality': quality,
+        'date': date.toIso8601String(),
+      };
+  factory ReleasedModel.fromJson(Map<String, dynamic> j) => ReleasedModel(
+      j['name'] ?? '', j['spec'] ?? 0, j['quality'] ?? 0,
+      DateTime.tryParse(j['date'] ?? '') ?? GameState.start);
+}
+
 const prices = [5, 20, 40]; // USD per user per month
 const _demand = [1.8, 1.0, 0.45];
 
@@ -53,8 +99,8 @@ class GameState extends ChangeNotifier {
   double money = startMoney;
   int safety = 50, trust = 50, danger = 5;
   int researchers = 0, engineers = 0, gpus = 0, price = 1;
-  int? training; // index in plans
-  int trainedDays = 0;
+  List<Training> trainings = [];
+  List<ReleasedModel> releasedModels = [];
   String? model; // newest released model
   int quality = 0, version = 0;
   DateTime? released;
@@ -117,13 +163,28 @@ class GameState extends ChangeNotifier {
         users = math.min(users, totalGpus * usersPerGpu.toDouble());
       });
   void setPrice(int i) => _change(() => price = i);
-  void train(int i) => _change(() {
+  /// Starts another training run; runs train side by side.
+  void train(int i, [int spec = 0]) => _change(() {
         risk.startData(this, i);
-        training = i;
-        trainedDays = 0;
+        trainings.add(Training(i, spec));
       });
 
-  /// Training only moves while the team and GPUs are large enough.
+  /// Staff and GPUs all active trainings need together.
+  ({int researchers, int engineers, int gpus}) get trainingNeeds => (
+        researchers:
+            trainings.fold(0, (a, t) => a + plans[t.plan].researchers),
+        engineers: trainings.fold(0, (a, t) => a + plans[t.plan].engineers),
+        gpus: trainings.fold(0, (a, t) => a + plans[t.plan].gpus),
+      );
+
+  /// Trainings only move while staff and GPUs cover every run together.
+  bool get trainingsReady {
+    final n = trainingNeeds;
+    return researchers >= n.researchers &&
+        engineers >= n.engineers &&
+        totalGpus >= n.gpus;
+  }
+
   bool ready(Plan p) =>
       researchers >= p.researchers &&
       engineers >= p.engineers &&
@@ -142,15 +203,18 @@ class GameState extends ChangeNotifier {
     if (!founded || bankrupt) return;
     today = DateTime(today.year, today.month, today.day + 1);
     expansion.tick();
-    final t = training;
-    if (t != null && ready(plans[t]) && ++trainedDays >= plans[t].days) {
-      final p = plans[t];
-      version++;
-      model = '$companyName-$version';
-      quality = p.quality + math.min(10, researchers - p.researchers);
-      released = today;
-      training = null;
-      speed = 0;
+    if (trainings.isNotEmpty && trainingsReady) {
+      for (final t in [...trainings]) {
+        if (++t.days < plans[t.plan].days) continue;
+        trainings.remove(t);
+        version++;
+        model = '$companyName-$version';
+        quality =
+            plans[t.plan].quality + math.min(10, researchers - plans[t.plan].researchers);
+        released = today;
+        releasedModels.add(ReleasedModel(model!, t.spec, quality, today));
+        if (t.spec == adultSpec) risk.adultRelease(this);
+      }
     }
     if (released != null) {
       final q = math.max(0, quality - rivalPressure(data.models, released!, today));
@@ -163,6 +227,9 @@ class GameState extends ChangeNotifier {
           expansion.marketBonus(countries) *
           economy.demand(today) *
           risk.demand *
+          (releasedModels.isEmpty
+              ? 1
+              : specializations[releasedModels.last.spec].demand) *
           geoDemand;
       users += (target - users) * 0.05;
       // Users who cannot be served leave at once.
@@ -178,10 +245,9 @@ class GameState extends ChangeNotifier {
     finance.update(this, data);
     money += (totalIncome - monthlyCost) / 30;
     finance.debtDays = money < 0 ? finance.debtDays + 1 : 0;
-    if (finance.debtDays == 1) speed = 0;
-    if (bankrupt || data.eventsOn(today).any((e) => e.severity == 'major')) {
-      speed = 0;
-    }
+    // No auto-pause for events, debt or finished training. The clock only
+    // stops by itself at bankruptcy, shutdown or an ending.
+    if (bankrupt) speed = 0;
     notifyListeners();
   }
 
@@ -196,8 +262,8 @@ class GameState extends ChangeNotifier {
         'e': engineers,
         'gpus': gpus,
         'price': price,
-        'training': training,
-        'trained': trainedDays,
+        'trainings': [for (final t in trainings) t.toJson()],
+        'models': [for (final m in releasedModels) m.toJson()],
         'model': model,
         'quality': quality,
         'version': version,
@@ -218,12 +284,26 @@ class GameState extends ChangeNotifier {
     engineers = j['e'] ?? 0;
     gpus = j['gpus'] ?? 0;
     price = j['price'] ?? 1;
-    training = j['training'];
-    trainedDays = j['trained'] ?? 0;
+    trainings = [
+      for (final t in j['trainings'] as List? ?? const [])
+        Training.fromJson(t as Map<String, dynamic>),
+      // Old saves had one training run.
+      if (j['training'] != null)
+        Training(j['training'], 0, j['trained'] ?? 0),
+    ];
+    releasedModels = [
+      for (final m in j['models'] as List? ?? const [])
+        ReleasedModel.fromJson(m as Map<String, dynamic>),
+    ];
     model = j['model'];
     quality = j['quality'] ?? 0;
     version = j['version'] ?? 0;
     released = DateTime.tryParse(j['released'] ?? '');
+    if (releasedModels.isEmpty && j['model'] != null && released != null) {
+      releasedModels = [
+        ReleasedModel(j['model'], 0, j['quality'] ?? 0, released!)
+      ];
+    }
     users = (j['users'] as num?)?.toDouble() ?? 0;
     expansion.load(j['ex']);
     finance.load(j['fin']);

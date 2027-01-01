@@ -13,5 +13,8 @@ void main() {
     expect(d.models.where((m) => !names.contains(m.company)), isEmpty);
     expect(d.events.map((e) => e.id).toSet().length, d.events.length);
     expect(d.releasesOn(DateTime(2022, 1, 27)), isNotEmpty);
+    expect(d.modelInfo.length, 479);
+    expect(d.modelInfo.where((m) => m.benchmarks.isNotEmpty).length, 407);
+    expect(d.modelInfo.every((m) => m.uses.isNotEmpty), isTrue);
   });
 }

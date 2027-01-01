@@ -40,7 +40,12 @@ class Clock with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state != AppLifecycleState.resumed) game.setSpeed(0);
+    // Only a real backgrounding pauses; 'inactive' (notification shade,
+    // system dialogs) must not stop the clock.
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden) {
+      game.setSpeed(0);
+    }
   }
 
   void dispose() {

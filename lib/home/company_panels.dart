@@ -55,36 +55,75 @@ Widget serversPanel(GameState g) => _live(g, () => [
       _counter('GPUs, 64 at a time', g.gpus, g.rent, 64),
     ]);
 
-Widget labPanel(GameState g) => _live(g, () {
-      final t = g.training;
-      return [
-        if (g.model != null) ...[
-          message('${g.model}: quality ${g.quality}, '
-              '${g.users.round()} of ${g.capacity} users served'),
-          Wrap(spacing: 8, children: [
-            for (var i = 0; i < prices.length; i++)
-              ChoiceChip(
-                label: Text('\$${prices[i]} a month'),
-                selected: g.price == i,
-                onSelected: (_) => g.setPrice(i),
-              ),
-          ]),
-        ],
-        if (t != null)
-          message('Training ${plans[t].name}: '
-              '${g.trainedDays}/${plans[t].days} days'
-              '${g.ready(plans[t]) ? '' : '\nStopped: need more staff or GPUs'}')
-        else
-          for (var i = 0; i < plans.length; i++)
-            ListTile(
-              title: Text(plans[i].name),
-              subtitle: Text('${plans[i].researchers} researchers, '
-                  '${plans[i].engineers} engineers, ${plans[i].gpus} GPUs, '
-                  '${plans[i].days} days'),
-              trailing: FilledButton(
-                onPressed: g.ready(plans[i]) ? () => g.train(i) : null,
-                child: const Text('Train'),
-              ),
-            ),
-      ];
-    });
+Widget labPanel(GameState g) {
+  var spec = 0; // chosen specialization for the next training
+  return _live(g, () => [
+        StatefulBuilder(builder: (context, set) {
+          final needs = g.trainingNeeds;
+          return Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (g.releasedModels.isNotEmpty) ...[
+                  message('Your models:\n' +
+                      g.releasedModels.reversed
+                          .map((m) =>
+                              '${m.name} (${specializations[m.spec].name}): '
+                              'quality ${m.quality}')
+                          .join('\n') +
+                      '\n${g.users.round()} of ${g.capacity} users served'),
+                  Wrap(spacing: 8, children: [
+                    for (var i = 0; i < prices.length; i++)
+                      ChoiceChip(
+                        label: Text('\$${prices[i]} a month'),
+                        selected: g.price == i,
+                        onSelected: (_) => g.setPrice(i),
+                      ),
+                  ]),
+                ],
+                if (g.trainings.isNotEmpty)
+                  message('Training now (side by side):\n' +
+                      g.trainings
+                          .map((t) =>
+                              '${plans[t.plan].name} - '
+                              '${specializations[t.spec].name}: '
+                              '${t.days}/${plans[t.plan].days} days')
+                          .join('\n') +
+                      '\nTogether they need ${needs.researchers} researchers, '
+                      '${needs.engineers} engineers, ${needs.gpus} GPUs. '
+                      'You have ${g.researchers}, ${g.engineers}, '
+                      '${g.totalGpus}.' +
+                      (g.trainingsReady
+                          ? ''
+                          : '\nStopped: hire or rent more to cover all runs.')),
+                const Padding(
+                  padding: EdgeInsets.fromLTRB(12, 8, 12, 0),
+                  child: Text('Train a new model. First pick what it is for:',
+                      style: TextStyle(color: ink)),
+                ),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: Wrap(spacing: 6, children: [
+                    for (var i = 0; i < specializations.length; i++)
+                      ChoiceChip(
+                        label: Text(specializations[i].name),
+                        selected: spec == i,
+                        onSelected: (_) => set(() => spec = i),
+                      ),
+                  ]),
+                ),
+                message(specializations[spec].note),
+                for (var i = 0; i < plans.length; i++)
+                  ListTile(
+                    title: Text(plans[i].name),
+                    subtitle: Text('${plans[i].researchers} researchers, '
+                        '${plans[i].engineers} engineers, ${plans[i].gpus} GPUs, '
+                        '${plans[i].days} days'),
+                    trailing: FilledButton(
+                      onPressed: () => g.train(i, spec),
+                      child: const Text('Train'),
+                    ),
+                  ),
+              ]);
+        }),
+      ]);
+}

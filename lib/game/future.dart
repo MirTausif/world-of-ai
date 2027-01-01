@@ -35,7 +35,8 @@ class FutureWorld {
   void _say(GameState g, String text) {
     news.add((date: g.today, title: '[Simulated] $text'));
     if (news.length > 40) news.removeAt(0);
-    g.speed = 0;
+    // News never auto-pauses; only an ending stops the clock.
+    if (ending != null) g.speed = 0;
   }
 
   /// True once [ok] has been true for [days] days in a row.

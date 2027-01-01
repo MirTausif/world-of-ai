@@ -4,6 +4,7 @@ import '../data/game_data.dart';
 import '../game/game_state.dart';
 import 'company_panels.dart';
 import 'deals_panel.dart';
+import 'models_panel.dart';
 import 'panels.dart';
 import 'rivals_panel.dart';
 import 'risk_panel.dart';
@@ -102,6 +103,7 @@ class BottomBar extends StatelessWidget {
       'Servers': () => serversPanel(game),
       'Deals': () => dealsPanel(game, data),
       'Rivals': () => rivalsPanel(game, data),
+      'Models': () => modelsPanel(game, data),
       'Risk': () => riskPanel(game),
       'World': () => worldPanel(game, data),
     };
