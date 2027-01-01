@@ -89,7 +89,7 @@ class ModelInfo {
           for (final b in j['benchmarks'] as List)
             (
               name: b['benchmark'] as String,
-              score: b['score'] as num,
+              score: b['score'] is num ? b['score'] as num : num.tryParse('${b['score']}') ?? 0,
               by: b['measured_by'] as String,
             )
         ];
