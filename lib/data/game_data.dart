@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart' show DateUtils;
 import 'package:flutter/services.dart';
 
 /// A collected value. [value] is null when unknown, never guessed.
@@ -96,7 +95,10 @@ class GameData {
 
   /// The game must never show history before its date arrives.
   Iterable<WorldEvent> eventsOn(DateTime day) =>
-      events.where((e) => DateUtils.sameDay(e.date, day));
+      events.where((e) => _sameDay(e.date, day));
   Iterable<ModelRelease> releasesOn(DateTime day) =>
-      models.where((m) => DateUtils.sameDay(m.date, day));
+      models.where((m) => _sameDay(m.date, day));
 }
+
+bool _sameDay(DateTime a, DateTime b) =>
+    a.year == b.year && a.month == b.month && a.day == b.day;
