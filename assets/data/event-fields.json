@@ -3516,8 +3516,12 @@
  {
   "event_id": "2026-us-sanctions-icc",
   "end_date": "ongoing",
-  "side_a": "United States",
-  "side_b": "International Criminal Court (President Tomoko Akane)",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "International Criminal Court (President Tomoko Akane)"
+  ],
   "verification_status": "confirmed",
   "source_url": "https://www.icc-cpi.int/sites/default/files/2026-11/UNGA_81_President_Akane_Presentation_ICC_Annual_Report.pdf",
   "note": "ICC official report confirms Akane designated 18 Aug 2026; sanctions remain in force (17 Sep was only a wind-down licence, not an end). Target is ICC/Akane, not the Japanese government."
@@ -3525,8 +3529,12 @@
  {
   "event_id": "2026-operation-economic-outcast",
   "end_date": "ongoing",
-  "side_a": "United States",
-  "side_b": "Iran",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Iran"
+  ],
   "verification_status": "confirmed",
   "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/42687f0",
   "note": "US Treasury press release 24 Aug 2026 launched Operation Economic Outcast; later Treasury actions show campaign continuing, no end date."
@@ -3561,8 +3569,12 @@
  {
   "event_id": "2026-houthi-red-sea-offensive",
   "end_date": "ongoing",
-  "side_a": "Houthis",
-  "side_b": "Yemeni government forces and Saudi Arabia",
+  "side_a": [
+   "Houthis"
+  ],
+  "side_b": [
+   "Yemeni government forces and Saudi Arabia"
+  ],
   "verification_status": "unknown",
   "source_url": "https://www.firstpost.com/explainers/year-ender-2026-global-wars-conflicts-iran-ukraine-gaza-sudan-2027-14068314.html",
   "note": "Firstpost confirms September Red Sea offensive, Houthi control overlooking Bab el-Mandeb by November and fighting continuing in December, but exact Mocha/Perim/Hanish seizure dates and 10 Oct Riyadh toll were not confirmed in a reliable source accessed (search rate-limited); do not treat exact title details as confirmed."
@@ -3588,8 +3600,12 @@
  {
   "event_id": "2026-graham-russia-sanctions",
   "end_date": "ongoing",
-  "side_a": "United States",
-  "side_b": "Russia and major Russian-energy importers including China and India",
+  "side_a": [
+   "United States"
+  ],
+  "side_b": [
+   "Russia and major Russian-energy importers including China and India"
+  ],
   "verification_status": "confirmed",
   "source_url": "https://www.debevoise.com/-/media/files/insights/publications/2026/10/lindsey-graham-act-expands-us-sanctions-and-tariff.pdf",
   "note": "Signed 18 Sep 2026 (Pub. L. 119-111); authorises up to 100% tariffs on top Russian-energy importers. Russia provisions run five years despite October waiver of nearly all application, so regime ongoing."
@@ -3606,8 +3622,12 @@
  {
   "event_id": "2026-tigray-offensive",
   "end_date": "ongoing",
-  "side_a": "Ethiopia (federal forces)",
-  "side_b": "Tigrayan forces; Eritrea",
+  "side_a": [
+   "Ethiopia (federal forces)"
+  ],
+  "side_b": [
+   "Tigrayan forces; Eritrea"
+  ],
   "verification_status": "unknown",
   "source_url": "https://www.firstpost.com/explainers/year-ender-2026-global-wars-conflicts-iran-ukraine-gaza-sudan-2027-14068314.html",
   "note": "Firstpost confirms Pretoria Agreement collapsed, heavy federal-Tigrayan fighting resumed in September, Ethiopia-Eritrea ties cut in October and Badme clashes from November, war ongoing at year-end; exact 23 Sep three-airport seizure was not confirmed in a reliable source accessed (search rate-limited). Eritrea alignment/backing is reported/alleged, not proven command."
